@@ -32,3 +32,13 @@ The project combines genomic sequence retrieval, sequence analysis, protein fami
 
 This repository contains the group's individual gene analyses, biological sequences, computational scripts, structural models and supporting results.
 
+## Individual Gene Analyses
+
+Each group member is responsible for the bioinformatics analysis of one selected gene.
+
+| Gene | Researcher | Analysis |
+|---|---|---|
+| PETase | Maria Nunes | Analysis in progress |
+| MHETase | Mariana Ferreira | Analysis in progress |
+| TphA1 | Mafalda Paúl | Analysis in progress |
+| MRP | Ibrahim Ojewumi | [View MRP analysis](https://github.com/mariapnunes02/bioinf-lab-project/blob/mrp-analysis/notebooks/genes/mrp_analysis.ipynb) |
