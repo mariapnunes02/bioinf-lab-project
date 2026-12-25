@@ -1,0 +1,4 @@
+## gff-version 3
+sp_A0A0K8P8E7_MHETH_PSEAN Mono_2-hydroxyethyl_ terephthalate hydrolase OS_Pseudideonella sakaiensis OX_1547922 GN_ISF6_0224 PE_1 SV_1	SignalP-6.0	n-region	1	2	.	.	.	.
+sp_A0A0K8P8E7_MHETH_PSEAN Mono_2-hydroxyethyl_ terephthalate hydrolase OS_Pseudideonella sakaiensis OX_1547922 GN_ISF6_0224 PE_1 SV_1	SignalP-6.0	h-region	3	17	.	.	.	.
+sp_A0A0K8P8E7_MHETH_PSEAN Mono_2-hydroxyethyl_ terephthalate hydrolase OS_Pseudideonella sakaiensis OX_1547922 GN_ISF6_0224 PE_1 SV_1	SignalP-6.0	lipid-modified cysteine	18	18	.	.	.	.
