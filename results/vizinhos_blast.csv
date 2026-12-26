@@ -1,0 +1,10 @@
+locus_tag,anotação_GenBank,melhor_hit_SwissProt,id_%,cob_%,evalue
+ISF6_0223,pca regulon regulatory protein PcaR,RecName: Full=Pca regulon regulatory protein [Pseudomonas putida],37.4,99.2,1.23743e-47
+ISF6_0225,pca regulon regulatory protein PcaR,RecName: Full=Pca operon regulatory protein [Acinetobacter baylyi ADP1,46.6,78.5,3.52811e-15
+ISF6_0226,putative exported protein,RecName: Full=UPF0065 protein in clcB-clcD intergenic region; Flags: P,36.4,97.5,2.66784e-59
+ISF6_0227,"ortho-halobenzoate 1,2-dioxygenase alpha-ISP ","RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase compon",79.0,97.6,0.0
+ISF6_0228,"ortho-halobenzoate 1,2-dioxygenase beta-ISP p","RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase compon",66.9,100.0,1.58498e-74
+ISF6_0229,4-hydroxythreonine-4-phosphate dehydrogenase,"RecName: Full=1,2-dihydroxy-3,5-cyclohexadiene-1,4-dicarboxylate dehyd",67.2,93.6,2.04803e-136
+ISF6_0230,2-polyprenylphenol hydroxylase and related fl,"RecName: Full=Terephthalate 1,2-dioxygenase, reductase component 2; Al",59.1,98.2,2.43008e-141
+ISF6_0231,"transcriptional regulator, LysR family",RecName: Full=HTH-type transcriptional regulator CatR; AltName: Full=C,30.1,97.1,3.93066e-15
+ISF6_0232,hypothetical protein,sem hits,,,

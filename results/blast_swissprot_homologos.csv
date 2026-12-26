@@ -1,0 +1,22 @@
+accession,nome,organismo,categoria,identity_%,query_cov_%,evalue,decisao,existencia_proteina,funcao_experimental
+Q8P8Y5,Uncharacterized esterase XCC2094,Xanthomonas campestris pv. campestris str. ATCC 33913,esterase / não caracterizada,33.5,85.7,1.32943e-56,homologia significativa,3: Inferred from homology,False
+Q8UK62,Uncharacterized esterase Atu5261,Agrobacterium fabrum str. C58,esterase / não caracterizada,28.6,84.7,4.14422e-47,homologia significativa,3: Inferred from homology,False
+D4AS70,Probable feruloyl esterase ARB_07085,Trichophyton benhamiae CBS 112371,feruloil esterase,28.7,80.6,2.79961e-42,homologia significativa,1: Evidence at protein level,False
+B8NPA4,Probable feruloyl esterase B-1,Aspergillus flavus NRRL3357,feruloil esterase,26.0,86.1,7.44758e-39,homologia significativa,3: Inferred from homology,False
+Q2UMX6,Probable feruloyl esterase B-2,Aspergillus oryzae RIB40,feruloil esterase,26.0,86.1,7.59376e-39,homologia significativa,1: Evidence at protein level,False
+Q5BCF8,Probable feruloyl esterase B,Aspergillus nidulans FGSC A4,feruloil esterase,26.7,81.4,3.67231e-38,homologia significativa,3: Inferred from homology,False
+A2R0Z6,Probable feruloyl esterase B,Aspergillus niger CBS 513.88,feruloil esterase,25.7,80.3,1.06884e-36,homologia significativa,3: Inferred from homology,False
+A1DMV3,Probable feruloyl esterase B-2,Aspergillus fischeri NRRL 181,feruloil esterase,25.9,81.4,2.68506e-36,homologia significativa,3: Inferred from homology,False
+Q8WZI8,Feruloyl esterase B,Aspergillus niger,feruloil esterase,25.9,80.3,3.66614e-36,homologia significativa,1: Evidence at protein level,True
+B0Y7U1,Probable feruloyl esterase B-2,Aspergillus fumigatus A1163,feruloil esterase,25.6,81.4,3.75885e-36,homologia significativa,3: Inferred from homology,False
+A1CTK4,Probable feruloyl esterase B,Aspergillus clavatus NRRL 1,feruloil esterase,26.2,81.4,4.77921e-36,homologia significativa,3: Inferred from homology,False
+A1DKV3,Probable feruloyl esterase B-1,Aspergillus fischeri NRRL 181,feruloil esterase,25.0,80.3,7.4115e-36,homologia significativa,3: Inferred from homology,False
+Q4W8Z9,Probable feruloyl esterase B-1,Aspergillus fumigatus Af293,feruloil esterase,25.8,80.3,1.17291e-35,homologia significativa,3: Inferred from homology,False
+B0YDW9,Probable feruloyl esterase B-1,Aspergillus fumigatus A1163,feruloil esterase,25.8,80.3,1.18421e-35,homologia significativa,3: Inferred from homology,False
+Q4WMR0,Probable feruloyl esterase B-2,Aspergillus fumigatus Af293,feruloil esterase,25.4,81.4,1.41315e-35,homologia significativa,3: Inferred from homology,False
+Q2UP89,Probable feruloyl esterase B-1,Aspergillus oryzae RIB40,feruloil esterase,26.4,81.4,6.35268e-35,homologia significativa,1: Evidence at protein level,False
+B8NPT0,Probable feruloyl esterase B-2,Aspergillus flavus NRRL3357,feruloil esterase,26.4,73.3,9.06228e-34,homologia significativa,3: Inferred from homology,False
+Q0CVS2,Probable feruloyl esterase B-1,Aspergillus terreus NIH2624,feruloil esterase,24.8,80.3,1.12211e-32,homologia significativa,3: Inferred from homology,False
+B8LV47,Feruloyl esterase C,Talaromyces stipitatus ATCC 10500,feruloil esterase,25.9,81.3,1.43614e-32,homologia significativa,1: Evidence at protein level,True
+P78581,Tannase,Aspergillus oryzae RIB40,tanase,24.4,83.4,5.05148e-30,homologia significativa,1: Evidence at protein level,False
+Q0CI21,Probable feruloyl esterase B-2,Aspergillus terreus NIH2624,feruloil esterase,24.5,84.6,4.10552e-29,homologia significativa,3: Inferred from homology,False
