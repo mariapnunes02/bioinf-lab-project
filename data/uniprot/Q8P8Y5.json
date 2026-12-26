@@ -1,0 +1,756 @@
+{
+ "entryType": "UniProtKB reviewed (Swiss-Prot)",
+ "primaryAccession": "Q8P8Y5",
+ "uniProtkbId": "Y2094_XANCP",
+ "entryAudit": {
+  "firstPublicDate": "2004-08-31",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "2002-10-01",
+  "entryVersion": 87,
+  "sequenceVersion": 1
+ },
+ "annotationScore": 2.0,
+ "organism": {
+  "scientificName": "Xanthomonas campestris pv. campestris (strain ATCC 33913 / DSM 3586 / NCPPB 528 / LMG 568 / P 25)",
+  "taxonId": 190485,
+  "lineage": [
+   "Bacteria",
+   "Pseudomonadati",
+   "Pseudomonadota",
+   "Gammaproteobacteria",
+   "Lysobacterales",
+   "Lysobacteraceae",
+   "Xanthomonas"
+  ]
+ },
+ "proteinExistence": "3: Inferred from homology",
+ "proteinDescription": {
+  "recommendedName": {
+   "fullName": {
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000305"
+     }
+    ],
+    "value": "Uncharacterized esterase XCC2094"
+   },
+   "ecNumbers": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000305"
+      }
+     ],
+     "value": "3.1.1.-"
+    }
+   ]
+  },
+  "flag": "Precursor"
+ },
+ "genes": [
+  {
+   "orderedLocusNames": [
+    {
+     "value": "XCC2094"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000305"
+      }
+     ],
+     "value": "Belongs to the tannase family"
+    }
+   ],
+   "commentType": "SIMILARITY"
+  }
+ ],
+ "features": [
+  {
+   "type": "Signal",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 28,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255"
+    }
+   ]
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 29,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 576,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Uncharacterized esterase XCC2094",
+   "featureId": "PRO_0000221474"
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 185,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 185,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Acyl-ester intermediate",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 414,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 414,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Charge relay system",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 464,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 464,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Charge relay system",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 253,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 253,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 256,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 256,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 260,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 260,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 262,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 262,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 252,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 269,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 278,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 286,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 529,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 551,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  {
+   "id": "KW-0106",
+   "category": "Ligand",
+   "name": "Calcium"
+  },
+  {
+   "id": "KW-1015",
+   "category": "PTM",
+   "name": "Disulfide bond"
+  },
+  {
+   "id": "KW-0378",
+   "category": "Molecular function",
+   "name": "Hydrolase"
+  },
+  {
+   "id": "KW-0479",
+   "category": "Ligand",
+   "name": "Metal-binding"
+  },
+  {
+   "id": "KW-1185",
+   "category": "Technical term",
+   "name": "Reference proteome"
+  },
+  {
+   "id": "KW-0719",
+   "category": "Molecular function",
+   "name": "Serine esterase"
+  },
+  {
+   "id": "KW-0732",
+   "category": "Domain",
+   "name": "Signal"
+  }
+ ],
+ "references": [
+  {
+   "referenceNumber": 1,
+   "citation": {
+    "id": "12024217",
+    "citationType": "journal article",
+    "authors": [
+     "da Silva A.C.R.",
+     "Ferro J.A.",
+     "Reinach F.C.",
+     "Farah C.S.",
+     "Furlan L.R.",
+     "Quaggio R.B.",
+     "Monteiro-Vitorello C.B.",
+     "Van Sluys M.A.",
+     "Almeida N.F. Jr.",
+     "Alves L.M.C.",
+     "do Amaral A.M.",
+     "Bertolini M.C.",
+     "Camargo L.E.A.",
+     "Camarotte G.",
+     "Cannavan F.",
+     "Cardozo J.",
+     "Chambergo F.",
+     "Ciapina L.P.",
+     "Cicarelli R.M.B.",
+     "Coutinho L.L.",
+     "Cursino-Santos J.R.",
+     "El-Dorry H.",
+     "Faria J.B.",
+     "Ferreira A.J.S.",
+     "Ferreira R.C.C.",
+     "Ferro M.I.T.",
+     "Formighieri E.F.",
+     "Franco M.C.",
+     "Greggio C.C.",
+     "Gruber A.",
+     "Katsuyama A.M.",
+     "Kishi L.T.",
+     "Leite R.P.",
+     "Lemos E.G.M.",
+     "Lemos M.V.F.",
+     "Locali E.C.",
+     "Machado M.A.",
+     "Madeira A.M.B.N.",
+     "Martinez-Rossi N.M.",
+     "Martins E.C.",
+     "Meidanis J.",
+     "Menck C.F.M.",
+     "Miyaki C.Y.",
+     "Moon D.H.",
+     "Moreira L.M.",
+     "Novo M.T.M.",
+     "Okura V.K.",
+     "Oliveira M.C.",
+     "Oliveira V.R.",
+     "Pereira H.A.",
+     "Rossi A.",
+     "Sena J.A.D.",
+     "Silva C.",
+     "de Souza R.F.",
+     "Spinola L.A.F.",
+     "Takita M.A.",
+     "Tamura R.E.",
+     "Teixeira E.C.",
+     "Tezza R.I.D.",
+     "Trindade dos Santos M.",
+     "Truffi D.",
+     "Tsai S.M.",
+     "White F.F.",
+     "Setubal J.C.",
+     "Kitajima J.P."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "12024217"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1038/417459a"
+     }
+    ],
+    "title": "Comparison of the genomes of two Xanthomonas pathogens with differing host specificities.",
+    "publicationDate": "2002",
+    "journal": "Nature",
+    "firstPage": "459",
+    "lastPage": "463",
+    "volume": "417"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+   ],
+   "referenceComments": [
+    {
+     "value": "ATCC 33913 / DSM 3586 / NCPPB 528 / LMG 568 / P 25",
+     "type": "STRAIN"
+    }
+   ]
+  }
+ ],
+ "uniProtKBCrossReferences": [
+  {
+   "database": "EMBL",
+   "id": "AE008922",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "AAM41382.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "AlphaFoldDB",
+   "id": "Q8P8Y5",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SMR",
+   "id": "Q8P8Y5",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "STRING",
+   "id": "190485.XCC2094",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "ESTHER",
+   "id": "xancp-y2094",
+   "properties": [
+    {
+     "key": "FamilyName",
+     "value": "Tannase"
+    }
+   ]
+  },
+  {
+   "database": "EnsemblBacteria",
+   "id": "AAM41382",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "AAM41382"
+    },
+    {
+     "key": "GeneId",
+     "value": "XCC2094"
+    }
+   ]
+  },
+  {
+   "database": "KEGG",
+   "id": "xcc:XCC2094",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PATRIC",
+   "id": "fig|190485.4.peg.2243",
+   "properties": [
+    {
+     "key": "GeneDesignation",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "HOGENOM",
+   "id": "CLU_014819_4_1_6",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OMA",
+   "id": "AANEPNK",
+   "properties": [
+    {
+     "key": "Fingerprint",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OrthoDB",
+   "id": "7197884at2",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Proteomes",
+   "id": "UP000001010",
+   "properties": [
+    {
+     "key": "Component",
+     "value": "Chromosome"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0052689",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:carboxylic ester hydrolase activity"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IBA:GO_Central"
+    }
+   ]
+  },
+  {
+   "database": "Gene3D",
+   "id": "3.40.50.1820",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "alpha/beta hydrolase"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR029058",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "AB_hydrolase_fold"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR011118",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Tannase/feruloyl_esterase"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR33938",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "FERULOYL ESTERASE B-RELATED"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR33938:SF15",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "FERULOYL ESTERASE B-RELATED"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Pfam",
+   "id": "PF07519",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Tannase"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "SUPFAM",
+   "id": "SSF53474",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "alpha/beta-Hydrolases"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "2"
+    }
+   ]
+  }
+ ],
+ "sequence": {
+  "value": "MLRLNGLRVLLRTLAAIGALLTTASASAACADLLALSLPSTTISSATDVPAGAFTAPDGTVLDALPAFCRVVGVSRPASDSEIGFEVWIPSAGWNQNYLQVGTVVFAGNIQYRSLGFALRRGYATATTDGGHRASIGDASFARGHPQKILDWGYQALATTISNGKALVSAYTHRAPHYSYFFGASNGGRDALIAAQRFPGAFDGIIADAPSSAWVHNAFSWLWSQDAQFGSPAATISAAKLPAIQAAALAQCDAKDHTADGVVNDPRRCRFDPRVLLCSGAESDACLTAPQLQTLAAILAGPVNPRTGERIYYGFEPFAVATPGTWNQWITGNAAVPGGGHAVLANQFFANMVFDTGSAGFDHTQVNFDTDVARAERKPVAGQPLASVIDATSADLSGFRARNGKMILYIGWEDPVVPPRGAITYYESVVARQWLDNPQISRAEDALAQTQQFFRLFMVPGMGHFTGGPGTSAFGALYGPPALAIDRQHDVLAAMEAWVEQGIAPERIVAAKYANDDPAKGVVRTRPLCHYPQSAVWIGQGSAEDAQNFICVDSPRGAYLDAAPARAPLPSSAQSR",
+  "length": 576,
+  "molWeight": 60872,
+  "crc64": "FB04E9F9327EC2D3",
+  "md5": "DFABEA97BE82D91F822DCFFB231F3DC4"
+ },
+ "extraAttributes": {
+  "countByCommentType": {
+   "SIMILARITY": 1
+  },
+  "countByFeatureType": {
+   "Signal": 1,
+   "Chain": 1,
+   "Active site": 3,
+   "Binding site": 4,
+   "Disulfide bond": 3
+  },
+  "uniParcId": "UPI00000D8F62"
+ }
+}

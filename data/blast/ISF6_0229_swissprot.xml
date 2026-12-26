@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_3925455</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>326</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_3925455</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>326</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|Q3C1E1.1|</Hit_id>
+  <Hit_def>RecName: Full=1,2-dihydroxy-3,5-cyclohexadiene-1,4-dicarboxylate dehydrogenase; Short=DCD dehydrogenase; AltName: Full=Terephthalate dihydrodiol dehydrogenase [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1E1</Hit_accession>
+  <Hit_len>315</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>392.504</Hsp_bit-score>
+      <Hsp_score>1007</Hsp_score>
+      <Hsp_evalue>2.04803e-136</Hsp_evalue>
+      <Hsp_query-from>12</Hsp_query-from>
+      <Hsp_query-to>316</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>310</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>205</Hsp_identity>
+      <Hsp_positive>236</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>305</Hsp_align-len>
+      <Hsp_qseq>RLALAVGDPNGIGPEIALKALAALPAAARGRITLYGPAAVLERTASQLGQEALLREQPVVDAGALPAQAARPGRIDPAAGASAVASASAAIEACRRGEADAVVACPHHETAIHQAGIAFSGYPSLVARVCGQPEDSVFLMLVGGGLRIVHATLHESVAHALGRLQPALIAAAARAGARACARLGVADPRIGVFGINPHASEGGLFGPEDAQHVEPAVQALRAEGLRVDGPLGADLLLAQRRHDLYVAMLHDQGHIPVKLLAPNAASALSIGAQVLLSSVGHGSAMDIAGRGIADPGAVLRTIALL</Hsp_qseq>
+      <Hsp_hseq>RLALAIGDPHGIGPEIALKALRQLSANERSLIKVYGPWSALEQAAQICQMESLLQDLIHEEAGSL-AQPAQWGEITPQAGLSTVQSATAAIRACENGEVDAVIACPHHETAIHRAGIAFSGYPSLLANVLGMNEDQVFLMLVGAGLRIVHVTLHESVRSALERLSPQLVVNAVQAAVQTCTLLGVPKPQVAVFGINPHASEGQLFGLEDSQITAPAVETLRKCGLAVDGPMGADMVLAQRKHDLYVAMLHDQGHIPIKLLAPNGASALSIGGRVVLSSVGHGSAMDIAGRGVADSTALLRTIALL</Hsp_hseq>
+      <Hsp_midline>RLALA+GDP+GIGPEIALKAL  L A  R  I +YGP + LE+ A     E+LL++    +AG+L AQ A+ G I P AG S V SA+AAI AC  GE DAV+ACPHHETAIH+AGIAFSGYPSL+A V G  ED VFLMLVG GLRIVH TLHESV  AL RL P L+  A +A  + C  LGV  P++ VFGINPHASEG LFG ED+Q   PAV+ LR  GL VDGP+GAD++LAQR+HDLYVAMLHDQGHIP+KLLAPN ASALSIG +V+LSSVGHGSAMDIAGRG+AD  A+LRTIALL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q5D0X4.1|</Hit_id>
+  <Hit_def>RecName: Full=1,2-dihydroxy-3,5-cyclohexadiene-1,4-dicarboxylate dehydrogenase; Short=DCD dehydrogenase; AltName: Full=Terephthalate dihydrodiol dehydrogenase [Comamonas testosteroni]</Hit_def>
+  <Hit_accession>Q5D0X4</Hit_accession>
+  <Hit_len>315</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>392.119</Hsp_bit-score>
+      <Hsp_score>1006</Hsp_score>
+      <Hsp_evalue>2.66247e-136</Hsp_evalue>
+      <Hsp_query-from>12</Hsp_query-from>
+      <Hsp_query-to>316</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>310</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>205</Hsp_identity>
+      <Hsp_positive>235</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>305</Hsp_align-len>
+      <Hsp_qseq>RLALAVGDPNGIGPEIALKALAALPAAARGRITLYGPAAVLERTASQLGQEALLREQPVVDAGALPAQAARPGRIDPAAGASAVASASAAIEACRRGEADAVVACPHHETAIHQAGIAFSGYPSLVARVCGQPEDSVFLMLVGGGLRIVHATLHESVAHALGRLQPALIAAAARAGARACARLGVADPRIGVFGINPHASEGGLFGPEDAQHVEPAVQALRAEGLRVDGPLGADLLLAQRRHDLYVAMLHDQGHIPVKLLAPNAASALSIGAQVLLSSVGHGSAMDIAGRGIADPGAVLRTIALL</Hsp_qseq>
+      <Hsp_hseq>RLALAIGDPHGIGPEIALKALQQLSATERSLIKVYGPWSALEQAAQICQMESLLQDLIHEEAGSL-AQPAQWGEITPQAGLSTVQSATAAIRACENGEVDAVIACPHHETAIHRAGIAFSGYPSLLANVLGMNEDEVFLMLVGAGLRIVHVTLHESVRSALERLSPQLVVDAVDAAVQTCTLLGVPKPQVAVFGINPHASEGQLFGLEDSQITAPAVETLRKCGLAVDGPMGADMVLAQRKHDLYVAMLHDQGHIPIKLLAPNGASALSIGGRVVLSSVGHGSAMDIAGRGVADSTALLRTIALL</Hsp_hseq>
+      <Hsp_midline>RLALA+GDP+GIGPEIALKAL  L A  R  I +YGP + LE+ A     E+LL++    +AG+L AQ A+ G I P AG S V SA+AAI AC  GE DAV+ACPHHETAIH+AGIAFSGYPSL+A V G  ED VFLMLVG GLRIVH TLHESV  AL RL P L+  A  A  + C  LGV  P++ VFGINPHASEG LFG ED+Q   PAV+ LR  GL VDGP+GAD++LAQR+HDLYVAMLHDQGHIP+KLLAPN ASALSIG +V+LSSVGHGSAMDIAGRG+AD  A+LRTIALL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|Q0K4F5.1|</Hit_id>
+  <Hit_def>RecName: Full=D-threonate 4-phosphate dehydrogenase [Cupriavidus necator H16]</Hit_def>
+  <Hit_accession>Q0K4F5</Hit_accession>
+  <Hit_len>333</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>183.341</Hsp_bit-score>
+      <Hsp_score>464</Hsp_score>
+      <Hsp_evalue>3.1392e-54</Hsp_evalue>
+      <Hsp_query-from>11</Hsp_query-from>
+      <Hsp_query-to>319</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>326</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>124</Hsp_identity>
+      <Hsp_positive>177</Hsp_positive>
+      <Hsp_gaps>22</Hsp_gaps>
+      <Hsp_align-len>326</Hsp_align-len>
+      <Hsp_qseq>PRLALAVGDPNGIGPEIALKALAALPAAARGRITLYGPAAVLERTASQLGQEALLR--EQP-----------VVDAGALPAQAARPGRIDPAAGASAVASASAAIEACRRGEADAVVACPHHETAIHQAGIAFSGYPSLVARVCGQPEDSVFLMLVGGGLRIVHATLHESVAHALGRLQPALIAAAARAGARACARLGVADPRIGVFGINPHASEGGLFGP-EDAQHVEPAVQALRAEGLRVDGPLGADLLLAQR---RHDLYVAMLHDQGHIPVKLLAPNAASALSIGAQVLLSSVGHGSAMDIAGRGIADPGAVLRTIALLSGA</Hsp_qseq>
+      <Hsp_hseq>PVIGITMGDATGIGPEVIVKSLAHDSVRAQCRPLVIGDVRRLEVAGRLVGSPLKLRAIQAPEEARFQSGTIDCIDLGLIP-EGLPFGKLSAVAGDAAFRYIERAVALTRDEKIDAICTAPLNKEALHAGGHKFPGHTEMLAYLTGTPE--VSMMLVAPKLRVIHVTTHIGLLDAIRKIEPGLVQRTIERGHQTLQRAGIAAPRIGVCGINPHAGENGLFGHGEEEEKIIPAVEALRARGRDVEGPLPADTLFYRAGRGDFDLVVAMYHDQGHGPVKVLGLEAGVNITVGLPVIRTSVDHGTAFDIAGKGIADERSLLE--ALRQGA</Hsp_hseq>
+      <Hsp_midline>P + + +GD  GIGPE+ +K+LA     A+ R  + G    LE     +G    LR  + P            +D G +P +    G++   AG +A      A+   R  + DA+   P ++ A+H  G  F G+  ++A + G PE  V +MLV   LR++H T H  +  A+ +++P L+      G +   R G+A PRIGV GINPHA E GLFG  E+ + + PAV+ALRA G  V+GPL AD L  +      DL VAM HDQGH PVK+L   A   +++G  V+ +SV HG+A DIAG+GIAD  ++L   AL  GA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|Q92X16.1|</Hit_id>
+  <Hit_def>RecName: Full=Putative D-threonate 4-phosphate dehydrogenase [Sinorhizobium meliloti 1021]</Hit_def>
+  <Hit_accession>Q92X16</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>178.718</Hsp_bit-score>
+      <Hsp_score>452</Hsp_score>
+      <Hsp_evalue>1.41581e-52</Hsp_evalue>
+      <Hsp_query-from>13</Hsp_query-from>
+      <Hsp_query-to>315</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>306</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>161</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>306</Hsp_align-len>
+      <Hsp_qseq>LALAVGDPNGIGPEIALKALAALPAAARGRITLYGPAAVLERTASQLGQEALLREQPVVDAGALPAQAARPGRIDPAAGASAVASASAAIEACRRGEADAVVACPHHETAIHQAGIAFSGYPSLVARVCGQPEDSVFLMLVGGGLRIVHATLHESVAHALGRLQPALIAAAARAGARACARLGVADPRIGVFGINPHASEGGLFGPEDAQHVEPAVQALRAEGLRVDGPLGADLLLAQRR---HDLYVAMLHDQGHIPVKLLAPNAASALSIGAQVLLSSVGHGSAMDIAGRGIADPGAVLRTIAL</Hsp_qseq>
+      <Hsp_hseq>IGITMGDPCGVGPEITVRSLAEMSAADREATRIYGNLATLEAAREALGLSVDL--QPYVVDLTVEGAPLPWGSLSAVAGDAAFRFIERAVRDAEAGNIGCIVTAPINKEALNMAGHHYDGHTGMLRSLTGSS--AAYMLLASERLKVIHVSTHVSLKEAIGRATTERVLATIRAGNAHLKRIGYEHPRIAVAGINPHCGENGLFGTEDDDQIGPAVAAAREEGIDVQGPISADTVFHRAYSGGFDLVVAQYHDQGHIPIKLVAFDTAVNVSVDLPIDRTSVDHGTAFDIAGKGIANHGNLNSAIAY</Hsp_hseq>
+      <Hsp_midline>+ + +GDP G+GPEI +++LA + AA R    +YG  A LE     LG    L  QP V    +       G +   AG +A      A+     G    +V  P ++ A++ AG  + G+  ++  + G    + +++L    L+++H + H S+  A+GR     + A  RAG     R+G   PRI V GINPH  E GLFG ED   + PAV A R EG+ V GP+ AD +  +      DL VA  HDQGHIP+KL+A + A  +S+   +  +SV HG+A DIAG+GIA+ G +   IA </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|Q8CUU4.1|</Hit_id>
+  <Hit_def>RecName: Full=Putative D-threonate 4-phosphate dehydrogenase [Oceanobacillus iheyensis HTE831]</Hit_def>
+  <Hit_accession>Q8CUU4</Hit_accession>
+  <Hit_len>332</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>171.4</Hsp_bit-score>
+      <Hsp_score>433</Hsp_score>
+      <Hsp_evalue>1.42253e-49</Hsp_evalue>
+      <Hsp_query-from>11</Hsp_query-from>
+      <Hsp_query-to>311</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>21</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>PRLALAVGDPNGIGPEIALKALAALPAAARGRITLYGPAAVLERTASQLG----------QEALLREQ----PVVDAGALPAQAARPGRIDPAAGASAVASASAAIEACRRGEADAVVACPHHETAIHQAGIAFSGYPSLVARVCGQPEDSVFLMLVGGGLRIVHATLHESVAHALGRLQPALIAAAARAGARACARLGVADPRIGVFGINPHASEGGLFGP-EDAQHVEPAVQALRAEGLRVDGPLGADLLL--AQR-RHDLYVAMLHDQGHIPVKLLAPNAASALSIGAQVLLSSVGHGSAMDIAGRGIADPGAVLR</Hsp_qseq>
+      <Hsp_hseq>PIIGITMGDAAGVGPEIIIKSLRNRELYEQAHPIVIGDTKMLERAAKILDVDVSFDKKTKDEELMDTEFGKITCIDLDILPEDLAY-GEVSPVSGNAAFEYLRMAIELANEGKIQAICTAPLNKEALQKGGHMYPGHTEILAELTNTEEFS--MMLSSPKLKVIHVTTHVGLIQAIQMIKPERVHKVIQLAHETLSNSGIKNPKIGVCGINPHAGENGLFGNGEEEEKIIPAIQQAVKEGINVEGPLPADTLFFRAQRGDFDIVVAMYHDQGHGPIKVLGLEAGVNITVGLPIIRTSVDHGTAFDIAGKGIVDERSMLE</Hsp_hseq>
+      <Hsp_midline>P + + +GD  G+GPEI +K+L       +    + G   +LER A  L            E L+  +      +D   LP   A  G + P +G +A      AIE    G+  A+   P ++ A+ + G  + G+  ++A +    E S  +ML    L+++H T H  +  A+  ++P  +    +      +  G+ +P+IGV GINPHA E GLFG  E+ + + PA+Q    EG+ V+GPL AD L   AQR   D+ VAM HDQGH P+K+L   A   +++G  ++ +SV HG+A DIAG+GI D  ++L </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

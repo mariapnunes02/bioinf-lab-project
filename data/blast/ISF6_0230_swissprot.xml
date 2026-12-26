@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_4100221</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>338</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_4100221</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>338</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|Q3C1D2.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, reductase component 2; AltName: Full=TER dioxygenase system; Short=TERDOS; AltName: Full=TPADO reductase component [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1D2</Hit_accession>
+  <Hit_len>336</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>406.371</Hsp_bit-score>
+      <Hsp_score>1043</Hsp_score>
+      <Hsp_evalue>2.43008e-141</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>332</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>333</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>198</Hsp_identity>
+      <Hsp_positive>247</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>335</Hsp_align-len>
+      <Hsp_qseq>MNHRITIEGSDAAFDCGPAQSVLDAALRAGIELPYSCRKGVCGNCAGAVAEGEVAGLGG-PIRNESCAPDQVLFCMCAPRGDLRIRPAAWHRVDPSARKRFTAKVFRNQLAAPDVSVLQLRLPAGQRARFQAGQYLQLALPDGSTRCYSMANPPHENDTLTLHVRHVPGGAFSARVPGLAPGDAIEVELPFGAVTLEADARRPIVFVVGGTGFAPARSILDDMARWRVERPITLIWGARRAEGIYLRPAIAKWQRQWPQGFRFVEALS--GEAREGAFAGRVDAALRAHCPDLSGHELYCCGSPGMVQSVREAAVQALGLPAARFHADVFVNGPA</Hsp_qseq>
+      <Hsp_hseq>MNHQIHIHDSDIAFPCAPGQSVLDAALQAGIELPYSCRKGSCGNCASTLLDGNIASFNGMAVRNELCASEQVLLCGCTAASDIRIHPSSFRRLDPEARKRFTAKVYSNTLAAPDVSLLRLRLPVGKRAKFEAGQYLLIHLDDGESRSYSMANPPHESDGITLHVRHVPGGRFSTIVQQLKSGDTLDIELPFGSIALKPDDARPLICVAGGTGFAPIKSVLDDLAKRKVQRDITLIWGARNPSGLYLPSAIDKWRKVWPQ-FRYIAAITDLGDMPADAHAGRVDDALRTHFGNLHDHVVHCCGSPALVQSVRTAASD-MGLLAQDFHADVFATGPT</Hsp_hseq>
+      <Hsp_midline>MNH+I I  SD AF C P QSVLDAAL+AGIELPYSCRKG CGNCA  + +G +A   G  +RNE CA +QVL C C    D+RI P+++ R+DP ARKRFTAKV+ N LAAPDVS+L+LRLP G+RA+F+AGQYL + L DG +R YSMANPPHE+D +TLHVRHVPGG FS  V  L  GD +++ELPFG++ L+ D  RP++ V GGTGFAP +S+LDD+A+ +V+R ITLIWGAR   G+YL  AI KW++ WPQ FR++ A++  G+    A AGRVD ALR H  +L  H ++CCGSP +VQSVR AA   +GL A  FHADVF  GP </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q3C1E0.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, reductase component 1; Short=TPADO reductase component; AltName: Full=TER dioxygenase system; Short=TERDOS [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1E0</Hit_accession>
+  <Hit_len>336</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>404.445</Hsp_bit-score>
+      <Hsp_score>1038</Hsp_score>
+      <Hsp_evalue>1.21164e-140</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>332</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>333</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>196</Hsp_identity>
+      <Hsp_positive>245</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>335</Hsp_align-len>
+      <Hsp_qseq>MNHRITIEGSDAAFDCGPAQSVLDAALRAGIELPYSCRKGVCGNCAGAVAEGEVAGLGG-PIRNESCAPDQVLFCMCAPRGDLRIRPAAWHRVDPSARKRFTAKVFRNQLAAPDVSVLQLRLPAGQRARFQAGQYLQLALPDGSTRCYSMANPPHENDTLTLHVRHVPGGAFSARVPGLAPGDAIEVELPFGAVTLEADARRPIVFVVGGTGFAPARSILDDMARWRVERPITLIWGARRAEGIYLRPAIAKWQRQWPQGFRFVEALS--GEAREGAFAGRVDAALRAHCPDLSGHELYCCGSPGMVQSVREAAVQALGLPAARFHADVFVNGPA</Hsp_qseq>
+      <Hsp_hseq>MNHQIHIHDSDIAFPCAPGQSVLDAALQAGIELPYSCRKGSCGNCASALLDGNITSFNGMAVRSELCTSEQVLLCGCTAASDIRIQPSSFRRLDPEARKRFTAKVYSNTLAAPDVSLLRLRLPVGKRAKFEAGQYLLIHLDDGESRSYSMANPPHESDGITLHVRHVPGGRFSTIVQQLKSGDTLEIELPFGSIALKPDDTRPLICVAGGTGFAPIKSVLDDLAKRKVQRDITLIWGARNPSGLYLPSAIDKWRKTWPQ-FRYIAAITDLGNVPADAHAGRVDDALRTHFGNLHDHVVHCCGSPSLVQSVRTAASD-MGLLAQNFHADVFATSPT</Hsp_hseq>
+      <Hsp_midline>MNH+I I  SD AF C P QSVLDAAL+AGIELPYSCRKG CGNCA A+ +G +    G  +R+E C  +QVL C C    D+RI+P+++ R+DP ARKRFTAKV+ N LAAPDVS+L+LRLP G+RA+F+AGQYL + L DG +R YSMANPPHE+D +TLHVRHVPGG FS  V  L  GD +E+ELPFG++ L+ D  RP++ V GGTGFAP +S+LDD+A+ +V+R ITLIWGAR   G+YL  AI KW++ WPQ FR++ A++  G     A AGRVD ALR H  +L  H ++CCGSP +VQSVR AA   +GL A  FHADVF   P </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|P26395.1|</Hit_id>
+  <Hit_def>RecName: Full=Protein RfbI [Salmonella enterica subsp. enterica serovar Typhimurium str. LT2]</Hit_def>
+  <Hit_accession>P26395</Hit_accession>
+  <Hit_len>330</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>164.081</Hsp_bit-score>
+      <Hsp_score>414</Hsp_score>
+      <Hsp_evalue>1.00271e-46</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>328</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>167</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>333</Hsp_align-len>
+      <Hsp_qseq>MNHRITIEGSDAAFDCGPAQSVLDAALRAGIELPYSCRKGVCGNCAGAVAEGEVAGLGGPIRNESCAPDQVLFCMCAPRGDLRIRPAAWHRVDPSARKRFTAKVFRNQLAAPDVSVLQLRLPAGQRARFQAGQYLQLALPDGSTRCYSMANPPHENDTLTLHVRHVPGGAFSARVPG-LAPGDAIEVELPFGAVTLEADARRPIVFVVGGTGFAPARSILDDMARWRVERPITLIWGARRAEGIYLRPAIAKWQRQWPQ---GFRFVEALSGEARE-GAFAGRVDAALRAHCPDLSGHELYCCGSPGMVQSVREAAVQALGLPAARFHADVFV</Hsp_qseq>
+      <Hsp_hseq>MSHIIKIFPSNIEFSGREDESILDAALSAGIHLEHSCKAGDCGICESDLLAGEVVDSKGNIFGQG---DKILTCCCKPKTALELNAHFFPELAGQTKKIVPCKVNSAVLVSGDVMTLKLRTPPTAKIGFLPGQYINLHYK-GVTRSYSIANSD-ESNGIELHVRNVPNGQMSSLIFGELQENTLMRIEGPCGTFFIR-ESDRPIIFLAGGTGFAPVKSMVEHLIQGKCRREIYIYWGMQYSKDFY-----SALPQQWSEQHDNVHYIPVVSGDDAEWGGRKGFVHHAVMDDFDSLEFFDIYACGSPVMIDASKKDFMMK-NLSVEHFYSDAFT</Hsp_hseq>
+      <Hsp_midline>M+H I I  S+  F     +S+LDAAL AGI L +SC+ G CG C   +  GEV    G I  +    D++L C C P+  L +    +  +    +K    KV    L + DV  L+LR P   +  F  GQY+ L    G TR YS+AN   E++ + LHVR+VP G  S+ + G L     + +E P G   +  ++ RPI+F+ GGTGFAP +S+++ + + +  R I + WG + ++  Y     +   +QW +      ++  +SG+  E G   G V  A+      L   ++Y CGSP M+ + ++  +    L    F++D F </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|Q66DP5.3|</Hit_id>
+  <Hit_def>RecName: Full=CDP-6-deoxy-L-threo-D-glycero-4-hexulose-3-dehydrase reductase; AltName: Full=CDP-6-deoxy-delta-3,4-glucoseen reductase; Short=E3 [Yersinia pseudotuberculosis IP 32953]</Hit_def>
+  <Hit_accession>Q66DP5</Hit_accession>
+  <Hit_len>329</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>160.614</Hsp_bit-score>
+      <Hsp_score>405</Hsp_score>
+      <Hsp_evalue>2.09326e-45</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>328</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>326</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>100</Hsp_identity>
+      <Hsp_positive>158</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>331</Hsp_align-len>
+      <Hsp_qseq>MNHRITIEGSDAAFDCGPAQSVLDAALRAGIELPYSCRKGVCGNCAGAVAEGEV-AGLGGPIRNESCAPDQVLFCMCAPRGDLRIRPAAWHRVDPSARKRFTAKVFRNQLAAPDVSVLQLRLPAGQRARFQAGQYLQLALPDGSTRCYSMANPPHENDTLTLHVRHVPGGAFSARVPG-LAPGDAIEVELPFGAVTLEADARRPIVFVVGGTGFAPARSILDDMARWRVERPITLIWGARRAEGIYLRPAIAKWQRQWPQGFRFVEALSGEAREGAFA-GRVDAALRAHCPDLSGHELYCCGSPGMVQSVREAAVQALGLPAARFHADVFV</Hsp_qseq>
+      <Hsp_hseq>MSLNVKLHPSGIIFTSDGTSTILDAALDSNIHIEYSCKDGTCGSCKAILISGEVDSAENTFLTEEDVAKGAILTCCSKAKSDIELDVNYYPELSHIQKKTYPCKLDSIEFVGEDIAILSLRLPPTAKIQYLAGQYIDLII-NGQRRSYSIANAPGGNGNIELHVRKVVNGVFSNIIFNELKLQQLLRIEGPQGTFFVRED-NLPIVFLAGGTGFAPVKSMVEALINKNDQRQVHIYWGMPAGHNFYSDIA-NEWAIKHPN-IHYVPVVSGDDSTWTGATGFVHQAVLEDIPDLSLFNVYACGSLAMITAARNDFINH-GLAENKFFSDAFV</Hsp_hseq>
+      <Hsp_midline>M+  + +  S   F      ++LDAAL + I + YSC+ G CG+C   +  GEV +     +  E  A   +L C    + D+ +    +  +    +K +  K+   +    D+++L LRLP   + ++ AGQY+ L + +G  R YS+AN P  N  + LHVR V  G FS  +   L     + +E P G   +  D   PIVF+ GGTGFAP +S+++ +     +R + + WG       Y   A  +W  + P    +V  +SG+      A G V  A+    PDLS   +Y CGS  M+ + R   +   GL   +F +D FV</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|P68641.2|</Hit_id>
+  <Hit_def>RecName: Full=CDP-6-deoxy-L-threo-D-glycero-4-hexulose-3-dehydrase reductase; AltName: Full=CDP-6-deoxy-delta-3,4-glucoseen reductase; Short=E3 [Yersinia pestis]</Hit_def>
+  <Hit_accession>P68641</Hit_accession>
+  <Hit_len>329</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>160.229</Hsp_bit-score>
+      <Hsp_score>404</Hsp_score>
+      <Hsp_evalue>2.72779e-45</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>328</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>326</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>100</Hsp_identity>
+      <Hsp_positive>158</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>331</Hsp_align-len>
+      <Hsp_qseq>MNHRITIEGSDAAFDCGPAQSVLDAALRAGIELPYSCRKGVCGNCAGAVAEGEV-AGLGGPIRNESCAPDQVLFCMCAPRGDLRIRPAAWHRVDPSARKRFTAKVFRNQLAAPDVSVLQLRLPAGQRARFQAGQYLQLALPDGSTRCYSMANPPHENDTLTLHVRHVPGGAFSARVPG-LAPGDAIEVELPFGAVTLEADARRPIVFVVGGTGFAPARSILDDMARWRVERPITLIWGARRAEGIYLRPAIAKWQRQWPQGFRFVEALSGEAREGAFA-GRVDAALRAHCPDLSGHELYCCGSPGMVQSVREAAVQALGLPAARFHADVFV</Hsp_qseq>
+      <Hsp_hseq>MSLNVKLHPSGIIFTSDGTSTILDAALDSNIHIEYSCKDGTCGSCKAILISGEVDSAENTFLTEEDVAKGAILTCCSKAKSDIELDVNYYPELSHIQKKTYPCKLDSIEFIGEDIAILSLRLPPTAKIQYLAGQYIDLII-NGQRRSYSIANAPGGNGNIELHVRKVVNGVFSNIIFNELKLQQLLRIEGPQGTFFVRED-NLPIVFLAGGTGFAPVKSMVEALINKNDQRQVHIYWGMPAGHNFYSDIA-NEWAIKHPN-IHYVPVVSGDDSTWTGATGFVHQAVLEDIPDLSLFNVYACGSLAMITAARNDFINH-GLAENKFFSDAFV</Hsp_hseq>
+      <Hsp_midline>M+  + +  S   F      ++LDAAL + I + YSC+ G CG+C   +  GEV +     +  E  A   +L C    + D+ +    +  +    +K +  K+   +    D+++L LRLP   + ++ AGQY+ L + +G  R YS+AN P  N  + LHVR V  G FS  +   L     + +E P G   +  D   PIVF+ GGTGFAP +S+++ +     +R + + WG       Y   A  +W  + P    +V  +SG+      A G V  A+    PDLS   +Y CGS  M+ + R   +   GL   +F +D FV</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

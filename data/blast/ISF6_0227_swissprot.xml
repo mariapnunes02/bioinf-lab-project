@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_3177265</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>414</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_3177265</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>414</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|Q3C1E3.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase component subunit alpha 1; Short=TPADO terminal oxygenase component; AltName: Full=TER dioxygenase system; Short=TERDOS; AltName: Full=Terephthalate 1,2-dioxygenase large subunit 1 [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1E3</Hit_accession>
+  <Hit_len>413</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>685.256</Hsp_bit-score>
+      <Hsp_score>1767</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>413</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>408</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>319</Hsp_identity>
+      <Hsp_positive>359</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>404</Hsp_align-len>
+      <Hsp_qseq>VRWSGPGLTRIPYGVYRDAQLAAEEQARIFQGETWNYLCLEAELPEAGSYRTTFVGETPVVVVRDADGEVYAFENRCAHRGALIALEKSGRAENFQCVYHAWSYNRQGDLTGVAFEKGVKGRGGMPPGFCKEAHGPRKLRVANFCGLLFGSFGDEVPGIEEYLGEEICERIERVLHKPVEVIGRFTQALPNNWKLYVENVRDSYHASLLHLFFTTFELNRLSQKGGVIVDESGGNHVSYSMVDAQAEKDASYRDQGLRSDDANYRLKDPSLLAGFQEYGDGVTLQILSVFPGFVLQQIQNCLAVRQVLPRGVERTELNWTYLGYADDTPEQRQVRLKQSNLIGPAGFISMEDGAVGGFVQRGIAGAGALEAVVEMGGDGTASSEGRATEASVRGFWKAYRQHMG</Hsp_qseq>
+      <Hsp_hseq>IQWHGATNTRVPFGIYTDTANADQEQQRIYRGEVWNYLCLESEIPGAGDFRTTFAGETPIVVVRDADQEIYAFENRCAHRGALIALEKSGRTDSFQCVYHAWSYNRQGDLTGVAFEKGVKGQGGMPASFCKEEHGPRKLRVAVFCGLVFGSFSEDVPSIEDYLGPEICERIERVLHKPVEVIGRFTQKLPNNWKLYFENVKDSYHASLLHMFFTTFELNRLSQKGGVIVDESGGHHVSYSMIDRSA-KDDSYKDQAIRSDNERYRLKDPSLLEGFEEFEDGVTLQILSVFPGFVLQQIQNSIAVRQLLPKSISSSELNWTYLGYADDSTEQRKVRLKQANLIGPAGFISMEDGAVGGFVQRGIAGAANLDAVIEMGGDHEGSSEGRATETSVRGFWKAYRKHMG</Hsp_hseq>
+      <Hsp_midline>++W G   TR+P+G+Y D   A +EQ RI++GE WNYLCLE+E+P AG +RTTF GETP+VVVRDAD E+YAFENRCAHRGALIALEKSGR ++FQCVYHAWSYNRQGDLTGVAFEKGVKG+GGMP  FCKE HGPRKLRVA FCGL+FGSF ++VP IE+YLG EICERIERVLHKPVEVIGRFTQ LPNNWKLY ENV+DSYHASLLH+FFTTFELNRLSQKGGVIVDESGG+HVSYSM+D  A KD SY+DQ +RSD+  YRLKDPSLL GF+E+ DGVTLQILSVFPGFVLQQIQN +AVRQ+LP+ +  +ELNWTYLGYADD+ EQR+VRLKQ+NLIGPAGFISMEDGAVGGFVQRGIAGA  L+AV+EMGGD   SSEGRATE SVRGFWKAYR+HMG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q3C1D5.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase component subunit alpha 2; Short=TPADO terminal oxygenase component; AltName: Full=TER dioxygenase system; Short=TERDOS; AltName: Full=Terephthalate 1,2-dioxygenase large subunit 2 [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1D5</Hit_accession>
+  <Hit_len>413</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>684.485</Hsp_bit-score>
+      <Hsp_score>1765</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>413</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>408</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>319</Hsp_identity>
+      <Hsp_positive>359</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>404</Hsp_align-len>
+      <Hsp_qseq>VRWSGPGLTRIPYGVYRDAQLAAEEQARIFQGETWNYLCLEAELPEAGSYRTTFVGETPVVVVRDADGEVYAFENRCAHRGALIALEKSGRAENFQCVYHAWSYNRQGDLTGVAFEKGVKGRGGMPPGFCKEAHGPRKLRVANFCGLLFGSFGDEVPGIEEYLGEEICERIERVLHKPVEVIGRFTQALPNNWKLYVENVRDSYHASLLHLFFTTFELNRLSQKGGVIVDESGGNHVSYSMVDAQAEKDASYRDQGLRSDDANYRLKDPSLLAGFQEYGDGVTLQILSVFPGFVLQQIQNCLAVRQVLPRGVERTELNWTYLGYADDTPEQRQVRLKQSNLIGPAGFISMEDGAVGGFVQRGIAGAGALEAVVEMGGDGTASSEGRATEASVRGFWKAYRQHMG</Hsp_qseq>
+      <Hsp_hseq>IQWHGATNTRVPFGIYTDTANADQEQQRIYRGEVWNYLCLESEIPGAGDFRTTFAGETPIVVVRDADQEIYAFENRCAHRGALIALEKSGRTDSFQCVYHAWSYNRQGDLTGVAFEKGVKGQGGMPASFCKEEHGPRKLRVAVFCGLVFGSFSEDVPSIEDYLGPEICERIERVLHKPVEVIGRFTQKLPNNWKLYFENVKDSYHASLLHMFFTTFELNRLSQKGGVIVDESGGHHVSYSMIDRGA-KDDSYKDQAIRSDNERYRLKDPSLLEGFEEFEDGVTLQILSVFPGFVLQQIQNSIAVRQLLPKSISSSELNWTYLGYADDSAEQRKVRLKQANLIGPAGFISMEDGAVGGFVQRGIAGAANLDAVIEMGGDHEGSSEGRATETSVRGFWKAYRKHMG</Hsp_hseq>
+      <Hsp_midline>++W G   TR+P+G+Y D   A +EQ RI++GE WNYLCLE+E+P AG +RTTF GETP+VVVRDAD E+YAFENRCAHRGALIALEKSGR ++FQCVYHAWSYNRQGDLTGVAFEKGVKG+GGMP  FCKE HGPRKLRVA FCGL+FGSF ++VP IE+YLG EICERIERVLHKPVEVIGRFTQ LPNNWKLY ENV+DSYHASLLH+FFTTFELNRLSQKGGVIVDESGG+HVSYSM+D  A KD SY+DQ +RSD+  YRLKDPSLL GF+E+ DGVTLQILSVFPGFVLQQIQN +AVRQ+LP+ +  +ELNWTYLGYADD+ EQR+VRLKQ+NLIGPAGFISMEDGAVGGFVQRGIAGA  L+AV+EMGGD   SSEGRATE SVRGFWKAYR+HMG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|Q84BZ3.1|</Hit_id>
+  <Hit_def>RecName: Full=Anthranilate 1,2-dioxygenase large subunit [Burkholderia cepacia]</Hit_def>
+  <Hit_accession>Q84BZ3</Hit_accession>
+  <Hit_len>423</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>375.941</Hsp_bit-score>
+      <Hsp_score>964</Hsp_score>
+      <Hsp_evalue>7.77671e-127</Hsp_evalue>
+      <Hsp_query-from>18</Hsp_query-from>
+      <Hsp_query-to>413</Hsp_query-to>
+      <Hsp_hit-from>27</Hsp_hit-from>
+      <Hsp_hit-to>422</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>178</Hsp_identity>
+      <Hsp_positive>250</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>396</Hsp_align-len>
+      <Hsp_qseq>TRIPYGVYRDAQLAAEEQARIFQGETWNYLCLEAELPEAGSYRTTFVGETPVVVVRDADGEVYAFENRCAHRGALIALEKSGRAENFQCVYHAWSYNRQGDLTGVAFEKGVKGRGGMPPGFCKEAHGPRKLRVANFCGLLFGSFGDEVPGIEEYLGEEICERIERVLHKPVEVIGRFTQALPNNWKLYVENVRDSYHASLLHLFFTTFELNRLSQKGGVIVDESGGNHVSYSMVDAQAEKDASYRDQGLRSDDANYRLKDPSLLAGFQEYGDGVTLQILSVFPGFVLQQIQNCLAVRQVLPRGVERTELNWTYLGYADDTPEQRQVRLKQSNLIGPAGFISMEDGAVGGFVQRGIAGAGALEAVVEMGGDGTASSEGRATEASVRGFWKAYRQHMG</Hsp_qseq>
+      <Hsp_hseq>SRVPYKVFSSRAVYDREQERIFRGPTWNFVALEAEIPNAGDFKSTFVGDTPVVVTRTEDGALSAWVNRCAHRGAQVCRKSRGNASSHTCVYHQWSFDNEGNLLGVPFRRGQKGMTGMPADFDPKQHGLRKLRVDSYRGLVFATFSDDVAPLPDYLGAQMRPWIDRIFHKPIEYLGCTRQYSKSNWKLYMENVKDPYHASMLHLFHTTFNIFRVGMKARSIPDANHGLHSIITVTKTGDDTSAAYKQQNIRSFDEGFHLEDESILDLVSEYDEDCTNHIQPIFPQLVIQQIHNTLVARQILPKGPDNFELIFHFFGYADDTPELRALRIKQANLVGPAGYISMEDTEATELVQRGTVRDADATSVIEMSRGNPEQQDTVITESLIRKFWVGYQKLMG</Hsp_hseq>
+      <Hsp_midline>+R+PY V+    +   EQ RIF+G TWN++ LEAE+P AG +++TFVG+TPVVV R  DG + A+ NRCAHRGA +  +  G A +  CVYH WS++ +G+L GV F +G KG  GMP  F  + HG RKLRV ++ GL+F +F D+V  + +YLG ++   I+R+ HKP+E +G   Q   +NWKLY+ENV+D YHAS+LHLF TTF + R+  K   I D + G H   ++     +  A+Y+ Q +RS D  + L+D S+L    EY +  T  I  +FP  V+QQI N L  RQ+LP+G +  EL + + GYADDTPE R +R+KQ+NL+GPAG+ISMED      VQRG        +V+EM        +   TE+ +R FW  Y++ MG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|O52379.1|</Hit_id>
+  <Hit_def>RecName: Full=Salicylate 5-hydroxylase, large oxygenase component; Short=S5H large oxygenase component; AltName: Full=Salicylate 5-hydroxylase, oxygenase component NagG; AltName: Full=Salicylate 5-monooxygenase, hydroxylase large subunit [Ralstonia sp.]</Hit_def>
+  <Hit_accession>O52379</Hit_accession>
+  <Hit_len>423</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>282.337</Hsp_bit-score>
+      <Hsp_score>721</Hsp_score>
+      <Hsp_evalue>3.03138e-90</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>413</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>422</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>157</Hsp_identity>
+      <Hsp_positive>226</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>424</Hsp_align-len>
+      <Hsp_qseq>MQDTSTLQPV-----RWSGPGLTRIPYGVYRDAQLAAEEQARIFQGETWNYLCLEAELPEAGSYRTTFVGETPVVVVRDADGEVYAFENRCAHRGALIALEKSGRAENFQCVYHAWSYNRQGDLTGVAFEKGVKG----RGGMPPGFCKEAHGPRKLRVANFCGLLFGSFGDEVPGIEEYLGEEICERIERVLH-KPVEVIGRFTQALPNNWKLYVENVRDSYHASLLHLFFTTFELNRLSQKGGVIVDESGGNHVSYSMVDAQAEKDASYRDQGLRSDDANYRLKDPSLLAGFQE-YGDGVTLQILSVFPGFVLQQIQNCLAVRQVLPRGVERTELNWTYLGYADDTPEQRQVRLKQSNLIGPAGFISMEDGAVGGFVQRGIAGAGALEAVVEMGGDGTASSEGRATEASVRGFWKAYRQHMG</Hsp_qseq>
+      <Hsp_hseq>MSEPQRLKPVFPQDPKWPGEGSSRVPFWAYTREDLYKRELERLFYANHWCYVGLEAEIPNPGDFKRTVIGERSVIMVRDPDGGINVVENVCAHRGMRFCRERHGNAKDFFCPYHQWNYSLKGDLQGVPFRRGVKQDGKVNGGMPKDFKLEEHGLTKLKVAARGGAVFASFDHDVEPFEEFLGPTILHYFDRVFNGRKLKILGYRRQRIPGNWKLMQENIKDPYHPGLLHTWFSTFGLWRADNKSELKMD-AKFRHAAMISTRGQGGKNEEVV-SGVDSFKEQMKVNDPRLLDIVPEPWWGGPTAVMTTIFPSVIIQQQVNSVSTRHIQPNGHGSFDFVWTHFGFEDDNEEWTQRRLIQANLFGPAGFVSADDGEVIEWSQEGFEQKPTHRTVIEMGGHEIGDTDHMVTETLIRGMYDYWRKVMG</Hsp_hseq>
+      <Hsp_midline>M +   L+PV     +W G G +R+P+  Y    L   E  R+F    W Y+ LEAE+P  G ++ T +GE  V++VRD DG +   EN CAHRG     E+ G A++F C YH W+Y+ +GDL GV F +GVK      GGMP  F  E HG  KL+VA   G +F SF  +V   EE+LG  I    +RV + + ++++G   Q +P NWKL  EN++D YH  LLH +F+TF L R   K  + +D +   H +      Q  K+      G+ S     ++ DP LL    E +  G T  + ++FP  ++QQ  N ++ R + P G    +  WT+ G+ DD  E  Q RL Q+NL GPAGF+S +DG V  + Q G         V+EMGG     ++   TE  +RG +  +R+ MG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|Q53122.1|</Hit_id>
+  <Hit_def>RecName: Full=Biphenyl 2,3-dioxygenase subunit alpha; AltName: Full=Biphenyl dioxygenase system, oxygenase component subunit alpha; Short=BDO, oxygenase component subunit alpha; AltName: Full=Rieske dioxygenase; AltName: Full=Terminal oxygenase component of biphenyl dioxygenase, large subunit [Rhodococcus jostii RHA1]</Hit_def>
+  <Hit_accession>Q53122</Hit_accession>
+  <Hit_len>460</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>138.658</Hsp_bit-score>
+      <Hsp_score>348</Hsp_score>
+      <Hsp_evalue>2.78421e-35</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>377</Hsp_query-to>
+      <Hsp_hit-from>32</Hsp_hit-from>
+      <Hsp_hit-to>394</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>169</Hsp_positive>
+      <Hsp_gaps>38</Hsp_gaps>
+      <Hsp_align-len>380</Hsp_align-len>
+      <Hsp_qseq>RIPYGVYRDAQLAAEEQARIFQGETWNYLCLEAELPEAGSYRTTFVGETPVVVVRDADGEVYAFENRCAHRGALIALEKSGRAENFQCVYHAWSYNRQGDLTGVAFEKGVKGRGGMPPGFCKEAHGPRKLRVANFCGLLFGSFGDEVPGIEEYLGEE---ICERIERVLHKPVEVIGRFTQALPNNWKLYVEN-VRDSYHA-SLLHL------FFTTFELNRLSQKG-GVIVDESGGNHVS-------YSMVDAQAEKDASYRDQGLRSDDANYRLKDPSLLAGFQEYGDGVTLQILSVFPGFVLQQIQNCLAVRQVLPRGVERTELNWTYLGYADDTPEQRQVRLKQSNL--IGPAGFISMEDGAVGGFVQRGIAGAGA</Hsp_qseq>
+      <Hsp_hseq>RLDPRIYTDEALYEQELERIF-GRSWLLMGHETQIPKAGDFMTNYMGEDPVMVVRQKNGEIRVFLNQCRHRGMRICRADGGNAKSFTCSYHGWAYDTGGNLVSVPFEEQAF------PGLRKEDWGPLQARVETYKGLIFANWDADAPDLDTYLGEAKFYMDHMLDRTEAGTEAIPGIQKWVIPCNWKFAAEQFCSDMYHAGTTSHLSGILAGLPDGVDLSELAPPTEGIQYRATWGGHGSGFYIGDPNLLLAIMGPKVTEYWTQGPAAEKASERL-------GSTERGQQLMAQHMTIFPTCSF--LPGINTIRAWHPRGPNEIEV-WAFTVVDADAPEEMKEEYRQQTLRTFSAGGVFEQDDGENWVEIQQVLRGHKA</Hsp_hseq>
+      <Hsp_midline>R+   +Y D  L  +E  RIF G +W  +  E ++P+AG + T ++GE PV+VVR  +GE+  F N+C HRG  I     G A++F C YH W+Y+  G+L  V FE+         PG  KE  GP + RV  + GL+F ++  + P ++ YLGE    +   ++R       + G     +P NWK   E    D YHA +  HL           +L+ L+    G+    + G H S         ++     K   Y  QG  ++ A+ RL       G  E G  +  Q +++FP      +     +R   PRG    E+ W +     D PE+ +   +Q  L      G    +DG     +Q+ + G  A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
