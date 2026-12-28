@@ -1,0 +1,3 @@
+Id	Source	Nucleotide Accession	Start	Stop	Strand	Protein	Protein Name	Organism	Strain	Assembly
+942118817	RefSeq	NZ_JBIQLJ010000135.1	1539	2555	+	WP_399682387.1	2Fe-2S iron-sulfur cluster-binding protein	Xenophilus sp.		GCF_044464345.1
+942118817	RefSeq	NZ_JBIQNC010000112.1	1539	2555	+	WP_399682387.1	2Fe-2S iron-sulfur cluster-binding protein	Xenophilus sp.		GCF_044462705.1

@@ -1,0 +1,101 @@
+rank	acc	id	cob	e	bits	desc	org
+1	WP_399682387	98.22485207100591	100.0	0.0	666.381	2Fe-2S iron-sulfur cluster-binding protein	Xenophilus sp.
+2	MDI3382426	85.45994065281899	99.70414201183432	0.0	588.186	2Fe-2S iron-sulfur cluster-binding protein	Xenophilus aerolatus
+3	WP_162584993	78.50746268656717	97.92899408284023	0.0	540.806	2Fe-2S iron-sulfur cluster-binding protein	unclassified Variovorax
+4	WP_106558587	77.03488372093024	100.0	0.0	536.954	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. WS11
+5	WP_086924279	76.94610778443113	97.92899408284023	0.0	525.783	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. JS1663
+6	WP_345540405	78.07807807807808	97.92899408284023	0.0	525.783	2Fe-2S iron-sulfur cluster-binding protein	Variovorax defluvii
+7	WP_478152796	75.37537537537537	98.22485207100591	0.0	521.546	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. 01T432
+8	MIV1985510	76.57657657657657	97.92899408284023	0.0	516.924	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+9	VWX58256	73.76093294460642	100.0	1.22945e-179	511.146	Terephthalate 1,2-dioxygenase, reductase component 2	Burkholderiales bacterium 8X
+10	MIV1540694	75.22658610271903	97.63313609467455	1.90093e-179	510.76	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+11	WP_478197987	73.21428571428571	98.22485207100591	9.23259e-179	508.834	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. P1_H2
+12	WP_478140860	75.29761904761905	98.22485207100591	4.17946e-178	506.908	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. 10N432
+13	XJC74006	94.31818181818183	78.10650887573965	1.97573e-177	502.286	NAD(P)H-flavin reductase	Delftia tsuruhatensis
+14	WP_503788229	72.99703264094956	98.5207100591716	1.99135e-176	503.056	2Fe-2S iron-sulfur cluster-binding protein	unclassified Variovorax
+15	WP_478163313	72.70029673590504	98.5207100591716	5.37684e-176	501.901	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. 10L426
+16	MBT2299020	74.92537313432835	97.92899408284023	1.39675e-175	501.13	2Fe-2S iron-sulfur cluster binding domain-containing protein	Variovorax paradoxus
+17	WP_162591320	71.9298245614035	100.0	2.38859e-175	500.36	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. PBL-E5
+18	MIV2538053	74.54545454545455	97.33727810650888	1.39639e-172	493.426	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+19	WP_093079363	70.67448680351906	100.0	1.70607e-172	493.041	2Fe-2S iron-sulfur cluster-binding protein	Variovorax
+20	WP_435496573	70.71005917159763	99.11242603550295	2.01625e-170	487.649	2Fe-2S iron-sulfur cluster-binding protein	Variovorax pasteuri
+21	MBO9515400	70.88235294117648	98.22485207100591	3.07034e-170	487.263	2Fe-2S iron-sulfur cluster binding domain-containing protein	Variovorax sp.
+22	WP_093217239	72.02380952380952	98.5207100591716	3.66444e-170	486.878	2Fe-2S iron-sulfur cluster-binding protein	unclassified Variovorax
+23	WP_339093314	70.38123167155426	99.11242603550295	1.87506e-169	485.337	2Fe-2S iron-sulfur cluster-binding protein	Variovorax paradoxus
+24	MBU1361956	70.63953488372093	99.70414201183432	2.85747e-168	482.641	2Fe-2S iron-sulfur cluster binding domain-containing protein	Gammaproteobacteria bacterium
+25	MES2183666	70.26239067055393	100.0	3.98392e-168	481.871	2Fe-2S iron-sulfur cluster-binding protein	Pseudomonadota bacterium
+26	MIV2724524	75.88424437299035	91.71597633136095	1.00527e-167	481.1	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+27	RRH85548	70.53571428571429	98.5207100591716	5.89796e-167	478.789	oxidoreductase	Variovorax beijingensis
+28	WP_021004351	70.53571428571429	98.5207100591716	1.05361e-166	478.019	2Fe-2S iron-sulfur cluster-binding protein	Variovorax
+29	MIW2048816	70.71005917159763	99.11242603550295	1.05388e-166	478.789	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+30	WP_372824661	67.06231454005935	98.5207100591716	5.71232e-161	463.766	2Fe-2S iron-sulfur cluster-binding protein	Polaromonas sp.
+31	MES2686327	65.68047337278107	98.81656804733728	7.55925e-160	461.07	2Fe-2S iron-sulfur cluster-binding protein	Pseudomonadota bacterium
+32	WP_444689827	65.57863501483679	98.5207100591716	8.30407e-159	458.373	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+33	WP_176070786	67.55952380952381	98.22485207100591	9.97006e-159	458.373	2Fe-2S iron-sulfur cluster-binding protein	Rhizobacter koreensis
+34	WP_093353201	68.8953488372093	98.5207100591716	9.55335e-158	455.677	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. PDC80
+35	WP_332746135	65.57863501483679	98.5207100591716	1.73951e-157	454.907	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+36	WP_096699863	66.76557863501483	98.5207100591716	6.75588e-157	453.366	FAD-binding oxidoreductase	Polaromonas sp. AER18D-145
+37	WP_297656979	65.86826347305389	98.5207100591716	1.02681e-156	452.981	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+38	MJA9540117	66.47058823529412	99.40828402366864	2.00789e-155	449.514	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+39	WP_148748034	65.57863501483679	98.5207100591716	2.75764e-155	449.514	2Fe-2S iron-sulfur cluster-binding protein	Comamonas sp. Z1
+40	MIV1049692	67.16867469879519	97.33727810650888	7.63108e-155	447.973	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+41	WP_070401319	67.06231454005935	98.5207100591716	9.9189e-155	447.973	2Fe-2S iron-sulfur cluster-binding protein	Comamonadaceae
+42	WP_439519761	65.86826347305389	98.5207100591716	1.13449e-154	447.588	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+43	HZX85027	64.39169139465875	98.5207100591716	1.10719e-152	442.58	2Fe-2S iron-sulfur cluster-binding protein	Reyranella sp.
+44	WP_442287119	64.98516320474778	98.5207100591716	1.23143e-152	442.965	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp. M-6
+45	MDP3253761	65.28189910979229	98.5207100591716	2.59889e-152	441.81	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+46	MIZ3202747	64.89675516224189	99.11242603550295	2.05432e-151	439.499	FAD-binding oxidoreductase	Polaromonas sp.
+47	MIZ1807058	64.88095238095238	98.22485207100591	3.68786e-150	436.417	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+48	MDZ4126010	65.47619047619048	98.22485207100591	9.86936e-150	435.261	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+49	MDR7094975	65.48672566371681	99.11242603550295	1.08796e-148	432.565	CDP-4-dehydro-6-deoxyglucose reductase/terephthalate 1,2-dioxygenase reductase component	Hydrogenophaga laconesensis
+50	MFL6693782	62.83185840707964	99.11242603550295	3.89269e-148	431.024	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+51	WP_397441794	66.17210682492582	98.5207100591716	4.58664e-148	431.024	2Fe-2S iron-sulfur cluster-binding protein	Polaromonas sp. UC242_47
+52	WP_142818383	63.095238095238095	98.22485207100591	6.24476e-148	430.639	2Fe-2S iron-sulfur cluster-binding protein	Rhodoferax sediminis
+53	WP_291123367	63.96396396396396	97.92899408284023	1.13247e-147	430.254	2Fe-2S iron-sulfur cluster-binding protein	Hydrogenophaga sp.
+54	MFZ5567894	63.20474777448071	98.5207100591716	3.20541e-147	428.713	2Fe-2S iron-sulfur cluster-binding protein	Pseudomonadota bacterium
+55	MIU5034283	65.78171091445427	99.11242603550295	4.66001e-147	428.328	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+56	WP_027017065	61.24260355029586	98.5207100591716	1.7583e-145	424.476	2Fe-2S iron-sulfur cluster-binding protein	Comamonas composti
+57	MIU5767573	64.34782608695652	98.22485207100591	3.33778e-145	424.091	2Fe-2S iron-sulfur cluster-binding protein	Xylophilus sp.
+58	RYY86235	62.68656716417911	98.22485207100591	4.40291e-145	423.32	2Fe-2S iron-sulfur cluster binding domain-containing protein	Comamonadaceae bacterium
+59	WP_200790019	65.78171091445427	99.11242603550295	2.61831e-144	421.394	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter algicola
+60	WP_272934674	60.71428571428571	98.5207100591716	4.80762e-142	415.616	2Fe-2S iron-sulfur cluster-binding protein	Variovorax paradoxus
+61	WP_048439327	61.011904761904766	98.5207100591716	2.32096e-141	413.69	2Fe-2S iron-sulfur cluster-binding protein	Caenimonas sp. SL110
+62	MIR5883967	63.66459627329193	92.89940828402366	2.37585e-140	410.994	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+63	HEY4066364	60.46511627906976	97.92899408284023	9.31292e-140	410.223	FAD-binding oxidoreductase	Burkholderiaceae bacterium
+64	WP_157399900	60.416666666666664	98.5207100591716	2.70305e-139	408.683	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter pinisoli
+65	MBC5765804	60.71428571428571	98.5207100591716	4.48605e-138	405.601	2Fe-2S iron-sulfur cluster binding domain-containing protein	Ramlibacter albus
+66	MBC7381239	59.34718100890207	98.81656804733728	8.34722e-138	404.831	2Fe-2S iron-sulfur cluster binding domain-containing protein	Burkholderiaceae bacterium
+67	WP_462638756	60.534124629080125	98.5207100591716	1.92621e-136	401.364	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp. bp-362
+68	WP_143946516	60.526315789473685	100.0	1.69606e-135	399.053	FAD-binding oxidoreductase	Verticiella sediminum
+69	WP_299763253	59.82142857142857	98.5207100591716	3.33768e-135	398.282	FAD-binding oxidoreductase	Ramlibacter sp.
+70	MIW0857239	58.92857142857143	98.5207100591716	8.71442e-135	397.127	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+71	HEX2545022	60.11904761904761	98.22485207100591	1.68198e-134	396.356	FAD-binding oxidoreductase	Ramlibacter sp.
+72	WP_003054599	57.3134328358209	98.22485207100591	1.71014e-134	396.356	terephthalate 1,2-dioxygenase reductase TphA1I	Comamonas testosteroni
+73	MBC7704948	58.03571428571429	98.5207100591716	3.34168e-134	395.586	2Fe-2S iron-sulfur cluster binding domain-containing protein	Rhodoferax sp.
+74	MBO9513425	59.29203539823009	98.5207100591716	4.43279e-134	395.586	2Fe-2S iron-sulfur cluster binding domain-containing protein	Variovorax sp.
+75	WP_135283203	58.333333333333336	98.5207100591716	1.22885e-133	394.43	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter rhizophilus
+76	MIV2255589	59.523809523809526	98.5207100591716	1.38319e-133	394.045	FAD-binding oxidoreductase	Ramlibacter sp.
+77	WP_034398469	60.0	96.7455621301775	2.14547e-133	394.045	FAD-binding oxidoreductase	Comamonas thiooxydans
+78	WP_147912293	58.753709198813056	98.5207100591716	3.42566e-133	393.275	FAD-binding oxidoreductase	Ottowia flava
+79	MBC5763051	58.333333333333336	98.5207100591716	3.90559e-133	392.889	2Fe-2S iron-sulfur cluster binding domain-containing protein	Ramlibacter albus
+80	MIU5216202	60.11904761904761	98.5207100591716	5.23596e-133	392.504	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+81	WP_295852968	61.111111111111114	99.70414201183432	6.67105e-133	392.504	FAD-binding oxidoreductase	uncultured Xylophilus sp.
+82	MBC7469501	56.14035087719298	98.5207100591716	1.10275e-132	391.734	2Fe-2S iron-sulfur cluster binding domain-containing protein	Ramlibacter sp.
+83	MIV3599708	59.64391691394659	98.5207100591716	1.29913e-132	391.734	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+84	MDB5872746	57.738095238095234	98.5207100591716	2.03701e-132	391.349	Ferredoxin--NAD(+) reductase-like protein	Ramlibacter sp.
+85	MBC7435018	56.85131195335277	98.81656804733728	2.29294e-132	390.963	2Fe-2S iron-sulfur cluster binding domain-containing protein	Ramlibacter sp.
+86	MIV6045754	59.1044776119403	98.22485207100591	2.88427e-132	390.578	2Fe-2S iron-sulfur cluster-binding protein	Variovorax sp.
+87	WP_201174478	59.05044510385756	98.81656804733728	3.11351e-132	390.578	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter ginsenosidimutans
+88	WP_324397299	54.46428571428571	98.22485207100591	9.16422e-132	389.808	2Fe-2S iron-sulfur cluster-binding protein	Comamonadaceae
+89	MHT4001154	57.60233918128655	98.5207100591716	1.36324e-131	389.037	FAD-binding oxidoreductase	Curvibacter sp. D44
+90	WP_376849747	57.60233918128655	98.5207100591716	2.8604e-131	388.267	2Fe-2S iron-sulfur cluster-binding protein	Caenimonas terrae
+91	MGY4830149	57.738095238095234	98.5207100591716	2.88664e-131	388.267	FAD-binding oxidoreductase	Sphaerotilaceae bacterium SBD11-9
+92	MIU6678334	60.23738872403561	98.5207100591716	3.18489e-131	387.882	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+93	WP_013900996	59.76331360946746	99.11242603550295	4.13426e-131	388.267	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter tataouinensis
+94	MDB5943919	57.44047619047619	98.5207100591716	9.60041e-131	386.726	Ferredoxin--NAD(+) reductase-like protein	Ramlibacter sp.
+95	WP_325108540	56.886227544910184	97.92899408284023	9.74014e-131	386.726	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+96	WP_332824266	56.97329376854599	98.81656804733728	1.03817e-130	386.726	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+97	WP_340280610	57.738095238095234	98.5207100591716	1.22729e-130	386.726	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp. AN1015
+98	MIW2496819	59.05044510385756	98.81656804733728	2.13496e-130	385.956	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.
+99	MES2051477	57.738095238095234	98.5207100591716	4.43859e-130	385.185	FAD-binding oxidoreductase	Pseudomonadota bacterium
+100	WP_332825682	59.34718100890207	98.5207100591716	5.069e-130	385.185	2Fe-2S iron-sulfur cluster-binding protein	Ramlibacter sp.

@@ -1,0 +1,63 @@
+LOCUS       GAP38917                 338 aa            linear   BCT 05-AUG-2023
+DEFINITION  2-polyprenylphenol hydroxylase and related flavodoxin
+            oxidoreductase/CDP-6-deoxy-delta-3,4-glucoseen reductase-like
+            [Pseudideonella sakaiensis].
+ACCESSION   GAP38917
+VERSION     GAP38917.1
+DBLINK      BioProject: PRJDB4046
+            BioSample: SAMD00034998
+DBSOURCE    accession BBYR01000104.1
+KEYWORDS    .
+SOURCE      Pseudideonella sakaiensis
+  ORGANISM  Pseudideonella sakaiensis
+            Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria;
+            Burkholderiales; Sphaerotilaceae; Pseudideonella.
+REFERENCE   1
+  AUTHORS   Yoshida,S., Hiraga,K., Takehana,T., Taniguchi,I., Yamaji,H.,
+            Maeda,Y., Toyohara,K., Miyamoto,K., Kimura,Y. and Oda,K.
+  TITLE     A bacterium that degrades and assimilates poly(ethylene
+            terephthalate)
+  JOURNAL   Science 351 (6278), 1196-1199 (2016)
+   PUBMED   26965627
+  REMARK    DOI:10.1126/science.aad6359
+REFERENCE   2  (residues 1 to 338)
+  AUTHORS   Yoshida,S. and Miyamoto,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-JUL-2015) Contact:Shosuke Yoshida Kyoto University,
+            Department of Polymer Chemistry, Graduate School of Engineering;
+            302 Katsura Int'tech Center Kyotodaigaku-Katsura, Nishikyo-ku,
+            Kyoto, Kyoto 615-8530, Japan
+COMMENT     ##Genome-Assembly-Data-START##
+            Assembly Method       :: CLC Genomics Workbench v. 6.5.1
+            Genome Coverage       :: 1050x
+            Sequencing Technology :: llumina Genome Analyzer IIx
+            ##Genome-Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..338
+                     /organism="Pseudideonella sakaiensis"
+                     /strain="201-F6"
+                     /type_material="type strain of Ideonella sakaiensis"
+                     /db_xref="taxon:1547922"
+                     /note="contig: ISCTG104"
+     Protein         1..338
+                     /product="2-polyprenylphenol hydroxylase and related
+                     flavodoxin oxidoreductase/CDP-6-deoxy-delta-3,4-glucoseen
+                     reductase-like"
+     Region          1..328
+                     /region_name="PRK07609"
+                     /note="CDP-6-deoxy-delta-3,4-glucoseen reductase;
+                     Validated"
+                     /db_xref="CDD:181058"
+     CDS             1..338
+                     /locus_tag="ISF6_0230"
+                     /coded_by="BBYR01000104.1:8003..9019"
+                     /transl_table=11
+ORIGIN      
+        1 mnhritiegs daafdcgpaq svldaalrag ielpyscrkg vcgncagava egevaglggp
+       61 irnescapdq vlfcmcaprg dlrirpaawh rvdpsarkrf takvfrnqla apdvsvlqlr
+      121 lpagqrarfq agqylqlalp dgstrcysma npphendtlt lhvrhvpgga fsarvpglap
+      181 gdaievelpf gavtleadar rpivfvvggt gfaparsild dmarwrverp itliwgarra
+      241 egiylrpaia kwqrqwpqgf rfvealsgea regafagrvd aalrahcpdl sghelyccgs
+      301 pgmvqsvrea avqalglpaa rfhadvfvng paagavpa
+//
+
