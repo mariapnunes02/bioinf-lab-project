@@ -46,7 +46,7 @@ No Jupyter, escolher *Kernel → Restart Kernel and Run All Cells*.
 
 O `environment.yml` já instala o MAFFT. Em alternativa, `pip install -r requirements.txt` instala só os pacotes de Python; nesse caso o notebook usa o alinhamento guardado em `data/`.
 
-Os resultados demorados, como o BLAST, estão guardados em `data/` e o notebook carrega-os. Para repetir uma consulta, apaga-se o ficheiro correspondente e corre-se de novo. É preciso internet, porque as secções 5.1 (UniProt) e 7.7 (AlphaFold) ainda fazem sempre um pedido.
+Os resultados demorados, como o BLAST, estão guardados em `data/` e o notebook carrega-os. Com esses ficheiros presentes, o notebook corre sem internet. Para repetir uma consulta, apaga-se o ficheiro correspondente e corre-se de novo, com ligação à internet.
 
 ## Estrutura de pastas
 
@@ -95,16 +95,19 @@ PETase/
 | `results/blast/blast_homolog_structures.csv` | Estruturas do PDB de homólogos de outras espécies |
 | `results/blast/blast_summary.json` | Parâmetros, critérios e contagens do BLAST |
 | `data/raw/uniprot/<acesso>.txt` | Registo UniProt da proteína |
+| `data/raw/uniprot/pesquisa_WP_054022242.json` | Resposta da pesquisa no UniProt pelo acesso do NCBI |
 | `data/raw/interpro/<acesso>.json` | Correspondências InterPro, da proteína e dos homólogos revistos |
 | `data/raw/pdb/<PDB ID>.cif` | Estruturas experimentais usadas |
 | `data/raw/pdb/AF-<acesso>.pdb` | Modelo predito do AlphaFold |
+| `data/raw/pdb/AF-<acesso>.json` | Ficha do modelo do AlphaFold (versão e confiança global) |
 | `data/raw/taxonomy_lineages.json` | Linhagens taxonómicas dos organismos da árvore |
 | `data/processed/alignment/homologos_selecionados.faa` | Sequências completas dos homólogos escolhidos |
 | `data/processed/alignment/entrada_mafft.faa` | Sequências dadas ao MAFFT (query + homólogos) |
 | `data/processed/alignment/alinhamento_mafft.faa` | Alinhamento múltiplo (MAFFT L-INS-i), em FASTA |
 | `data/processed/alignment/alinhamento_mafft.aln` | O mesmo alinhamento em Clustal (para Jalview/AliView) |
-| `data/processed/alignment/alinhamento_mafft.phy` | O mesmo alinhamento em PHYLIP-relaxado (para IQ-TREE/RAxML-NG) |
+| `data/processed/alignment/alinhamento_mafft.phy` | O mesmo alinhamento completo em PHYLIP-relaxado |
 | `data/processed/alignment/alinhamento_aparado.faa` | Alinhamento sem as colunas com mais de 50% de lacunas, usado na árvore |
+| `data/processed/alignment/alinhamento_aparado.phy` | O alinhamento aparado em PHYLIP-relaxado (para IQ-TREE/RAxML-NG) |
 | `results/uniprot/uniprot_comments.csv` | Comentários funcionais e nível de evidência |
 | `results/uniprot/uniprot_sites.csv` | Sítio ativo, ligação ao substrato, pontes dissulfureto, péptido sinal |
 | `results/uniprot/uniprot_mutagenesis.csv` | Mutações com efeito medido na literatura |
@@ -129,7 +132,7 @@ PETase/
 | `results/phylogeny/distancias_a_query.csv` | Distância de cada sequência à PETase |
 | `results/phylogeny/concordancia_com_taxonomia.csv` | Concordância entre a árvore e a taxonomia |
 | `results/phylogeny/phylogeny_summary.json` | Resumo do alinhamento e da filogenia |
-| `results/structure/estrutura_3d_sitio_ativo.png` | Figura 3D: esqueleto da proteína com o sítio ativo e a bolsa marcados |
+| `results/structure/estrutura_3d_sitio_ativo.png` | Figura 3D: esqueleto da proteína com a tríade, a bolsa e as posições mutadas identificadas |
 | `results/protein/protein_properties.csv` | Massa, ponto isoelétrico, GRAVY e cisteínas do precursor, do péptido sinal e da proteína madura |
 | `data/processed/nucleotide/PETase_upstream.fna` | 300 pb antes do codão de iniciação (região promotora) |
 | `results/regulation/reguladores_vizinhos.csv` | Reguladores transcricionais anotados perto do gene |
@@ -142,19 +145,16 @@ PETase/
 
 ## Estado atual
 
-Trabalho em curso. Falta:
+Trabalho em curso. O notebook foi testado de cima a baixo em 29/12/2026, num ambiente criado a partir do `environment.yml`, com os ficheiros guardados em `data/`. As pesquisas BLAST não foram repetidas nesse teste.
 
-- testar o notebook de raiz num ambiente limpo;
-- guardar em ficheiro as duas consultas que ainda dependem da internet;
-- confirmar o E-value da assinatura Pfam `PF12740`, que a API do InterPro devolve como 0.
+Por resolver:
 
-Erros já identificados e ainda por corrigir:
+- **6.5, 7.10, 8.5 e 8.9:** falta o texto que explica a célula.
 
-- **8.2:** o texto indica 33 sequências, mas o alinhamento tem 32;
-- **8.3:** o ficheiro PHYLIP exportado contém o alinhamento completo (503 colunas) e não o aparado (294), ao contrário do que diz o texto da secção 8.6;
-- **8.6:** o texto e o eixo da figura apresentam as distâncias da árvore como corrigidas para substituições múltiplas, mas são distâncias BLOSUM62 sem essa correção;
-- **8.7:** *Streptomyces coelicolor* ficou sem filo atribuído, e há famílias (Burkholderiaceae e Sphaerotilaceae) contadas como géneros;
-- **12:** a linha da tabela da turma lista todas as reações Rhea do registo UniProt, em vez de destacar a da hidrólise do PET (`RHEA:49528`).
+## Limitações
+
+- **4.8 e 4.12, género:** o "género" usado na contagem e na seleção é a primeira palavra do nome do organismo. Alguns nomes começam por uma família ou por outro grupo (por exemplo, `Burkholderiaceae bacterium`). O limite de 3 sequências aplica-se a essa palavra. Usar o género da taxonomia do NCBI mudaria algumas das 32 sequências selecionadas.
+- **8.6, bootstrap:** as réplicas não têm semente fixa, por isso os valores de suporte variam se a árvore for refeita. Com a árvore guardada em `results/phylogeny/arvore_nj.newick`, os valores mantêm-se.
 
 ## Créditos
 
@@ -170,6 +170,9 @@ Ferramentas: Claude (incluindo Claude Code) e ChatGPT.
 | Secções 9 a 12 | Maior utilização de IA na escrita do código. |
 | Textos explicativos | Escritos com apoio de IA. |
 | Organização da pasta, README e revisão do notebook | Feitas com apoio de IA. |
+| Correções de 29/12/2026: código | Escritas pelo Claude Code, a meu pedido: respostas guardadas em ficheiro (5.1 e 7.7), indicação do E-value 0 (6.2 e 12), identificação do mutante e do ligando (7.5), etiquetas da figura 3D (7.9), exportação PHYLIP (8.3 e 8.9), taxonomia (8.7), figura da árvore (8.8), reação na tabela da turma (12), caminhos relativos em todo o notebook e remoção das conclusões escritas pelos `print` (2.5, 7.7, 8.7 e 10.2). |
+| Correções de 29/12/2026: textos | O Claude Code reescreveu ou encurtou textos explicativos das secções 1 a 8, 10 e 11. |
+| Correções de 29/12/2026: testes | O Claude Code criou o ambiente, correu o notebook, comparou os resultados e recalculou o E-value do `PF12740` com o HMMER (`pyhmmer`), fora do notebook. |
 
 ### Código de outros grupos
 

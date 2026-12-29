@@ -1,5 +1,5 @@
 {
-    "analysis_date": "2026-12-27",
+    "analysis_date": "2026-12-29",
     "n_sequences": 32,
     "alignment_columns": 503,
     "alignment_tool": "MAFFT L-INS-i (--localpair --maxiterate 1000)",
@@ -55,10 +55,10 @@
         {
             "Agrupamento": "Filo",
             "Grupo": "Actinomycetota",
-            "Sequências": 11,
+            "Sequências": 12,
             "Folhas no clado do antepassado comum": 13,
             "Forma um grupo próprio": false,
-            "Folhas de outros grupos no clado": "A0AA82WPD4_unidentified_prokaryotic; Q9L2J6_S.coelicolor"
+            "Folhas de outros grupos no clado": "A0AA82WPD4_unidentified_prokaryotic"
         },
         {
             "Agrupamento": "Filo",
@@ -75,14 +75,6 @@
             "Folhas no clado do antepassado comum": 6,
             "Forma um grupo próprio": false,
             "Folhas de outros grupos no clado": "GAA1866712_A.iriomotensis; Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_468429556_S.sp."
-        },
-        {
-            "Agrupamento": "Género",
-            "Grupo": "Burkholderiaceae",
-            "Sequências": 2,
-            "Folhas no clado do antepassado comum": 2,
-            "Forma um grupo próprio": true,
-            "Folhas de outros grupos no clado": ""
         },
         {
             "Agrupamento": "Género",
@@ -110,14 +102,6 @@
         },
         {
             "Agrupamento": "Género",
-            "Grupo": "Sphaerotilaceae",
-            "Sequências": 3,
-            "Folhas no clado do antepassado comum": 12,
-            "Forma um grupo próprio": false,
-            "Folhas de outros grupos no clado": "BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; WP_054022242.1_P.sakaiensis; WP_201805836_P.sp.; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus; WP_480315472_P.sp.; WP_480326161_P.sp."
-        },
-        {
-            "Agrupamento": "Género",
             "Grupo": "Streptomyces",
             "Sequências": 3,
             "Folhas no clado do antepassado comum": 3,
@@ -138,6 +122,7 @@
         "alignment_clustal": "data/processed/alignment/alinhamento_mafft.aln",
         "alignment_phylip": "data/processed/alignment/alinhamento_mafft.phy",
         "alignment_trimmed": "data/processed/alignment/alinhamento_aparado.faa",
+        "alignment_trimmed_phylip": "data/processed/alignment/alinhamento_aparado.phy",
         "tree_newick": "results/phylogeny/arvore_nj.newick"
     }
 }

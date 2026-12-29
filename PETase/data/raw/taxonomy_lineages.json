@@ -184,7 +184,18 @@
     "family": "Sphaerotilaceae",
     "no rank": "unclassified Sphaerotilaceae"
   },
-  "Streptomyces coelicolor A3(2)": null,
+  "Streptomyces coelicolor A3(2)": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Kitasatosporales",
+    "family": "Streptomycetaceae",
+    "genus": "Streptomyces",
+    "species group": "Streptomyces albidoflavus group",
+    "species": "Streptomyces coelicolor"
+  },
   "Streptomyces sp. NPDC051740": {
     "cellular root": "cellular organisms",
     "domain": "Bacteria",
