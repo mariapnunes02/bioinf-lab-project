@@ -1,0 +1,264 @@
+{
+  "count": 7,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "metadata": {
+        "accession": "G3DSA:3.40.50.1820",
+        "name": "alpha/beta hydrolase",
+        "source_database": "cathgene3d",
+        "type": "homologous_superfamily",
+        "integrated": "IPR029058",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "a0aa82wpd4",
+          "protein_length": 259,
+          "source_database": "reviewed",
+          "organism": "2725",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1,
+                  "end": 259,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "5zrqA00",
+              "score": 1.6e-85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR029058",
+        "name": "Alpha/Beta hydrolase fold",
+        "source_database": "interpro",
+        "type": "homologous_superfamily",
+        "integrated": null,
+        "member_databases": {
+          "cathgene3d": {
+            "G3DSA:3.40.50.1820": "alpha/beta hydrolase"
+          },
+          "ssf": {
+            "SSF53474": "alpha/beta-Hydrolases"
+          }
+        },
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "a0aa82wpd4",
+          "protein_length": 259,
+          "source_database": "reviewed",
+          "organism": "2725",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 1,
+                  "end": 259,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR041127",
+        "name": "PET hydrolase/cutinase-like",
+        "source_database": "interpro",
+        "type": "domain",
+        "integrated": null,
+        "member_databases": {
+          "pfam": {
+            "PF12740": "PET hydrolase-like"
+          }
+        },
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "a0aa82wpd4",
+          "protein_length": 259,
+          "source_database": "reviewed",
+          "organism": "2725",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 2,
+                  "end": 258,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "IPR050261",
+        "name": "FrsA/Cutinase/Hydrolase-like",
+        "source_database": "interpro",
+        "type": "family",
+        "integrated": null,
+        "member_databases": {
+          "panther": {
+            "PTHR22946": "FrsA esterase"
+          }
+        },
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "a0aa82wpd4",
+          "protein_length": 259,
+          "source_database": "reviewed",
+          "organism": "2725",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 34,
+                  "end": 233,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": null,
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PF12740",
+        "name": "PET hydrolase-like",
+        "source_database": "pfam",
+        "type": "domain",
+        "integrated": "IPR041127",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "a0aa82wpd4",
+          "protein_length": 259,
+          "source_database": "reviewed",
+          "organism": "2725",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 2,
+                  "end": 258,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "PF12740",
+              "score": 4.5e-112
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "PTHR22946",
+        "name": "FrsA esterase",
+        "source_database": "panther",
+        "type": "family",
+        "integrated": "IPR050261",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "a0aa82wpd4",
+          "protein_length": 259,
+          "source_database": "reviewed",
+          "organism": "2725",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 34,
+                  "end": 233,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": true,
+              "model": "PTHR22946:SF9",
+              "score": 1.4e-20,
+              "subfamily": {
+                "accession": "PTHR22946:SF9",
+                "name": "POLYKETIDE TRANSFERASE AF380"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "accession": "SSF53474",
+        "name": "alpha/beta-Hydrolases",
+        "source_database": "ssf",
+        "type": "homologous_superfamily",
+        "integrated": "IPR029058",
+        "member_databases": null,
+        "go_terms": null
+      },
+      "proteins": [
+        {
+          "accession": "a0aa82wpd4",
+          "protein_length": 259,
+          "source_database": "reviewed",
+          "organism": "2725",
+          "in_alphafold": true,
+          "entry_protein_locations": [
+            {
+              "fragments": [
+                {
+                  "start": 5,
+                  "end": 246,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "representative": false,
+              "model": "0039526",
+              "score": 1.34e-43
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

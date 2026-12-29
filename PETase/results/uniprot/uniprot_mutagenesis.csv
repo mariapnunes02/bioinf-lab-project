@@ -1,0 +1,21 @@
+Posição,Referência,Mutação,Alteração,Efeito medido,PubMed,Confere com a referência
+87,Y,A,Y87A,Displays increased enzymatic activity on PET bottle. Displays decreased enzymatic activity on PET film and on BHET.,29374183; 29603535,True
+93,S,M,S93M,Increases activity towards 1-naphthyl butyrate.,30502092,True
+119,Q,A,Q119A,Displays decreased enzymatic activity on PET bottle and on BHET.,29603535,True
+121,S,E,S121E,Displays increased thermostability and increased PET degradation activity by 14-fold at 40 degrees Celsius; when associated with H-186 and A-280.,,True
+159,W,A,W159A,Displays decreased enzymatic activity on PET film and on BHET.,29374183,True
+159,W,F,W159F,Increases activity towards 1-naphthyl butyrate.,30502092,True
+159,W,H,W159H,Displays increased enzymatic activity on PET bottle and on BHET. Exhibits improved PET and PEF degradation capacity relative to wild-type PETase; when associated with F-238.,29603535; 29666242,True
+160,S,A,S160A,Loss of enzymatic activity on PET bottle and on BHET.,29374183; 29603535,True
+161,M,A,M161A,Displays decreased enzymatic activity on PET bottle and on BHET.,29603535,True
+185,W,A,W185A,Exhibits highly impaired PET degradation capacity relative to wild-type PETase. Also displays decreased enzymatic activity on BHET.,29374183; 29603535; 29666242,True
+186,D,H,D186H,Displays increased thermostability and increased PET degradation activity by 14-fold at 40 degrees Celsius; when associated with E-121 and A-280.,,True
+203,C,A,C203A,Displays decreased enzymatic activity on PET film and on BHET; when associated with A-239.,29374183,True
+206,D,A,D206A,Loss of enzymatic activity on PET bottle and on BHET.,29374183; 29603535,True
+214,S,H,S214H,Displays increased enzymatic activity on PET bottle.,29603535,True
+237,H,A,H237A,Loss of enzymatic activity on PET bottle and on BHET.,29374183; 29603535,True
+238,S,F,S238F,Displays decreased enzymatic activity on PET film and on BHET. Exhibits improved PET and PEF degradation capacity relative to wild-type PETase; when associated with H-159.,29374183; 29666242,True
+239,C,A,C239A,Displays decreased enzymatic activity on PET film and on BHET; when associated with A-203.,29374183,True
+241,N,A,N241A,Displays decreased enzymatic activity on PET film and on BHET.,29374183,True
+241,N,F,N241F,Increases activity towards 1-naphthyl butyrate.,30502092,True
+280,R,A,R280A,Displays increased enzymatic activity on PET film. Displays increased thermostability and increased PET degradation activity by 14-fold at 40 degrees Celsius; when associated with E-121 and H-186.,29374183,True

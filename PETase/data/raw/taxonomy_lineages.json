@@ -1,0 +1,256 @@
+{
+  "Acidovorax delafieldii": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Comamonadaceae",
+    "genus": "Acidovorax"
+  },
+  "Amycolatopsis japonica": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Pseudonocardiales",
+    "family": "Pseudonocardiaceae",
+    "genus": "Amycolatopsis",
+    "species group": "Amycolatopsis japonica group"
+  },
+  "Amycolatopsis mediterranei S699": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Pseudonocardiales",
+    "family": "Pseudonocardiaceae",
+    "genus": "Amycolatopsis",
+    "species": "Amycolatopsis mediterranei"
+  },
+  "Asanoa iriomotensis": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Micromonosporales",
+    "family": "Micromonosporaceae",
+    "genus": "Asanoa"
+  },
+  "Burkholderiaceae bacterium": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Burkholderiaceae",
+    "no rank": "unclassified Burkholderiaceae"
+  },
+  "Caldimonas brevitalea": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "genus": "Caldimonas"
+  },
+  "Halopseudomonas laoshanensis": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Gammaproteobacteria",
+    "order": "Pseudomonadales",
+    "family": "Pseudomonadaceae",
+    "genus": "Halopseudomonas"
+  },
+  "Halopseudomonas sp.": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Gammaproteobacteria",
+    "order": "Pseudomonadales",
+    "family": "Pseudomonadaceae",
+    "genus": "Halopseudomonas",
+    "no rank": "unclassified Halopseudomonas"
+  },
+  "Moraxella sp. TA144": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Gammaproteobacteria",
+    "order": "Moraxellales",
+    "family": "Moraxellaceae",
+    "genus": "Moraxella",
+    "no rank": "unclassified Moraxella"
+  },
+  "Piscinibacter sp. HJYY11": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "genus": "Piscinibacter",
+    "no rank": "unclassified Piscinibacter"
+  },
+  "Piscinibacter sp. PDB1-1": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "genus": "Piscinibacter",
+    "no rank": "unclassified Piscinibacter"
+  },
+  "Piscinibacter sp. PDB5-1": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "genus": "Piscinibacter",
+    "no rank": "unclassified Piscinibacter"
+  },
+  "Pseudideonella sakaiensis": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "genus": "Pseudideonella"
+  },
+  "Pseudomonadota bacterium": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "no rank": "unclassified Pseudomonadota"
+  },
+  "Rhizobacter gummiphilus": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "genus": "Rhizobacter"
+  },
+  "Rhizobacter sp.": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "genus": "Rhizobacter",
+    "no rank": "unclassified Rhizobacter"
+  },
+  "Sphaerotilaceae bacterium SBD10-2": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "no rank": "unclassified Sphaerotilaceae"
+  },
+  "Sphaerotilaceae bacterium SBD10-3": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Pseudomonadati",
+    "phylum": "Pseudomonadota",
+    "class": "Betaproteobacteria",
+    "order": "Burkholderiales",
+    "family": "Sphaerotilaceae",
+    "no rank": "unclassified Sphaerotilaceae"
+  },
+  "Streptomyces coelicolor A3(2)": null,
+  "Streptomyces sp. NPDC051740": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Kitasatosporales",
+    "family": "Streptomycetaceae",
+    "genus": "Streptomyces",
+    "no rank": "unclassified Streptomyces"
+  },
+  "Streptomyces sp. NPDC107665": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Kitasatosporales",
+    "family": "Streptomycetaceae",
+    "genus": "Streptomyces",
+    "no rank": "unclassified Streptomyces"
+  },
+  "Thermobifida alba": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Streptosporangiales",
+    "family": "Nocardiopsidaceae",
+    "genus": "Thermobifida"
+  },
+  "Thermobifida cellulosilytica": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Streptosporangiales",
+    "family": "Nocardiopsidaceae",
+    "genus": "Thermobifida"
+  },
+  "Thermobifida fusca": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Streptosporangiales",
+    "family": "Nocardiopsidaceae",
+    "genus": "Thermobifida"
+  },
+  "Thermobifida fusca YX": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "kingdom": "Bacillati",
+    "phylum": "Actinomycetota",
+    "class": "Actinomycetes",
+    "order": "Streptosporangiales",
+    "family": "Nocardiopsidaceae",
+    "genus": "Thermobifida",
+    "species": "Thermobifida fusca"
+  },
+  "unidentified prokaryotic organism": {
+    "cellular root": "cellular organisms",
+    "domain": "Bacteria",
+    "no rank": "environmental samples"
+  }
+}

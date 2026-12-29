@@ -1,0 +1,124 @@
+{
+    "analysis_date": "2026-12-27",
+    "uniprot_accession": "A0A0K8P6T7",
+    "pdb_entries_for_this_protein": 57,
+    "structures_examined": [
+        "6EQE",
+        "8VEK",
+        "8H5K",
+        "5XH2",
+        "5XH3",
+        "8CRU",
+        "9M8H",
+        "7CY0",
+        "5YNS",
+        "5YFE"
+    ],
+    "wild_type_structure": "6EQE",
+    "ligand_structure": "5XH3",
+    "contact_distance_angstrom": 5.0,
+    "catalytic_residues": {
+        "160": "S",
+        "206": "D",
+        "237": "H"
+    },
+    "triad_intact": true,
+    "triad_distances": [
+        {
+            "Estrutura": "6EQE",
+            "Par": "Ser160 OG — His237 NE2",
+            "Distância (Å)": 2.94,
+            "Compatível com catálise": true
+        },
+        {
+            "Estrutura": "6EQE",
+            "Par": "His237 ND1 — Asp206 OD1",
+            "Distância (Å)": 3.07,
+            "Compatível com catálise": true
+        },
+        {
+            "Estrutura": "6EQE",
+            "Par": "His237 ND1 — Asp206 OD2",
+            "Distância (Å)": 2.66,
+            "Compatível com catálise": true
+        },
+        {
+            "Estrutura": "AlphaFold",
+            "Par": "Ser160 OG — His237 NE2",
+            "Distância (Å)": 2.89,
+            "Compatível com catálise": true
+        },
+        {
+            "Estrutura": "AlphaFold",
+            "Par": "His237 ND1 — Asp206 OD1",
+            "Distância (Å)": 3.01,
+            "Compatível com catálise": true
+        },
+        {
+            "Estrutura": "AlphaFold",
+            "Par": "His237 ND1 — Asp206 OD2",
+            "Distância (Å)": 2.69,
+            "Compatível com catálise": true
+        }
+    ],
+    "disulfide_bonds": [
+        {
+            "Par": "Cys203-Cys239",
+            "Distância S-S (Å)": 2.05,
+            "Ligada": true
+        },
+        {
+            "Par": "Cys273-Cys289",
+            "Distância S-S (Å)": 2.05,
+            "Ligada": true
+        }
+    ],
+    "pocket_positions": [
+        86,
+        87,
+        88,
+        89,
+        159,
+        160,
+        161,
+        185,
+        208,
+        209,
+        237
+    ],
+    "alphafold": {
+        "entry": "AF-A0A0K8P6T7-F1",
+        "version": 6,
+        "global_plddt": 94.19,
+        "residues_below_70": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+        ],
+        "rmsd_to_crystal_angstrom": 0.22
+    }
+}

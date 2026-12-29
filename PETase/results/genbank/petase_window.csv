@@ -1,0 +1,12 @@
+Position vs PETase,Locus tag,Product,Protein ID,Start,End,Strand,Length (aa),Gap to previous (bp),Same strand as PETase,Candidate operon
+-5,ABFT21_17755,LysR family transcriptional regulator,YDX79714.1,3947599,3948492,+,297.0,170.0,False,False
+-4,ABFT21_17760,type IV secretory system conjugative DNA transfer family protein,Não anotado,3948754,3949458,+,,261.0,False,False
+-3,ABFT21_17765,transposase,YDX79715.1,3949757,3951271,-,504.0,298.0,True,False
+-2,ABFT21_17770,helix-turn-helix transcriptional regulator,YDX79716.1,3951402,3952250,-,282.0,130.0,True,False
+-1,ABFT21_17775,dihydroorotase,YDX79717.1,3952280,3953335,+,351.0,29.0,False,False
+0,ABFT21_17780,poly(ethylene terephthalate) hydrolase,YDX79718.1,3953445,3954317,-,290.0,109.0,True,True
+1,ABFT21_17785,lipase secretion chaperone,YDX79719.1,3954696,3955289,+,197.0,378.0,False,False
+2,ABFT21_17790,helix-turn-helix transcriptional regulator,YDX79720.1,3955274,3955624,-,116.0,-16.0,True,False
+3,ABFT21_17795,transposase,YDX79721.1,3955949,3957463,-,504.0,324.0,True,False
+4,ABFT21_17800,helix-turn-helix domain-containing protein,YDX79722.1,3957594,3957863,-,89.0,130.0,True,False
+5,ABFT21_17805,DMT family transporter,YDX79723.1,3958164,3959069,+,301.0,300.0,False,False

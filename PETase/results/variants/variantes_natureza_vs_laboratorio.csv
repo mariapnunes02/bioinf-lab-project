@@ -1,0 +1,23 @@
+Posição,Resíduo da query,Aminoácidos nos homólogos,Conservação (%),Varia na natureza,Sítio ativo,Bolsa (estrutura),Mutações em laboratório,Efeito medido,PubMed
+86,G,G31,100.0,False,False,True,,,
+87,Y,Y22F9,71.0,True,False,True,A,Displays increased enzymatic activity on PET bottle. Displays decreased enzymatic activity on PET film and on BHET.,29374183; 29603535
+88,T,T24V4L3,77.4,True,False,True,,,
+89,A,A19G6S6,61.3,True,False,True,,,
+93,S,S30D1,96.8,True,False,False,M,Increases activity towards 1-naphthyl butyrate.,30502092
+119,Q,Q29Y1D1,93.5,True,False,False,A,Displays decreased enzymatic activity on PET bottle and on BHET.,29603535
+121,S,D14A9S6P2,19.4,True,False,False,E,Displays increased thermostability and increased PET degradation activity by 14-fold at 40 degrees Celsius; when associated with H-186 and A-280.,
+159,W,W17H14,54.8,True,False,True,"A, F, H",Displays decreased enzymatic activity on PET film and on BHET.,29374183
+160,S,S31,100.0,False,True,True,A,Loss of enzymatic activity on PET bottle and on BHET.,29374183; 29603535
+161,M,M31,100.0,False,False,True,A,Displays decreased enzymatic activity on PET bottle and on BHET.,29603535
+185,W,W30Y1,96.8,True,False,True,A,Exhibits highly impaired PET degradation capacity relative to wild-type PETase. Also displays decreased enzymatic activity on BHET.,29374183; 29603535; 29666242
+186,D,N17H10D3S1,9.7,True,False,False,H,Displays increased thermostability and increased PET degradation activity by 14-fold at 40 degrees Celsius; when associated with E-121 and A-280.,
+203,C,C17A12G2,54.8,True,False,False,A,Displays decreased enzymatic activity on PET film and on BHET; when associated with A-239.,29374183
+206,D,D31,100.0,False,True,False,A,Loss of enzymatic activity on PET bottle and on BHET.,29374183; 29603535
+208,I,I24V7,77.4,True,False,True,,,
+209,A,A31,100.0,False,False,True,,,
+214,S,H29Y1S1,3.2,True,False,False,H,Displays increased enzymatic activity on PET bottle.,29603535
+237,H,H31,100.0,False,True,True,A,Loss of enzymatic activity on PET bottle and on BHET.,29374183; 29603535
+238,S,F16S10Y3L1,32.3,True,False,False,F,Displays decreased enzymatic activity on PET film and on BHET. Exhibits improved PET and PEF degradation capacity relative to wild-type PETase; when associated with H-159.,29374183; 29666242
+239,C,C17A8T2F2,54.8,True,False,False,A,Displays decreased enzymatic activity on PET film and on BHET; when associated with A-203.,29374183
+241,N,N29S1Q1,93.5,True,False,False,"A, F",Displays decreased enzymatic activity on PET film and on BHET.,29374183
+280,R,R8A5E4D4,25.8,True,False,False,A,Displays increased enzymatic activity on PET film. Displays increased thermostability and increased PET degradation activity by 14-fold at 40 degrees Celsius; when associated with E-121 and H-186.,29374183

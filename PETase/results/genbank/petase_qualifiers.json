@@ -1,0 +1,29 @@
+{
+    "locus_tag": [
+        "ABFT21_17780"
+    ],
+    "EC_number": [
+        "3.1.1.101"
+    ],
+    "inference": [
+        "COORDINATES: similar to AA sequence:RefSeq:WP_054022242.1"
+    ],
+    "note": [
+        "Derived by automated computational analysis using gene prediction method: Protein Homology."
+    ],
+    "codon_start": [
+        "1"
+    ],
+    "transl_table": [
+        "11"
+    ],
+    "product": [
+        "poly(ethylene terephthalate) hydrolase"
+    ],
+    "protein_id": [
+        "YDX79718.1"
+    ],
+    "translation": [
+        "MNFPRASRLMQAAVLGGLMAVSAAATAQTNPYARGPNPTAASLEASAGPFTVRSFTVSRPSGYGAGTVYYPTNAGGTVGAIAIVPGYTARQSSIKWWGPRLASHGFVVITIDTNSTLDQPSSRSSQQMAALRQVASLNGTSSSPIYGKVDTARMGVMGWSMGGGGSLISAANNPSLKAAAPQAPWDSSTNFSSVTVPTLIFACENDSIAPVNSSALPIYDSMSRNAKQFLEINGGSHSCANSGNSNQALIGKKGVAWMKRFMDNDTRYSTFACENPNSTRVSDFRTANCS"
+    ]
+}

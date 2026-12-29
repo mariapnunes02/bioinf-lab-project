@@ -1,0 +1,11 @@
+PDB ID,Título,Cadeia,Deslocamento,Resíduos observados,Intervalo (numeração UniProt),Diferenças face à referência,Nº de diferenças,Ligandos,Resolução (Å)
+6EQE,High resolution crystal structure of a polyethylene terephthalate degrading hydrolase from Ideonella sakaiensis,A,0.0,265,29-293,,0.0,,0.92
+8VEK,IsPETase - ACC mutant,A,0.0,262,29-290,T29S; D186A; N233C; S282C,4.0,,1.14
+8H5K,Crystal structure of PETase N37D/S121E/R132E/A171C/A180V/P181V/D186H/S193C/R224E/N233C/S242T/N246D/S282C mutant from Ideonella sakaiensis,A,0.0,260,31-290,P31S; Y32H; A33M; N37D; S121E; R132E; A171C; A180V; P181V; D186H; S193C; R224E; N233C; S242T; N246D; S282C,16.0,,1.2
+5XH2,Crystal structure of a novel PET hydrolase R103G/S131A mutant in complex with pNP from Ideonella sakaiensis 201-F6,A,29.0,261,29-289,T29M; R132G; S160A,3.0,,1.2
+5XH3,Crystal structure of a novel PET hydrolase R103G/S131A mutant in complex with HEMT from Ideonella sakaiensis 201-F6,A,29.0,261,30-290,R132G; S160A,2.0,856,1.3
+8CRU,PETase Ancestral Sequence Reconstruction 008,,,0,,sem correspondência declarada ao UniProt,,,1.3
+9M8H,Crystal structure of wild-type PETase,A,0.0,262,29-290,,0.0,,1.3
+7CY0,Crystal structure of S185H mutant PET hydrolase from Ideonella sakaiensis,A,29.0,261,30-290,R132G; S160A; S214H,3.0,,1.32
+5YNS,Crystal structure of PETase R280A mutant from Ideonella sakaiensis,A,0.0,264,30-293,N30G; P31S; Y32H; A33M; R280A,5.0,,1.36
+5YFE,Enzymatic and structural characterization of the poly (ethylene terephthalate) hydrolase PETase from I. sakaiensis,A,26.0,268,27-294,T72N; R224A; A287N,3.0,,1.39

@@ -1,0 +1,7 @@
+Registo,Tipo,Início,Fim,Nome,Nota,db_xref
+Anotação atual (GenBank),Protein,1,290,poly(ethylene terephthalate) hydrolase,,
+Anotação atual (GenBank),Region,40,237,COG4188,Predicted dienelactone hydrolase [General function prediction only],CDD:443342
+RefSeq (WP_),Protein,1,290,poly(ethylene terephthalate) hydrolase,,
+RefSeq (WP_),Region,40,237,COG4188,Predicted dienelactone hydrolase [General function prediction only],CDD:443342
+Anotação antiga (GenBank),Protein,1,290,lipase,,
+Anotação antiga (GenBank),Region,40,237,COG4188,Predicted dienelactone hydrolase [General function prediction only],CDD:443342

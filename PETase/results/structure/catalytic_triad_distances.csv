@@ -1,0 +1,7 @@
+Estrutura,Par,Distância (Å),Compatível com catálise
+6EQE,Ser160 OG — His237 NE2,2.94,True
+6EQE,His237 ND1 — Asp206 OD1,3.07,True
+6EQE,His237 ND1 — Asp206 OD2,2.66,True
+AlphaFold,Ser160 OG — His237 NE2,2.89,True
+AlphaFold,His237 ND1 — Asp206 OD1,3.01,True
+AlphaFold,His237 ND1 — Asp206 OD2,2.69,True

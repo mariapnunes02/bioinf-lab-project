@@ -1,0 +1,18 @@
+# Ambiente completo para correr PETase_analise_completa.ipynb de cima a baixo.
+# Criar com:  conda env create -f environment.yml
+#             conda activate petase
+#
+# Inclui o MAFFT, que é um programa externo e não um pacote de Python.
+name: petase
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.11
+  - biopython>=1.84
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - requests>=2.31
+  - notebook>=7.0
+  - ipykernel>=6.0
+  - mafft>=7.5

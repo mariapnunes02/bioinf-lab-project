@@ -1,0 +1,8 @@
+Proteína,Assinatura,Base de dados,Tipo,Nome,Entrada InterPro,Início,Fim,E-value
+A0A0K8P6T7,IPR050261,interpro,family,FrsA/Cutinase/Hydrolase-like,,27,247,
+A0A0K8P6T7,PTHR22946,panther,family,FrsA esterase,IPR050261,27,247,1.3e-20
+A0A0K8P6T7,IPR041127,interpro,domain,PET hydrolase/cutinase-like,,27,290,
+A0A0K8P6T7,PF12740,pfam,domain,PET hydrolase-like,IPR041127,27,290,0.0
+A0A0K8P6T7,G3DSA:3.40.50.1820,cathgene3d,homologous_superfamily,alpha/beta hydrolase,IPR029058,29,290,1.3e-90
+A0A0K8P6T7,IPR029058,interpro,homologous_superfamily,Alpha/Beta hydrolase fold,,29,290,
+A0A0K8P6T7,SSF53474,ssf,homologous_superfamily,alpha/beta-Hydrolases,IPR029058,37,277,1.26e-35

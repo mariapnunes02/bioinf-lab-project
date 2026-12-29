@@ -1,0 +1,84 @@
+Base de dados,Identificador,Informação
+EMBL,BBYR01000074,GAP38373.1 | - | Genomic_DNA
+RefSeq,WP_054022242.1,NZ_BBYR01000074.1
+PDB,5XFY,X-ray | 1.40 A | A=30-290
+PDB,5XFZ,X-ray | 1.55 A | A=30-290
+PDB,5XG0,X-ray | 1.58 A | A/B/C=30-290
+PDB,5XH2,X-ray | 1.20 A | A=30-290
+PDB,5XH3,X-ray | 1.30 A | A=30-290
+PDB,5XJH,X-ray | 1.54 A | A=34-290
+PDB,5YFE,X-ray | 1.39 A | A=27-290
+PDB,5YNS,X-ray | 1.36 A | A=34-290
+PDB,6ANE,X-ray | 2.02 A | A/B/C=28-290
+PDB,6EQD,X-ray | 1.70 A | A/B/C=1-290
+PDB,6EQE,X-ray | 0.92 A | A=1-290
+PDB,6EQF,X-ray | 1.70 A | A=1-290
+PDB,6EQG,X-ray | 1.80 A | A/B/C=1-290
+PDB,6EQH,X-ray | 1.58 A | A/B/C=1-290
+PDB,6IJ3,X-ray | 1.40 A | A=34-290
+PDB,6IJ4,X-ray | 1.86 A | A=34-290
+PDB,6IJ5,X-ray | 1.72 A | A=34-290
+PDB,6IJ6,X-ray | 1.95 A | A=34-290
+PDB,6ILW,X-ray | 1.57 A | A=28-290
+PDB,6ILX,X-ray | 1.45 A | A=28-290
+PDB,6KUO,X-ray | 1.90 A | A=34-290
+PDB,6KUQ,X-ray | 1.91 A | A=34-290
+PDB,6KUS,X-ray | 1.80 A | A=34-290
+PDB,6KY5,X-ray | 1.63 A | A/B=1-290
+PDB,6QGC,X-ray | 2.00 A | A/B/C/D=1-290
+PDB,7CQB,X-ray | 1.86 A | A=30-290
+PDB,7CY0,X-ray | 1.32 A | A=30-290
+PDB,7OSB,X-ray | 1.45 A | A/B/C=1-290
+PDB,7QVH,X-ray | 2.24 A | A/B/C=28-290
+PDB,7SH6,X-ray | 1.44 A | A=27-290
+PDB,7VWN,X-ray | 1.45 A | A=29-290
+PDB,7XTW,X-ray | 1.91 A | A=30-290
+PDB,8CRU,X-ray | 1.30 A | A=29-290
+PDB,8D1D,X-ray | 1.42 A | A/C/E=32-290
+PDB,8GU4,X-ray | 1.50 A | A=28-290
+PDB,8GU5,X-ray | 2.02 A | A=28-290
+PDB,8H5J,X-ray | 1.40 A | A/B=34-290
+PDB,8H5K,X-ray | 1.20 A | A=34-290
+PDB,8H5L,X-ray | 1.70 A | A/B/E=34-290
+PDB,8H5M,X-ray | 1.89 A | A=34-290
+PDB,8H5O,X-ray | 2.10 A | A=34-290
+PDB,8H83,X-ray | 1.92 A | A/B=2-290
+PDB,8J17,X-ray | 1.97 A | A/B/C=28-290
+PDB,8J45,X-ray | 1.49 A | A=30-290
+PDB,8J5N,X-ray | 2.00 A | A/D=1-290
+PDB,8VE9,X-ray | 1.60 A | A=30-290
+PDB,8VEK,X-ray | 1.14 A | A=30-290
+PDB,8VEL,X-ray | 1.62 A | A=30-290
+PDB,8VEM,X-ray | 1.71 A | A=30-290
+PDB,9LMS,X-ray | 1.71 A | A=30-290
+PDB,9LMT,X-ray | 1.50 A | A=30-290
+PDB,9LMU,X-ray | 1.57 A | A=30-290
+PDB,9LMV,X-ray | 1.57 A | A=30-290
+PDB,9LMW,X-ray | 1.50 A | A=30-290
+PDB,9LMX,X-ray | 1.40 A | A=30-290
+PDB,9M8H,X-ray | 1.30 A | A=28-290
+PDB,9M8I,X-ray | 2.49 A | A/B=28-290
+AlphaFoldDB,A0A0K8P6T7,-
+SMR,A0A0K8P6T7,-
+STRING,1547922.ISF6_4831,-
+ESTHER,idesa-peth,Polyesterase-lipase-cutinase
+KEGG,ag:GAP38373,-
+OrthoDB,4269629at2,-
+BioCyc,MetaCyc:MONOMER-19898,-
+BRENDA,3.1.1.101,14869
+SABIO-RK,A0A0K8P6T7,-
+Proteomes,UP000037660,Unassembled WGS sequence
+GO,GO:0005576,C:extracellular region | IEA:UniProtKB-SubCell
+GO,GO:0008126,F:acetylesterase activity | EXP:UniProtKB
+GO,GO:0106435,F:carboxylesterase activity | IEA:RHEA
+GO,GO:0052689,F:carboxylic ester hydrolase activity | IDA:UniProtKB
+GO,GO:0042178,P:xenobiotic catabolic process | IDA:UniProtKB
+FunFam,3.40.50.1820:FF:000256,Poly(ethylene terephthalate) hydrolase | 1
+Gene3D,3.40.50.1820,alpha/beta hydrolase | 1
+InterPro,IPR029058,AB_hydrolase_fold
+InterPro,IPR050261,FrsA_esterase-like
+InterPro,IPR041127,PET_hydrolase/cutinase-like
+PANTHER,PTHR22946,DIENELACTONE HYDROLASE DOMAIN-CONTAINING PROTEIN-RELATED | 1
+PANTHER,PTHR22946:SF9,POLYKETIDE TRANSFERASE AF380 | 1
+Pfam,PF12740,PETase | 1
+SUPFAM,SSF53474,alpha/beta-Hydrolases | 1

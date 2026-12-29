@@ -1,0 +1,11 @@
+Agrupamento,Grupo,Sequências,Folhas no clado do antepassado comum,Forma um grupo próprio,Folhas de outros grupos no clado
+Filo,Actinomycetota,11,13,False,A0AA82WPD4_unidentified_prokaryotic; Q9L2J6_S.coelicolor
+Filo,Pseudomonadota,18,32,False,A0AA82WPD4_unidentified_prokaryotic; D4Q9N1_T.alba; E9LVH8_T.cellulosilytica; E9LVH9_T.cellulosilytica; F7IX06_T.alba; G8GER6_T.fusca; G9BY57_unidentified_prokaryotic; GAA1866712_A.iriomotensis; P0DX29_A.mediterranei; Q47RJ6_T.fusca; Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_465457996_A.japonica; WP_468429556_S.sp.
+Género,Amycolatopsis,2,6,False,GAA1866712_A.iriomotensis; Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_468429556_S.sp.
+Género,Burkholderiaceae,2,2,True,
+Género,Halopseudomonas,2,2,True,
+Género,Piscinibacter,3,12,False,BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; MII2452341_S.bacterium; MII2452345_S.bacterium; MII2475321_S.bacterium; WP_054022242.1_P.sakaiensis; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus
+Género,Rhizobacter,3,4,False,WP_054022242.1_P.sakaiensis
+Género,Sphaerotilaceae,3,12,False,BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; WP_054022242.1_P.sakaiensis; WP_201805836_P.sp.; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus; WP_480315472_P.sp.; WP_480326161_P.sp.
+Género,Streptomyces,3,3,True,
+Género,Thermobifida,6,6,True,

@@ -1,0 +1,13 @@
+Proteína,É a query,Entradas InterPro,Nº de assinaturas,Organism,Identity (%)
+A0A0K8P6T7,True,"IPR029058, IPR041127, IPR050261",7,,
+E9LVH8,False,"IPR029058, IPR041127, IPR050261",7,Thermobifida cellulosilytica,51.7
+Q47RJ6,False,"IPR029058, IPR041127, IPR050261",7,Thermobifida fusca YX,51.1
+D4Q9N1,False,"IPR029058, IPR041127, IPR050261",7,Thermobifida alba,50.2
+F7IX06,False,"IPR029058, IPR041127, IPR050261",7,Thermobifida alba,50.2
+E9LVH9,False,"IPR029058, IPR041127, IPR050261",7,Thermobifida cellulosilytica,50.2
+G8GER6,False,"IPR029058, IPR041127, IPR050261",7,Thermobifida fusca,49.6
+G9BY57,False,"IPR029058, IPR041127, IPR050261",7,unidentified prokaryotic organism,48.9
+A0AA82WPD4,False,"IPR029058, IPR041127, IPR050261",7,unidentified prokaryotic organism,48.3
+Q9L2J6,False,"IPR006311, IPR029058, IPR041127, IPR050261",10,Streptomyces coelicolor A3(2),47.8
+P0DX29,False,"IPR029058, IPR041127, IPR050261",8,Amycolatopsis mediterranei S699,47.5
+P19833,False,"IPR029058, IPR041127, IPR050261",7,Moraxella sp. TA144,45.2

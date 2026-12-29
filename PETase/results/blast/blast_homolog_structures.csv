@@ -1,0 +1,44 @@
+PDB ID,Accession,Clean description,Organism,Identity (%),Query coverage (%),E-value
+8C65,8C65_A,"chain a, pbs(a) depolymerase",Acidovorax delafieldii,82.1,90.3,4.80252e-148
+7DZU,7DZU_A,"chain a, dlh domain-containing protein",Rhizobacter gummiphilus,81.6,84.5,1.33384e-126
+7DZT,7DZT_A,"chain a, dlh domain-containing protein",Rhizobacter gummiphilus,81.2,84.5,4.30041e-126
+7DZV,7DZV_A,"chain a, dlh domain-containing protein",Rhizobacter gummiphilus,81.2,84.5,5.53084e-126
+8AIR,8AIR_A,"chain a, rgcutii",Rhizobacter gummiphilus,65.6,88.3,3.57299e-108
+7CWQ,7CWQ_A,"chain a, dlh domain-containing protein",Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,63.4,89.7,8.21869e-115
+9PM2,9PM2_A,"chain a, poly(ethylene terephthalate) hydrolase",Thermobifida fusca,56.0,85.2,1.66517e-87
+9PM1,9PM1_A,"chain a, poly(ethylene terephthalate) hydrolase",Thermobifida fusca,55.6,85.2,1.68342e-87
+8IAN,8IAN_A,"chain a, pet hydrolase",Caldimonas taiwanensis,54.1,90.3,5.68757e-89
+7EC8,7EC8_A,"chain a, lipiaf5-2",uncultured bacterium,54.0,89.0,4.10411e-86
+7QJT,7QJT_A,"chain a, cutinase (711)",Thermobifida cellulosilytica TB100,53.9,87.6,3.6383e-84
+8IBI,8IBI_A,"chain a, pet hydrolase",Caldimonas taiwanensis,53.7,90.3,1.60125e-88
+8IBJ,8IBJ_A,"chain a, pet hydrolase",Caldimonas taiwanensis,53.7,90.3,3.07862e-88
+8OTU,8OTU_A,"chain a, dienelactone hydrolase domain-containing protein",Alkalilimnicola ehrlichii,53.6,87.9,3.73687e-88
+7VPA,7VPA_A,"chain a, hydrolase ple629",unclassified Marinobacter,53.2,87.6,7.81867e-90
+9QYA,9QYA_A,"chain a, polyester hydrolase leipzig 7 (phl7) variant r4m6",compost metagenome,52.5,88.6,1.80938e-78
+7ECB,7ECB_A,"chain a, lipiaf5-2",uncultured bacterium,52.5,89.0,2.51512e-86
+9QNM,9QNM_A,"chain a, polyester hydrolase leipzig 7 (phl-7), catalysis-deficient s131a mutant",compost metagenome,52.5,88.6,1.75635e-79
+7YKQ,7YKQ_A,"chain a, triacylglycerol lipase",Thermomonospora curvata DSM 43183,52.1,88.3,2.14127e-81
+7XTS,7XTS_A,"chain a, alpha/beta hydrolase",Thermobifida fusca,52.1,88.6,2.57095e-84
+7XTT,7XTT_A,"chain a, alpha/beta hydrolase",Thermobifida fusca,52.1,88.6,2.89781e-84
+9QT8,9QT8_A,"chain a, polyester hydrolase leipzig 7 (phl-7), catalysis-deficient s131a mutant",compost metagenome,52.1,88.6,6.85842e-78
+9QV8,9QV8_A,"chain a, polyester hydrolase leipzig 7 (phl-7), catalysis-deficient s131a mutant",compost metagenome,52.1,88.6,6.83974e-79
+8AIT,8AIT_A,"chain a, cutinase",Halopseudomonas bauzanensis,51.8,93.4,1.06383e-91
+9QVA,9QVA_A,"chain a, polyester hydrolase leipzig 7 (phl-7), catalysis-deficient s131a mutant",compost metagenome,51.7,88.6,3.14234e-77
+5ZOA,5ZOA_A,"chain a, bta-hydrolase 1",Thermobifida fusca,51.7,88.6,1.01386e-83
+5LUI,5LUI_A,"chain a, cutinase 1",Thermobifida cellulosilytica,51.7,88.6,9.38782e-84
+7XTU,7XTU_A,"chain a, alpha/beta hydrolase",Thermobifida fusca,51.3,88.6,5.1351e-83
+5LUL,5LUL_A,"chain a, cutinase 2",Thermobifida cellulosilytica,51.0,88.6,9.54124e-83
+7QJQ,7QJQ_A,"chain a, acetylxylan esterase",Thermobifida fusca,51.0,88.6,1.16309e-81
+5LUK,5LUK_A,"chain a, cutinase 2",Thermobifida cellulosilytica,50.6,88.6,3.84305e-82
+7VMD,7VMD_A,"chain a, hydrolase ple628",unclassified Marinobacter,50.6,87.6,1.86708e-87
+5LUJ,5LUJ_A,"chain a, cutinase 2",Thermobifida cellulosilytica,50.2,88.6,2.07624e-81
+3VIS,3VIS_A,"chain a, esterase",Thermobifida alba,50.2,87.6,5.93408e-78
+7QJS,7QJS_A,"chain a, cutinase 2",Thermobifida fusca YX,50.2,88.6,2.99868e-81
+6AID,6AID_A,"chain a, esterase",Thermobifida alba,50.2,87.6,4.35005e-78
+8A2C,8A2C_A,"chain a, pet40 s178a",unclassified Amycolatopsis,49.8,89.7,4.19275e-80
+9J8I,9J8I_A,"chain a, engineered pet hydrolase mtcutm9",Marinactinospora thermotolerans DSM 45154,49.4,88.3,1.1722e-79
+9VZR,9VZR_A,"chain a, pet hydrolase, mg8",Pseudomonas sp.,49.4,89.0,4.80833e-81
+7Z6B,7Z6B_A,"chain a, cutinase",Vibrio gazogenes DSM 21264 = NBRC 103151,49.4,90.3,8.28777e-84
+8AIS,8AIS_A,"chain a, lipase 1",Pseudomonas saudimassiliensis,49.3,99.7,7.70179e-95
+6SCD,6SCD_A,"chain a, polyester hydrolase",Halopseudomonas aestusnigri,48.2,99.7,1.2577e-83
+6SBN,6SBN_A,"chain a, polyester hydrolase",Halopseudomonas aestusnigri,47.9,99.7,7.15615e-83

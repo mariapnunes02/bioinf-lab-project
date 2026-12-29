@@ -1,0 +1,12 @@
+Ligando,Posição,Resíduo,Distância mínima (Å),Sítio ativo (UniProt),Liga o substrato (UniProt),Mutada em laboratório
+856,86,G,3.33,False,False,False
+856,87,Y,2.62,False,True,True
+856,88,T,4.3,False,False,False
+856,89,A,3.76,False,False,False
+856,159,W,3.21,False,False,True
+856,160,A,3.01,True,False,True
+856,161,M,2.93,False,True,True
+856,185,W,3.2,False,True,True
+856,208,I,3.6,False,False,False
+856,209,A,4.63,False,False,False
+856,237,H,2.78,True,False,True

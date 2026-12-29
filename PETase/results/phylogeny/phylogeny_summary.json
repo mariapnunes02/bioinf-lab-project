@@ -1,0 +1,143 @@
+{
+    "analysis_date": "2026-12-27",
+    "n_sequences": 32,
+    "alignment_columns": 503,
+    "alignment_tool": "MAFFT L-INS-i (--localpair --maxiterate 1000)",
+    "trimming": {
+        "max_gap_fraction": 0.5,
+        "columns_kept": 294,
+        "columns_removed": 209
+    },
+    "rooting": "outgroup: P19833_M.sp.",
+    "strong_support_threshold": 70,
+    "distance_model": "blosum62",
+    "tree_method": "neighbor-joining",
+    "bootstrap_replicates": 100,
+    "mean_conservation_percent": 61.7,
+    "conservation_by_group": [
+        {
+            "Grupo": "sítio ativo",
+            "Posições": 3,
+            "Conservação média (%)": 100.0
+        },
+        {
+            "Grupo": "bolsa de ligação",
+            "Posições": 11,
+            "Conservação média (%)": 85.3
+        },
+        {
+            "Grupo": "mutadas em laboratório",
+            "Posições": 17,
+            "Conservação média (%)": 65.1
+        },
+        {
+            "Grupo": "todas as posições",
+            "Posições": 290,
+            "Conservação média (%)": 61.7
+        }
+    ],
+    "catalytic_positions_conservation": {
+        "160": 100.0,
+        "206": 100.0,
+        "237": 100.0
+    },
+    "engineered_at_conserved_positions": [
+        93,
+        119,
+        160,
+        161,
+        185,
+        206,
+        237,
+        241
+    ],
+    "monophyly": [
+        {
+            "Agrupamento": "Filo",
+            "Grupo": "Actinomycetota",
+            "Sequências": 11,
+            "Folhas no clado do antepassado comum": 13,
+            "Forma um grupo próprio": false,
+            "Folhas de outros grupos no clado": "A0AA82WPD4_unidentified_prokaryotic; Q9L2J6_S.coelicolor"
+        },
+        {
+            "Agrupamento": "Filo",
+            "Grupo": "Pseudomonadota",
+            "Sequências": 18,
+            "Folhas no clado do antepassado comum": 32,
+            "Forma um grupo próprio": false,
+            "Folhas de outros grupos no clado": "A0AA82WPD4_unidentified_prokaryotic; D4Q9N1_T.alba; E9LVH8_T.cellulosilytica; E9LVH9_T.cellulosilytica; F7IX06_T.alba; G8GER6_T.fusca; G9BY57_unidentified_prokaryotic; GAA1866712_A.iriomotensis; P0DX29_A.mediterranei; Q47RJ6_T.fusca; Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_465457996_A.japonica; WP_468429556_S.sp."
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Amycolatopsis",
+            "Sequências": 2,
+            "Folhas no clado do antepassado comum": 6,
+            "Forma um grupo próprio": false,
+            "Folhas de outros grupos no clado": "GAA1866712_A.iriomotensis; Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_468429556_S.sp."
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Burkholderiaceae",
+            "Sequências": 2,
+            "Folhas no clado do antepassado comum": 2,
+            "Forma um grupo próprio": true,
+            "Folhas de outros grupos no clado": ""
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Halopseudomonas",
+            "Sequências": 2,
+            "Folhas no clado do antepassado comum": 2,
+            "Forma um grupo próprio": true,
+            "Folhas de outros grupos no clado": ""
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Piscinibacter",
+            "Sequências": 3,
+            "Folhas no clado do antepassado comum": 12,
+            "Forma um grupo próprio": false,
+            "Folhas de outros grupos no clado": "BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; MII2452341_S.bacterium; MII2452345_S.bacterium; MII2475321_S.bacterium; WP_054022242.1_P.sakaiensis; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus"
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Rhizobacter",
+            "Sequências": 3,
+            "Folhas no clado do antepassado comum": 4,
+            "Forma um grupo próprio": false,
+            "Folhas de outros grupos no clado": "WP_054022242.1_P.sakaiensis"
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Sphaerotilaceae",
+            "Sequências": 3,
+            "Folhas no clado do antepassado comum": 12,
+            "Forma um grupo próprio": false,
+            "Folhas de outros grupos no clado": "BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; WP_054022242.1_P.sakaiensis; WP_201805836_P.sp.; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus; WP_480315472_P.sp.; WP_480326161_P.sp."
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Streptomyces",
+            "Sequências": 3,
+            "Folhas no clado do antepassado comum": 3,
+            "Forma um grupo próprio": true,
+            "Folhas de outros grupos no clado": ""
+        },
+        {
+            "Agrupamento": "Género",
+            "Grupo": "Thermobifida",
+            "Sequências": 6,
+            "Folhas no clado do antepassado comum": 6,
+            "Forma um grupo próprio": true,
+            "Folhas de outros grupos no clado": ""
+        }
+    ],
+    "files": {
+        "alignment": "data/processed/alignment/alinhamento_mafft.faa",
+        "alignment_clustal": "data/processed/alignment/alinhamento_mafft.aln",
+        "alignment_phylip": "data/processed/alignment/alinhamento_mafft.phy",
+        "alignment_trimmed": "data/processed/alignment/alinhamento_aparado.faa",
+        "tree_newick": "results/phylogeny/arvore_nj.newick"
+    }
+}

@@ -1,0 +1,20 @@
+# Ficheiros do sistema
+.DS_Store
+
+# Jupyter e Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Descargas incompletas do BLAST
+*.tmp
+
+# Material que não faz parte do trabalho entregue
+aulas/
+practicalAssignment-*.pdf
+prompt_*.md
+guia_defesa.md

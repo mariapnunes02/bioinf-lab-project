@@ -1,0 +1,14 @@
+# Dependências do notebook PETase_analise_completa.ipynb
+# Instalar com:  pip install -r requirements.txt
+#
+# O MAFFT NÃO é um pacote de Python: instalar à parte, com
+#   conda install -c bioconda mafft      (ou)      brew install mafft
+# Sem o MAFFT, o notebook usa o alinhamento já guardado em
+# data/processed/alignment/alinhamento_mafft.faa
+
+biopython>=1.84
+pandas>=2.0
+matplotlib>=3.7
+requests>=2.31
+notebook>=7.0
+ipykernel>=6.0

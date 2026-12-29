@@ -1,0 +1,50 @@
+Database,Accession,Description,Origin,Identity (%),Query coverage (%),Query range,Substitutions (n),Substitutions
+pdb,6EQD_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,100.0,100.0,1-290,0,
+pdb,6QGC_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,100.0,100.0,1-290,0,
+pdb,7OSB_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.3,100.0,1-290,2,W159H; S238F
+pdb,8H83_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.9,99.7,2-290,9,V14E; L18P; V84L; F201I; E204Q; F229Y; N233K; R280E; D283R
+pdb,8J5N_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.6,100.0,1-290,10,V14E; L18P; R53Q; V84L; D186H; F201I; F229Y; N233K; R280E; D283R
+pdb,6KY5_A,"Chain A, PET hydrolase [Pseudideonella sakaiensis] >pdb|6KY5|B Chain B",própria espécie,96.6,100.0,1-290,10,L117F; Q119Y; T140D; W159H; G165A; I168R; A180I; S188Q; S214H; R280A
+pdb,6ANE_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,100.0,90.7,28-290,0,
+pdb,6ILW_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,100.0,90.7,28-290,0,
+pdb,8GU4_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,100.0,90.7,28-290,0,
+pdb,9M8H_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,100.0,90.7,28-290,0,
+pdb,9M8I_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.6,90.7,28-290,1,S160A
+pdb,6ILX_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.6,90.7,28-290,1,W159F
+pdb,5XG0_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,100.0,90.0,30-290,0,
+pdb,8J17_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.2,90.7,28-290,2,S121P; D186A
+pdb,5YFE_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,98.9,91.0,27-290,3,T72N; R224A; A287N
+pdb,5XFY_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.6,90.0,30-290,1,S160A
+pdb,7CQB_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.6,90.0,30-290,1,N233A
+pdb,5XFZ_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.2,90.0,30-290,2,R132G; S160A
+pdb,5XH3_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,99.2,90.0,30-290,2,R132G; S160A
+pdb,7CY0_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,98.9,90.0,30-290,3,R132G; S160A; S214H
+pdb,8VEK_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,98.5,90.3,29-290,4,T29S; D186A; N233C; S282C
+pdb,8VEM_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,98.1,90.3,29-290,5,T29S; S136E; D186A; N233C; S282C
+pdb,8J45_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,97.3,90.7,28-290,7,Q28E; T29F; S121E; D186H; R224Q; N233K; R280A
+pdb,8VEL_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,97.7,90.3,29-290,6,T29S; A179C; D186A; T198C; N233C; S282C
+pdb,8VE9_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.9,90.3,29-290,8,T29S; K95N; S136E; A179C; D186A; S214T; N233C; S282C
+pdb,9XEM_A,"Chain A, PET hydrolase Z1PETase mutant [Pseudideonella sakaiensis]",própria espécie,95.1,91.0,27-290,13,N37D; S121E; R132E; A171C; A180V; P181V; D186H; S193C; V196L; R224E; N233K; S242T; N246D
+pdb,9LMS_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,97.3,90.0,30-290,7,S121E; D186H; N212A; R224Q; N233C; R280A; S282C
+pdb,9XEH_A,"Chain A, PET hydrolase Z1PETase mutants V196L, C233K, C282S [Pseudideo",própria espécie,95.1,91.0,27-290,13,N37D; V78A; S121E; R132E; A171C; A180V; P181V; D186H; S193C; R224E; N233K; S242T; N246D
+pdb,9LMT_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.9,90.0,30-290,8,S121E; D186H; N212A; R224Q; N233C; A248E; R280A; S282C
+pdb,9LMW_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.9,90.0,30-290,8,S121E; T140E; D186H; N212A; R224Q; N233C; R280A; S282C
+pdb,9LMU_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.9,90.0,30-290,8,A47E; S121E; D186H; N212A; R224Q; N233C; R280A; S282C
+pdb,7VWN_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.6,90.3,29-290,9,T29S; K95N; I168R; P181V; S214V; N233C; A248D; R280A; S282C
+pdb,9LMX_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.2,90.0,30-290,10,S121E; R132G; T140E; S160A; D186H; N212A; R224Q; N233C; R280A; S282C
+pdb,9LMV_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,96.2,90.0,30-290,10,S121E; R132G; T140D; S160A; D186H; N212A; R224Q; N233C; R280A; S282C
+pdb,7SH6_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,93.0,97.9,7-290,19,R8H; L9I; M10L; Q11R; G16A; G17A; L18M; M19L; V21L; S22P; A23L; A24P; A25S; T26M; S121E; D186H; R224Q; N233K; R280A
+pdb,7QVH_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,92.0,90.7,28-290,21,S58A; S61V; R90T; K95N; Q119K; S121E; M154G; P181V; Q182M; D186H; S207R; N212K; S213E; S214Y; R224L; N233C; N241C; K252M; T270Q; R280A; S282C
+pdb,8CRU_A,"Chain A, Poly(ethylene terephthalate) hydrolase [Pseudideonella sakaie",própria espécie,88.5,90.3,29-290,30,T29S; A33Q; N37D; A40T; A41S; A47R; T51S; R53A; T77K; K95N; A135V; N138S; G147N; A152S; M154L; A171R; D186N; T189K; F201I; S207T; S214H; I218F; D220N; A226P; F229Y; T270S; E274S; T279S; R280S; A287E
+swissprot,A0A0K8P6T7,RecName: Full=Poly(ethylene terephthalate) hydrolase; Short=PET hydrol,própria espécie,100.0,100.0,1-290,0,
+nr,WCH76318,IsPETase-Catcher [synthetic construct],construção sintética,96.4,94.5,17-290,10,L18D; M19A; A20H; V21I; S22D; A23G; A24S; A25G; T26A; A27S
+nr,WCH76319,IsPETase-Cat [synthetic construct],construção sintética,100.0,90.7,28-290,0,
+nr,WCH76316,IsPETase-Spy [synthetic construct],construção sintética,100.0,90.7,28-290,0,
+nr,WCH76317,IsPETase-Tag [synthetic construct],construção sintética,99.6,91.0,27-290,1,A27S
+nr,WLY76727,"fast-polyethylene terephthalate hydrolase, partial [synthetic construc",construção sintética,98.1,90.7,28-290,5,S121E; D186H; R224Q; N233K; R280A
+nr,WCH76322,DuraPETase-Catcher [synthetic construct],construção sintética,92.7,94.5,17-290,20,L18D; M19A; A20H; V21I; S22D; A23G; A24S; A25G; T26A; A27S; L117F; Q119Y; T140D; W159H; G165A; I168R; A180I; S188Q; S214H; R280A
+nr,WCH76323,DuraPETase-Cat [synthetic construct],construção sintética,96.2,90.7,28-290,10,L117F; Q119Y; T140D; W159H; G165A; I168R; A180I; S188Q; S214H; R280A
+nr,WCH76320,DuraPETase-Spy [synthetic construct],construção sintética,96.2,90.7,28-290,10,L117F; Q119Y; T140D; W159H; G165A; I168R; A180I; S188Q; S214H; R280A
+nr,WCH76321,DuraPETase-Tag [synthetic construct],construção sintética,95.8,91.0,27-290,11,A27S; L117F; Q119Y; T140D; W159H; G165A; I168R; A180I; S188Q; S214H; R280A
+nr,WPM03693,FASTPETase [synthetic construct],construção sintética,97.4,91.7,25-290,7,T26G; A27T; S121E; D186H; R224Q; N233K; R280A
+nr_deep,WOR09925,"alpha/beta hydrolase, partial [synthetic construct]",construção sintética,50.7,91.7,20-285,121,V21S; A23G; A24P; A25V; T26Q; Q28A; T29E; A33E; N37A; A40V; S42L; A47R; T51S; V52T; R53G; F55Q; R59S; P60L; Y63F; A65G; T67V; V68I; N73D; A74S; G75Q; V78F; V84S; R90A; Q91W; K95S; W97L; L101I; T110G; D112E; T116R; S121A; S124G; S125R; Q127L; M128L; R132D; Q133Y; V134L; T140V; S141E; S142R; P144S; I145V; Y146R; G147T; K148R; V149I; T151G; A152T; M154L; G155A; M157A; W159H; I168E; S169A; N172S; N173R; K177Q; A180V; Q182L; D186N; S187L; S188D; T189K; N190T; F191W; S192N; S193T; V194L; T195Q; F201V; A202G; C203G; I208V; N212A; S214H; A215S; L216I; I218F; D220N; M222I; S223P; R224A; N225S; Q228A; F229Y; I232L; G235A; S238F; C239F; A240P; N241Q; S242T; G243V; S245T; N246P; Q247T; K252R; K253Q; G254A; M258L; M262V; N264D; S269E; T270Q; A272L; E274P; N275G; N277S; S278G; T279V; R280Q; V281I; S282E; D283E; F284Y

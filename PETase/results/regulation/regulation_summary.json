@@ -1,0 +1,73 @@
+{
+    "analysis_date": "2026-12-27",
+    "upstream_bp": 300,
+    "upstream_gc_percent": 61.0,
+    "max_mismatches": 1,
+    "regulator_window_bp": 20000,
+    "regulators_near_gene": [
+        {
+            "Locus tag": "ABFT21_17790",
+            "Produto": "helix-turn-helix transcriptional regulator",
+            "Início": 3955274,
+            "Fim": 3955624,
+            "Cadeia": "-",
+            "Distância à PETase (pb)": 957
+        },
+        {
+            "Locus tag": "ABFT21_17770",
+            "Produto": "helix-turn-helix transcriptional regulator",
+            "Início": 3951402,
+            "Fim": 3952250,
+            "Cadeia": "-",
+            "Distância à PETase (pb)": 1195
+        },
+        {
+            "Locus tag": "ABFT21_17755",
+            "Produto": "LysR family transcriptional regulator",
+            "Início": 3947599,
+            "Fim": 3948492,
+            "Cadeia": "+",
+            "Distância à PETase (pb)": 4953
+        },
+        {
+            "Locus tag": "ABFT21_17720",
+            "Produto": "IclR family transcriptional regulator C-terminal domain-containing protein",
+            "Início": 3941754,
+            "Fim": 3942341,
+            "Cadeia": "-",
+            "Distância à PETase (pb)": 11104
+        },
+        {
+            "Locus tag": "ABFT21_17710",
+            "Produto": "IclR family transcriptional regulator C-terminal domain-containing protein",
+            "Início": 3938949,
+            "Fim": 3939692,
+            "Cadeia": "-",
+            "Distância à PETase (pb)": 13753
+        }
+    ],
+    "promoter_candidates": [],
+    "uniprot_induction": [
+        {
+            "Tópico": "PATHWAY",
+            "Texto": "Xenobiotic degradation..",
+            "Códigos de evidência": "ECO:0000305",
+            "PubMed": "26965627",
+            "Experimental (ECO:0000269)": false
+        },
+        {
+            "Tópico": "SUBCELLULAR LOCATION",
+            "Texto": "Secreted.",
+            "Códigos de evidência": "ECO:0000305",
+            "PubMed": "26965627",
+            "Experimental (ECO:0000269)": false
+        },
+        {
+            "Tópico": "INDUCTION",
+            "Texto": "Highly up-regulated during growth on PET film..",
+            "Códigos de evidência": "ECO:0000269",
+            "PubMed": "26965627",
+            "Experimental (ECO:0000269)": true
+        }
+    ]
+}

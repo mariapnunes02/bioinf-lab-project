@@ -1,0 +1,33 @@
+Selection reason,Database,Accession,Description,Organism,Genus,Identity (%),Query coverage (%),E-value,Subject length (aa)
+revisto (SwissProt),swissprot,E9LVH8,cutinase 1,Thermobifida cellulosilytica,Thermobifida,51.7,88.6,3.22265e-83,262
+revisto (SwissProt),swissprot,Q47RJ6,cutinase,Thermobifida fusca YX,Thermobifida,51.1,91.0,2.32506e-83,301
+revisto (SwissProt),swissprot,D4Q9N1,cutinase est1,Thermobifida alba,Thermobifida,50.2,87.6,1.97948e-78,296
+revisto (SwissProt),swissprot,F7IX06,cutinase est2,Thermobifida alba,Thermobifida,50.2,87.6,1.61851e-77,300
+revisto (SwissProt),swissprot,E9LVH9,cutinase 2,Thermobifida cellulosilytica,Thermobifida,50.2,88.6,8.86534e-81,262
+revisto (SwissProt),swissprot,G8GER6,cutinase cut1,Thermobifida fusca,Thermobifida,49.6,91.0,1.87219e-80,319
+revisto (SwissProt),swissprot,G9BY57,leaf-branch compost cutinase,unidentified prokaryotic organism,(não classificado),48.9,92.1,3.52934e-75,293
+revisto (SwissProt),swissprot,A0AA82WPD4,poly(ethylene terephthalate) hydrolase phl7,unidentified prokaryotic organism,(não classificado),48.3,88.6,1.24364e-71,259
+revisto (SwissProt),swissprot,Q9L2J6,bis(hydroxyethyl) terephthalate hydrolase,Streptomyces coelicolor A3(2),Streptomyces,47.8,91.4,1.04406e-78,310
+revisto (SwissProt),swissprot,P0DX29,cutinase,Amycolatopsis mediterranei S699,Amycolatopsis,47.5,89.7,1.09814e-75,309
+revisto (SwissProt),swissprot,P19833,lipase 1,Moraxella sp. TA144,Moraxella,45.2,83.4,3.72294e-66,319
+identidade 90-100%,nr_deep,MBX3625601,dienelactone hydrolase family protein,Rhizobacter sp.,Rhizobacter,97.9,100.0,0.0,290
+identidade 90-100%,nr_deep,WP_316704339,poly(ethylene terephthalate) hydrolase,Rhizobacter gummiphilus,Rhizobacter,97.2,100.0,0.0,290
+identidade 90-100%,nr,WP_316702295,poly(ethylene terephthalate) hydrolase,Rhizobacter gummiphilus,Rhizobacter,95.5,100.0,0.0,290
+identidade 70-90%,nr_deep,MII2452345,poly(ethylene terephthalate) hydrolase,Sphaerotilaceae bacterium SBD10-3,Sphaerotilaceae,88.0,97.9,2.41125e-173,289
+identidade 70-90%,nr,WP_201805836,poly(ethylene terephthalate) hydrolase,Piscinibacter sp. HJYY11,Piscinibacter,82.2,98.6,1.64705e-159,291
+identidade 70-90%,nr_deep,8C65_A,"chain a, pbs(a) depolymerase",Acidovorax delafieldii,Acidovorax,82.1,90.3,3.85842e-144,271
+identidade 70-90%,nr_deep,BAB86909,pbs(a) depolymerase,Acidovorax delafieldii,Acidovorax,82.1,90.3,1.97638e-143,304
+identidade 70-90%,nr_deep,MEY4563099,hypothetical protein,Pseudomonadota bacterium,Pseudomonadota,81.7,99.7,3.65219e-157,291
+identidade 70-90%,nr_deep,WP_480326161,poly(ethylene terephthalate) hydrolase,Piscinibacter sp. PDB5-1,Piscinibacter,72.6,95.5,3.97533e-127,286
+identidade 50-70%,nr,MII2475321,poly(ethylene terephthalate) hydrolase family protein,Sphaerotilaceae bacterium SBD10-2,Sphaerotilaceae,69.4,97.6,1.95945e-121,288
+identidade 50-70%,nr_deep,MII2452341,poly(ethylene terephthalate) hydrolase family protein,Sphaerotilaceae bacterium SBD10-3,Sphaerotilaceae,67.3,88.3,1.19978e-105,280
+identidade 50-70%,nr,WP_480315472,poly(ethylene terephthalate) hydrolase family protein,Piscinibacter sp. PDB1-1,Piscinibacter,67.0,97.2,1.05513e-117,280
+identidade 50-70%,nr,WP_047194864,dienelactone hydrolase family protein,Caldimonas brevitalea,Caldimonas,66.8,91.4,6.87644e-123,298
+identidade 50-70%,nr,MJC0054039,poly(ethylene terephthalate) hydrolase family protein,Burkholderiaceae bacterium,Burkholderiaceae,66.0,88.3,3.29013e-100,453
+identidade 50-70%,nr,MJC0748560,poly(ethylene terephthalate) hydrolase family protein,Burkholderiaceae bacterium,Burkholderiaceae,65.9,87.9,5.8021e-95,454
+identidade 40-50%,nr_deep,WP_317013271,alpha/beta hydrolase family protein,Halopseudomonas laoshanensis,Halopseudomonas,49.8,89.0,1.48302e-83,310
+identidade 40-50%,nr_deep,WP_399445504,bis(hydroxyethyl) terephthalate hydrolase,Streptomyces sp. NPDC051740,Streptomyces,49.8,91.4,8.51199e-80,300
+identidade 40-50%,nr_deep,GAA1866712,lipase,Asanoa iriomotensis,Asanoa,49.8,95.2,2.4519e-81,287
+identidade 40-50%,nr_deep,MJC0466706,alpha/beta hydrolase family protein,Halopseudomonas sp.,Halopseudomonas,49.8,95.9,4.49237e-84,307
+identidade 40-50%,nr_deep,WP_468429556,bis(hydroxyethyl) terephthalate hydrolase,Streptomyces sp. NPDC107665,Streptomyces,49.8,91.4,7.23099e-80,300
+identidade 40-50%,nr_deep,WP_465457996,bis(hydroxyethyl) terephthalate hydrolase,Amycolatopsis japonica,Amycolatopsis,49.8,93.8,2.62012e-81,285

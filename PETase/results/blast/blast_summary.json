@@ -1,0 +1,238 @@
+{
+    "analysis_date": "2026-12-27",
+    "query": "WP_054022242.1",
+    "query_length_aa": 290,
+    "criteria": {
+        "e_value_max": 1e-05,
+        "min_identity_percent": 30.0,
+        "min_query_coverage_percent": 70.0,
+        "high_identity_percent": 70.0,
+        "high_coverage_percent": 80.0,
+        "medium_identity_percent": 40.0,
+        "near_identical_identity_percent": 99.0,
+        "near_identical_coverage_percent": 90.0
+    },
+    "searches": [
+        {
+            "name": "swissprot",
+            "program": "blastp",
+            "version": "BLASTP 2.18.0+",
+            "database": "swissprot",
+            "parameters": {
+                "matrix": "BLOSUM62",
+                "expect": 1e-05,
+                "gap-open": 11,
+                "gap-extend": 1,
+                "filter": "F"
+            },
+            "entrez_query": null,
+            "hitlist_size_requested": 100,
+            "hits_returned": 12,
+            "list_truncated": false,
+            "xml_file": "data/raw/blast/PETase_blastp_swissprot_e1e-05_h100.xml"
+        },
+        {
+            "name": "pdb",
+            "program": "blastp",
+            "version": "BLASTP 2.18.0+",
+            "database": "pdb",
+            "parameters": {
+                "matrix": "BLOSUM62",
+                "expect": 1e-05,
+                "gap-open": 11,
+                "gap-extend": 1,
+                "filter": "F"
+            },
+            "entrez_query": null,
+            "hitlist_size_requested": 100,
+            "hits_returned": 100,
+            "list_truncated": true,
+            "xml_file": "data/raw/blast/PETase_blastp_pdb_e1e-05_h100.xml"
+        },
+        {
+            "name": "nr",
+            "program": "blastp",
+            "version": "BLASTP 2.18.0+",
+            "database": "nr",
+            "parameters": {
+                "matrix": "BLOSUM62",
+                "expect": 1e-05,
+                "gap-open": 11,
+                "gap-extend": 1,
+                "filter": "F"
+            },
+            "entrez_query": null,
+            "hitlist_size_requested": 250,
+            "hits_returned": 250,
+            "list_truncated": true,
+            "xml_file": "data/raw/blast/PETase_blastp_nr_e1e-05_h250.xml"
+        },
+        {
+            "name": "nr_deep",
+            "program": "blastp",
+            "version": "BLASTP 2.18.0+",
+            "database": "nr",
+            "parameters": {
+                "matrix": "BLOSUM62",
+                "expect": 1e-05,
+                "gap-open": 11,
+                "gap-extend": 1,
+                "filter": "F"
+            },
+            "entrez_query": null,
+            "hitlist_size_requested": 1000,
+            "hits_returned": 1000,
+            "list_truncated": true,
+            "xml_file": "data/raw/blast/PETase_blastp_nr_e1e-05_h1000.xml"
+        }
+    ],
+    "decision": [
+        {
+            "Database": "swissprot",
+            "Hits returned": 12,
+            "Query itself": 0,
+            "Own species": 1,
+            "Synthetic constructs": 0,
+            "Other species": 11,
+            "Significant homologs": 11,
+            "alta": 0,
+            "média": 11,
+            "baixa": 0,
+            "Best homolog identity (%)": 51.7,
+            "Significant homology?": "Sim"
+        },
+        {
+            "Database": "pdb",
+            "Hits returned": 100,
+            "Query itself": 0,
+            "Own species": 51,
+            "Synthetic constructs": 6,
+            "Other species": 43,
+            "Significant homologs": 43,
+            "alta": 4,
+            "média": 39,
+            "baixa": 0,
+            "Best homolog identity (%)": 82.1,
+            "Significant homology?": "Sim"
+        },
+        {
+            "Database": "nr",
+            "Hits returned": 250,
+            "Query itself": 1,
+            "Own species": 50,
+            "Synthetic constructs": 16,
+            "Other species": 183,
+            "Significant homologs": 183,
+            "alta": 39,
+            "média": 144,
+            "baixa": 0,
+            "Best homolog identity (%)": 97.9,
+            "Significant homology?": "Sim"
+        },
+        {
+            "Database": "nr_deep",
+            "Hits returned": 1000,
+            "Query itself": 1,
+            "Own species": 50,
+            "Synthetic constructs": 18,
+            "Other species": 931,
+            "Significant homologs": 931,
+            "alta": 39,
+            "média": 892,
+            "baixa": 0,
+            "Best homolog identity (%)": 97.9,
+            "Significant homology?": "Sim"
+        }
+    ],
+    "query_organism": "Pseudideonella sakaiensis",
+    "origin_counts": [
+        {
+            "Database": "nr",
+            "Origin": "construção sintética",
+            "hits": 17
+        },
+        {
+            "Database": "nr",
+            "Origin": "outra espécie",
+            "hits": 183
+        },
+        {
+            "Database": "nr",
+            "Origin": "própria espécie",
+            "hits": 50
+        },
+        {
+            "Database": "nr_deep",
+            "Origin": "construção sintética",
+            "hits": 19
+        },
+        {
+            "Database": "nr_deep",
+            "Origin": "outra espécie",
+            "hits": 931
+        },
+        {
+            "Database": "nr_deep",
+            "Origin": "própria espécie",
+            "hits": 50
+        },
+        {
+            "Database": "pdb",
+            "Origin": "construção sintética",
+            "hits": 6
+        },
+        {
+            "Database": "pdb",
+            "Origin": "outra espécie",
+            "hits": 43
+        },
+        {
+            "Database": "pdb",
+            "Origin": "própria espécie",
+            "hits": 51
+        },
+        {
+            "Database": "swissprot",
+            "Origin": "outra espécie",
+            "hits": 11
+        },
+        {
+            "Database": "swissprot",
+            "Origin": "própria espécie",
+            "hits": 1
+        }
+    ],
+    "variants": {
+        "min_coverage_percent": 90.0,
+        "entries": 49,
+        "distinct_substituted_positions": 157
+    },
+    "selection_for_alignment": {
+        "identity_bins": [
+            [
+                90,
+                101
+            ],
+            [
+                70,
+                90
+            ],
+            [
+                50,
+                70
+            ],
+            [
+                40,
+                50
+            ],
+            [
+                30,
+                40
+            ]
+        ],
+        "n_per_bin": 6,
+        "max_per_genus": 3,
+        "n_selected": 32,
+        "n_structures_other_species": 43
+    }
+}

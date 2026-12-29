@@ -1,0 +1,5 @@
+Database,Hits returned,Query itself,Own species,Synthetic constructs,Other species,Significant homologs,alta,média,baixa,Best homolog identity (%),Significant homology?
+swissprot,12,0,1,0,11,11,0,11,0,51.7,Sim
+pdb,100,0,51,6,43,43,4,39,0,82.1,Sim
+nr,250,1,50,16,183,183,39,144,0,97.9,Sim
+nr_deep,1000,1,50,18,931,931,39,892,0,97.9,Sim
