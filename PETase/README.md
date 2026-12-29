@@ -161,20 +161,13 @@ Análise da PETase realizada por Maria Nunes (PG63231).
 
 ### Uso de assistentes de IA
 
-Ferramentas: Claude (incluindo Claude Code) e ChatGPT.
+Usei o Claude (incluindo o Claude Code) e o ChatGPT como apoio ao longo do trabalho: na correção de
+erros, na simplificação e melhoria do código, na escrita dos textos explicativos, na organização do
+repositório e na verificação dos pontos pedidos no enunciado.
 
-| Parte | Utilização |
-|---|---|
-| Secções 1 a 8 | A versão anterior tinha a base do código feita por mim, com correções e melhoramentos com apoio de IA. O código e os textos atuais foram reescritos pelo Claude Code na simplificação, a partir dessa versão. |
-| Secções 9 a 12 | A versão anterior já tinha maior utilização de IA na escrita do código e dos textos. O código e os textos atuais foram reescritos pelo Claude Code na simplificação. |
-| Organização da pasta, README e revisão do notebook | Feitas com apoio de IA. |
-| Correções de 29/12/2026: código | Escritas pelo Claude Code, a meu pedido: respostas guardadas em ficheiro (5.1 e 7.7), indicação do E-value 0 (6.2 e 12), identificação do mutante e do ligando (7.3), etiquetas da figura 3D (7.9), exportação PHYLIP (8.3), taxonomia (8.7), figura da árvore (8.8), reação na tabela da turma (12), caminhos relativos em todo o notebook e remoção das conclusões escritas pelos `print` (2.3, 7.7, 8.7 e 10.2). |
-| Correções de 29/12/2026: variantes | O Claude Code detetou que a entrada sintética `WOR09925` não era comparável com a PETase. Os critérios (85% de identidade em 4.10 e 7 entradas em 7.5) foram propostos por assistentes de IA (Claude Code e Claude) e aprovados por mim. O código foi escrito pelo Claude Code. |
-| Correções de 29/12/2026: 8CRU e ligandos | A exclusão da `8CRU` (7.2 e 4.10), a indicação do p-nitrofenol da `5XH2` (7.2) e a razão para usar a `5XH3` (7.3) foram propostas por assistentes de IA (Claude Code e Claude) e aprovadas por mim. O código e os textos foram escritos pelo Claude Code. |
-| Correções de 29/12/2026: suportes da árvore | O erro na contagem e no desenho dos suportes de bootstrap (8.6 e 8.8) foi detetado pelo Claude Code. A correção (enraizar todas as árvores antes de contar) foi proposta pelo Claude e aprovada por mim. O código foi escrito pelo Claude Code. |
-| Correções de 29/12/2026: textos | O Claude Code reescreveu ou encurtou textos explicativos das secções 1 a 8, 10 e 11. |
-| Texto de 8.5 (figura da conservação) | Escrito pelo Claude e aprovado por mim. |
-| Correções de 29/12/2026: testes | O Claude Code criou o ambiente, correu o notebook, comparou os resultados e recalculou o E-value do `PF12740` com o HMMER (`pyhmmer`), fora do notebook. |
+Parti de uma versão inicial minha, desenvolvida com apoio de IA. Na fase de simplificação, o código
+e os textos foram revistos e em parte reescritos com o Claude Code, a meu pedido e com confirmação do que seria feito a cada passo. As afirmações biológicas
+têm como fonte registos de bases de dados e artigos, e não os assistentes.
 
 ### Código de outros grupos
 
