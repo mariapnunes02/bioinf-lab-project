@@ -1,9 +1,0 @@
-{
-    "query": "WP_054022242.1",
-    "query_length_aa": 290,
-    "program": "blastp",
-    "database": "nr",
-    "expect": 1e-05,
-    "hitlist_size": 250,
-    "date": "2026-12-27"
-}

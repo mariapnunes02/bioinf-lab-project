@@ -12,7 +12,6 @@ dependencies:
   - biopython>=1.84
   - pandas>=2.0
   - matplotlib>=3.7
-  - requests>=2.31
   - notebook>=7.0
   - ipykernel>=6.0
   - mafft>=7.5

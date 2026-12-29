@@ -1,91 +1,91 @@
-Type,Locus tag,Product,Start,End,Strand,Distance to PETase (bp)
-CDS,ABFT21_17795,transposase,3955949,3957463,-,1632
-CDS,ABFT21_17765,transposase,3949757,3951271,-,2174
-CDS,ABFT21_17705,conjugal transfer protein TraG N-terminal domain-containing protein,3937566,3938591,+,14854
-CDS,ABFT21_17845,transposase,3970227,3971741,-,15910
-CDS,ABFT21_17700,conjugal transfer protein TraH,3936034,3937488,+,15957
-CDS,ABFT21_17695,conjugal transfer protein TraF,3935075,3935986,+,17459
-CDS,ABFT21_17850,conjugal transfer protein TraG N-terminal domain-containing protein,3971988,3974762,+,17671
-CDS,ABFT21_17860,tyrosine-type recombinase/integrase,3975174,3976439,-,20857
-CDS,ABFT21_17555,IS21 family transposase,3901766,3903382,-,50063
-CDS,ABFT21_17515,MobH family relaxase,3893360,3895288,+,58157
-CDS,ABFT21_17450,site-specific integrase,3878447,3879388,-,74057
-CDS,ABFT21_17370,tyrosine-type recombinase/integrase,3861803,3862993,+,90452
-CDS,ABFT21_17190,IS1182 family transposase,3820550,3821839,-,131606
-CDS,ABFT21_17185,tyrosine-type recombinase/integrase,3820081,3820383,+,133062
-CDS,ABFT21_17085,transposase domain-containing protein,3801391,3801578,-,151867
-CDS,ABFT21_18855,phage protein GemA/Gp16 family protein,4183494,4183922,-,229177
-CDS,ABFT21_18910,Mu transposase C-terminal domain-containing protein,4188047,4190239,-,233730
-CDS,ABFT21_18995,phage terminase large subunit,4197696,4199381,+,243379
-CDS,ABFT21_19040,phage tail tube protein,4206828,4207766,+,252511
-CDS,ABFT21_19050,phage tail assembly chaperone,4208152,4208697,+,253835
-CDS,ABFT21_19060,phage tail length tape measure family protein,4209136,4217502,+,254819
-CDS,ABFT21_16520,phage integrase N-terminal domain-containing protein,3693497,3694669,+,258776
-CDS,ABFT21_16485,IS3 family transposase,3687439,3688052,-,265393
-CDS,ABFT21_16210,IS110 family transposase,3620991,3621953,+,331492
-CDS,ABFT21_19570,IS21 family transposase,4324748,4326364,-,370431
-CDS,ABFT21_19710,transposase,4347315,4347971,+,392998
-CDS,ABFT21_19715,IS21 family transposase,4348131,4349747,+,393814
-CDS,ABFT21_19725,IS256 family transposase,4350579,4351202,+,396262
-CDS,ABFT21_19730,IS5 family transposase,4351721,4352179,-,397404
-CDS,ABFT21_19740,IS5 family transposase,4354031,4354547,-,399714
-CDS,ABFT21_19770,IS21 family transposase,4357442,4358992,-,403125
-CDS,ABFT21_19780,IS110 family transposase,4361003,4362173,+,406686
-CDS,ABFT21_19835,integron integrase,4374951,4375670,+,420634
-CDS,ABFT21_15695,ISL3 family transposase,3510243,3511538,+,441907
-CDS,ABFT21_15680,IS5 family transposase,3506318,3507454,-,445991
-CDS,ABFT21_15085,site-specific tyrosine recombinase XerD,3356539,3357555,+,595890
-CDS,ABFT21_14785,IS1182 family transposase,3295384,3296696,-,656749
-CDS,ABFT21_14470,IS1634 family transposase,3207777,3209468,-,743977
-CDS,ABFT21_14455,ISL3 family transposase,3203923,3205218,+,748227
-CDS,ABFT21_14450,recombinase family protein,3203150,3203779,+,749666
-CDS,ABFT21_21860,Holliday junction resolvase RuvX,4821186,4821584,-,866869
-CDS,ABFT21_22555,IS1595 family transposase,4967389,4968330,+,1013072
-CDS,ABFT21_12390,IS5 family transposase,2747921,2748379,+,1205066
-CDS,ABFT21_12350,IS1634 family transposase,2741165,2742856,-,1210589
-CDS,ABFT21_12345,putative phage abortive infection protein,2739882,2740730,+,1212715
-CDS,ABFT21_12335,IS5 family transposase,2738061,2738519,+,1214926
-CDS,ABFT21_12325,IS5 family transposase,2735694,2736209,+,1217236
-CDS,ABFT21_24725,IS110 family transposase,5441645,5442607,+,1487328
-CDS,ABFT21_24760,IS256 family transposase,5449815,5451089,-,1495498
-CDS,ABFT21_24765,IS1634 family transposase,5451276,5451449,+,1496959
-CDS,ABFT21_24770,ISL3 family transposase,5451479,5452479,-,1497162
-CDS,ABFT21_24775,IS1634 family transposase,5452964,5454655,+,1498647
-CDS,ABFT21_24780,transposase family protein,5454721,5455017,-,1500404
-CDS,ABFT21_24785,IS1634 family transposase,5455140,5455343,+,1500823
-CDS,ABFT21_25240,phage protein GemA/Gp16 family protein,5564314,5564742,-,1609997
-CDS,ABFT21_25295,Mu transposase C-terminal domain-containing protein,5568855,5571014,-,1614538
-CDS,ABFT21_25375,phage terminase large subunit,5578175,5579860,+,1623858
-CDS,ABFT21_25420,phage tail tube protein,5587307,5588245,+,1632990
-CDS,ABFT21_25430,phage tail assembly chaperone,5588631,5589176,+,1634314
-CDS,ABFT21_25440,phage tail length tape measure family protein,5589615,5597981,+,1635298
-CDS,ABFT21_10050,tyrosine-type recombinase/integrase,2207967,2209820,-,1743625
-CDS,ABFT21_10010,Tn3 family transposase,2200670,2200903,-,1752542
-CDS,ABFT21_09995,MobH family relaxase,2197816,2199666,+,1753779
-CDS,ABFT21_09975,conjugal transfer protein TraG N-terminal domain-containing protein,2193816,2195339,+,1758106
-CDS,ABFT21_09905,TIGR03751 family conjugal transfer lipoprotein,2179790,2180224,+,1773221
-CDS,ABFT21_09885,TIGR03750 family conjugal transfer protein,2176376,2176786,+,1776659
-CDS,ABFT21_09285,IS110 family transposase,2052103,2053209,-,1900236
-CDS,ABFT21_09280,IS110 family transposase,2049768,2050802,-,1902643
-CDS,ABFT21_09275,IS1634 family transposase,2047974,2049665,-,1903780
-CDS,ABFT21_09270,IS110 family transposase,2045321,2046340,-,1907105
-CDS,ABFT21_08510,tyrosine-type recombinase/integrase,1886642,1887115,-,2066330
-CDS,ABFT21_07670,IS1595 family transposase,1680733,1681323,+,2272122
-CDS,ABFT21_05940,transposase,1288512,1289150,+,2664295
-CDS,ABFT21_04885,transposase,1055335,1055454,-,2897991
-CDS,ABFT21_04335,transposase,935088,935201,+,3018244
-CDS,ABFT21_04245,tyrosine recombinase XerC,911404,912348,+,3041097
-CDS,ABFT21_03780,IS5 family transposase,818043,818630,-,3134815
-CDS,ABFT21_03770,ISL3 family transposase,813286,814371,-,3139074
-CDS,ABFT21_03655,phage holin family protein,784106,784462,-,3168983
-CDS,ABFT21_03540,recombinase RecA,753857,754942,+,3198503
-CDS,ABFT21_03060,phage integrase N-terminal domain-containing protein,661486,662664,-,3290781
-CDS,ABFT21_03055,tyrosine-type recombinase/integrase,660262,661470,+,3291975
-CDS,ABFT21_02970,site-specific recombinase,638072,640105,-,3313340
-CDS,ABFT21_02560,phage holin family protein,549361,549753,-,3403692
-CDS,ABFT21_00845,IS1634 family transposase,192832,194523,-,3758922
-CDS,ABFT21_00825,IS5 family transposase,188508,189644,-,3763801
-CDS,ABFT21_00810,transposase,184930,185211,+,3768234
-CDS,ABFT21_00275,IS1634 family transposase,63505,65196,+,3888249
-CDS,ABFT21_00260,IS1634 family transposase,56357,58048,-,3895397
-CDS,ABFT21_00255,IS3 family transposase,55182,56290,-,3897155
+Locus tag,Product,Start,End,Strand,Distance to PETase (bp)
+ABFT21_17795,transposase,3955949,3957463,-,1632
+ABFT21_17765,transposase,3949757,3951271,-,2174
+ABFT21_17705,conjugal transfer protein TraG N-terminal domain-containing protein,3937566,3938591,+,14854
+ABFT21_17845,transposase,3970227,3971741,-,15910
+ABFT21_17700,conjugal transfer protein TraH,3936034,3937488,+,15957
+ABFT21_17695,conjugal transfer protein TraF,3935075,3935986,+,17459
+ABFT21_17850,conjugal transfer protein TraG N-terminal domain-containing protein,3971988,3974762,+,17671
+ABFT21_17860,tyrosine-type recombinase/integrase,3975174,3976439,-,20857
+ABFT21_17555,IS21 family transposase,3901766,3903382,-,50063
+ABFT21_17515,MobH family relaxase,3893360,3895288,+,58157
+ABFT21_17450,site-specific integrase,3878447,3879388,-,74057
+ABFT21_17370,tyrosine-type recombinase/integrase,3861803,3862993,+,90452
+ABFT21_17190,IS1182 family transposase,3820550,3821839,-,131606
+ABFT21_17185,tyrosine-type recombinase/integrase,3820081,3820383,+,133062
+ABFT21_17085,transposase domain-containing protein,3801391,3801578,-,151867
+ABFT21_18855,phage protein GemA/Gp16 family protein,4183494,4183922,-,229177
+ABFT21_18910,Mu transposase C-terminal domain-containing protein,4188047,4190239,-,233730
+ABFT21_18995,phage terminase large subunit,4197696,4199381,+,243379
+ABFT21_19040,phage tail tube protein,4206828,4207766,+,252511
+ABFT21_19050,phage tail assembly chaperone,4208152,4208697,+,253835
+ABFT21_19060,phage tail length tape measure family protein,4209136,4217502,+,254819
+ABFT21_16520,phage integrase N-terminal domain-containing protein,3693497,3694669,+,258776
+ABFT21_16485,IS3 family transposase,3687439,3688052,-,265393
+ABFT21_16210,IS110 family transposase,3620991,3621953,+,331492
+ABFT21_19570,IS21 family transposase,4324748,4326364,-,370431
+ABFT21_19710,transposase,4347315,4347971,+,392998
+ABFT21_19715,IS21 family transposase,4348131,4349747,+,393814
+ABFT21_19725,IS256 family transposase,4350579,4351202,+,396262
+ABFT21_19730,IS5 family transposase,4351721,4352179,-,397404
+ABFT21_19740,IS5 family transposase,4354031,4354547,-,399714
+ABFT21_19770,IS21 family transposase,4357442,4358992,-,403125
+ABFT21_19780,IS110 family transposase,4361003,4362173,+,406686
+ABFT21_19835,integron integrase,4374951,4375670,+,420634
+ABFT21_15695,ISL3 family transposase,3510243,3511538,+,441907
+ABFT21_15680,IS5 family transposase,3506318,3507454,-,445991
+ABFT21_15085,site-specific tyrosine recombinase XerD,3356539,3357555,+,595890
+ABFT21_14785,IS1182 family transposase,3295384,3296696,-,656749
+ABFT21_14470,IS1634 family transposase,3207777,3209468,-,743977
+ABFT21_14455,ISL3 family transposase,3203923,3205218,+,748227
+ABFT21_14450,recombinase family protein,3203150,3203779,+,749666
+ABFT21_21860,Holliday junction resolvase RuvX,4821186,4821584,-,866869
+ABFT21_22555,IS1595 family transposase,4967389,4968330,+,1013072
+ABFT21_12390,IS5 family transposase,2747921,2748379,+,1205066
+ABFT21_12350,IS1634 family transposase,2741165,2742856,-,1210589
+ABFT21_12345,putative phage abortive infection protein,2739882,2740730,+,1212715
+ABFT21_12335,IS5 family transposase,2738061,2738519,+,1214926
+ABFT21_12325,IS5 family transposase,2735694,2736209,+,1217236
+ABFT21_24725,IS110 family transposase,5441645,5442607,+,1487328
+ABFT21_24760,IS256 family transposase,5449815,5451089,-,1495498
+ABFT21_24765,IS1634 family transposase,5451276,5451449,+,1496959
+ABFT21_24770,ISL3 family transposase,5451479,5452479,-,1497162
+ABFT21_24775,IS1634 family transposase,5452964,5454655,+,1498647
+ABFT21_24780,transposase family protein,5454721,5455017,-,1500404
+ABFT21_24785,IS1634 family transposase,5455140,5455343,+,1500823
+ABFT21_25240,phage protein GemA/Gp16 family protein,5564314,5564742,-,1609997
+ABFT21_25295,Mu transposase C-terminal domain-containing protein,5568855,5571014,-,1614538
+ABFT21_25375,phage terminase large subunit,5578175,5579860,+,1623858
+ABFT21_25420,phage tail tube protein,5587307,5588245,+,1632990
+ABFT21_25430,phage tail assembly chaperone,5588631,5589176,+,1634314
+ABFT21_25440,phage tail length tape measure family protein,5589615,5597981,+,1635298
+ABFT21_10050,tyrosine-type recombinase/integrase,2207967,2209820,-,1743625
+ABFT21_10010,Tn3 family transposase,2200670,2200903,-,1752542
+ABFT21_09995,MobH family relaxase,2197816,2199666,+,1753779
+ABFT21_09975,conjugal transfer protein TraG N-terminal domain-containing protein,2193816,2195339,+,1758106
+ABFT21_09905,TIGR03751 family conjugal transfer lipoprotein,2179790,2180224,+,1773221
+ABFT21_09885,TIGR03750 family conjugal transfer protein,2176376,2176786,+,1776659
+ABFT21_09285,IS110 family transposase,2052103,2053209,-,1900236
+ABFT21_09280,IS110 family transposase,2049768,2050802,-,1902643
+ABFT21_09275,IS1634 family transposase,2047974,2049665,-,1903780
+ABFT21_09270,IS110 family transposase,2045321,2046340,-,1907105
+ABFT21_08510,tyrosine-type recombinase/integrase,1886642,1887115,-,2066330
+ABFT21_07670,IS1595 family transposase,1680733,1681323,+,2272122
+ABFT21_05940,transposase,1288512,1289150,+,2664295
+ABFT21_04885,transposase,1055335,1055454,-,2897991
+ABFT21_04335,transposase,935088,935201,+,3018244
+ABFT21_04245,tyrosine recombinase XerC,911404,912348,+,3041097
+ABFT21_03780,IS5 family transposase,818043,818630,-,3134815
+ABFT21_03770,ISL3 family transposase,813286,814371,-,3139074
+ABFT21_03655,phage holin family protein,784106,784462,-,3168983
+ABFT21_03540,recombinase RecA,753857,754942,+,3198503
+ABFT21_03060,phage integrase N-terminal domain-containing protein,661486,662664,-,3290781
+ABFT21_03055,tyrosine-type recombinase/integrase,660262,661470,+,3291975
+ABFT21_02970,site-specific recombinase,638072,640105,-,3313340
+ABFT21_02560,phage holin family protein,549361,549753,-,3403692
+ABFT21_00845,IS1634 family transposase,192832,194523,-,3758922
+ABFT21_00825,IS5 family transposase,188508,189644,-,3763801
+ABFT21_00810,transposase,184930,185211,+,3768234
+ABFT21_00275,IS1634 family transposase,63505,65196,+,3888249
+ABFT21_00260,IS1634 family transposase,56357,58048,-,3895397
+ABFT21_00255,IS3 family transposase,55182,56290,-,3897155
