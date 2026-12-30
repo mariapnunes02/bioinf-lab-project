@@ -1,0 +1,4 @@
+Elemento,Motivo,Encontradas,Esperadas por acaso
+-35 (sigma 70),TTGACA,1,0.72
+-10 (sigma 70),TATAAT,0,0.3
+Shine-Dalgarno,AGGAGG,1,2.17

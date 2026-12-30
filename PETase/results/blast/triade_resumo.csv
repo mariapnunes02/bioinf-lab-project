@@ -1,0 +1,5 @@
+Pesquisa,Hits,Tríade completa,Tríade incompleta,Não cobrem a tríade,S160 iguais,S160 cobertos,D206 iguais,D206 cobertos,H237 iguais,H237 cobertos,W159 iguais,W159 cobertos,W185 iguais,W185 cobertos,C203 iguais,C203 cobertos,S214 iguais,S214 cobertos,S238 iguais,S238 cobertos,C239 iguais,C239 cobertos,C273 iguais,C273 cobertos,C289 iguais,C289 cobertos,As 8 iguais
+swissprot,12,12,0,0,12,12,12,12,12,12,2,12,11,12,2,12,1,12,1,12,2,12,12,12,4,4,1
+pdb,100,86,14,0,86,100,100,100,100,100,66,100,97,100,73,100,49,100,57,100,72,100,100,100,67,67,42
+nr,250,242,8,0,243,250,250,250,249,250,211,250,215,250,239,250,51,250,110,250,239,250,247,249,191,191,49
+nr_deep,1000,985,15,0,988,1000,999,1000,998,1000,372,1000,928,1000,430,1000,56,1000,134,1000,429,1000,986,997,453,453,49

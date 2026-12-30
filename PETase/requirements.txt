@@ -5,6 +5,9 @@
 #   conda install -c bioconda mafft      (ou)      brew install mafft
 # Sem o MAFFT, o notebook usa o alinhamento já guardado em
 # data/processed/alignment/alinhamento_mafft.faa
+#
+# Os quatro programas externos (MAFFT, Clustal Omega, IQ-TREE e HMMER) estão no
+# environment.yml. Não se instalam com o pip.
 
 biopython>=1.84
 pandas>=2.0

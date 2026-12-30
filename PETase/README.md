@@ -20,12 +20,12 @@ Todo o trabalho está em [`PETase_analise_completa.ipynb`](PETase_analise_comple
 1. Identificação do gene na montagem e validação da proteína
 2. Contexto genómico (genes vizinhos, operão, elementos móveis)
 3. Referências cruzadas e registos GenPept
-4. Homologia com BLAST (`swissprot`, `pdb` e `nr`)
+4. Homologia com BLAST (`swissprot`, `pdb` e `nr`) e verificação da tríade catalítica em todos os hits (4.12)
 5. Registo UniProt
-6. Domínios e famílias (InterPro)
+6. Domínios e famílias (InterPro) e recálculo do E-value do Pfam com o HMMER (6.5)
 7. Estrutura (PDB e AlphaFold)
-8. Alinhamento múltiplo (MAFFT) e filogenia (Neighbor-Joining)
-9. Propriedades da proteína
+8. Alinhamento múltiplo (MAFFT e, em 8.7, Clustal Omega) e filogenia: árvores Neighbor-Joining e de máxima verosimilhança (IQ-TREE, 8.8), comparadas entre si (8.9) e com a taxonomia (8.10), e as suas figuras (8.11 e 8.12)
+9. Propriedades da proteína e localização prevista (9.2)
 10. Regulação
 11. Variantes naturais e de laboratório
 12. Linha para a tabela da turma
@@ -44,7 +44,7 @@ jupyter notebook PETase_analise_completa.ipynb
 
 No Jupyter, escolher *Kernel → Restart Kernel and Run All Cells*.
 
-O `environment.yml` já instala o MAFFT. Em alternativa, `pip install -r requirements.txt` instala só os pacotes de Python; nesse caso o notebook usa o alinhamento guardado em `data/`.
+O `environment.yml` já instala os quatro programas externos: MAFFT, Clustal Omega, IQ-TREE e HMMER. Em alternativa, `pip install -r requirements.txt` instala só os pacotes de Python; quando os programas faltam, o notebook corre a partir dos ficheiros guardados em `data/`.
 
 Os resultados demorados, como o BLAST, estão guardados em `data/` e o notebook carrega-os. Com esses ficheiros presentes, o notebook corre sem internet. Para repetir uma consulta, apaga-se o ficheiro correspondente e corre-se de novo, com ligação à internet.
 
@@ -53,16 +53,17 @@ Os resultados demorados, como o BLAST, estão guardados em `data/` e o notebook 
 ```text
 PETase/
 ├── PETase_analise_completa.ipynb   notebook com código, resultados e explicações
-├── environment.yml                 ambiente conda (inclui o MAFFT)
+├── environment.yml                 ambiente conda (inclui os programas externos)
 ├── requirements.txt                só os pacotes de Python
 ├── data/
 │   ├── raw/                        dados tal como vêm das bases de dados
 │   │   ├── genbank/  genpept/      registos do NCBI
 │   │   ├── blast/                  resultados do BLAST (XML)
 │   │   ├── uniprot/  interpro/     registos do UniProt e do InterPro
+│   │   ├── pfam/                   modelo do Pfam e sequências para o HMMER
 │   │   ├── pdb/                    estruturas do PDB e modelo do AlphaFold
 │   │   └── taxonomy_lineages.json  taxonomia dos organismos
-│   └── processed/                  sequências e alinhamentos produzidos pelo notebook
+│   └── processed/                  sequências, alinhamentos, árvore ML e resultado do HMMER
 └── results/                        tabelas (CSV), árvore (Newick) e figuras (PNG), por secção
 ```
 
@@ -88,9 +89,15 @@ PETase/
 | `results/blast/blast_variant_substitutions.csv` | Uma linha por substituição face à referência |
 | `results/blast/blast_selected_homologs.csv` | Homólogos escolhidos para o alinhamento múltiplo |
 | `results/blast/blast_homolog_structures.csv` | Estruturas do PDB de homólogos de outras espécies |
+| `results/blast/triade_nos_hits.csv` | Aminoácidos da tríade e de outras oito posições em cada hit do BLAST |
+| `results/blast/triade_resumo.csv` | Resumo por pesquisa, com os hits iguais e os cobertos em cada posição |
+| `results/blast/triade_incompleta.csv` | Hits com a tríade incompleta e a sua descrição |
 | `data/raw/uniprot/<acesso>.txt` | Registo UniProt da proteína |
 | `data/raw/uniprot/pesquisa_WP_054022242.json` | Resposta da pesquisa no UniProt pelo acesso do NCBI |
 | `data/raw/interpro/<acesso>.json` | Correspondências InterPro, da proteína e dos homólogos revistos |
+| `data/raw/interpro/A0A0K8P6T7_previsoes_sequencia.json` | Previsões do Phobius e do TMbed publicadas pelo InterPro |
+| `data/raw/pfam/PF12740.hmm.gz` | Modelo `PF12740` do Pfam |
+| `data/raw/pfam/petase_e_homologos_revistos.faa` | Sequências dadas ao HMMER (PETase e homólogos revistos) |
 | `data/raw/pdb/<PDB ID>.cif` | Estruturas experimentais usadas |
 | `data/raw/pdb/AF-<acesso>.pdb` | Modelo predito do AlphaFold |
 | `data/raw/pdb/AF-<acesso>.json` | Ficha do modelo do AlphaFold (versão e confiança global) |
@@ -102,6 +109,11 @@ PETase/
 | `data/processed/alignment/alinhamento_mafft.phy` | O mesmo alinhamento completo em PHYLIP-relaxado |
 | `data/processed/alignment/alinhamento_aparado.faa` | Alinhamento sem as colunas com mais de 50% de lacunas, usado na árvore |
 | `data/processed/alignment/alinhamento_aparado.phy` | O alinhamento aparado em PHYLIP-relaxado (para IQ-TREE/RAxML-NG) |
+| `data/processed/alignment/alinhamento_clustalo.faa` | Segundo alinhamento, feito com o Clustal Omega |
+| `data/processed/iqtree/petase_ml.treefile` | Árvore de máxima verosimilhança, com SH-aLRT e UFBoot |
+| `data/processed/iqtree/petase_ml.iqtree` | Relatório do IQ-TREE |
+| `data/processed/iqtree/petase_ml.contree` | Árvore de consenso do IQ-TREE |
+| `data/processed/hmmer/PF12740_hmmsearch.tbl` | Resultado do `hmmsearch` |
 | `results/uniprot/uniprot_comments.csv` | Comentários funcionais e nível de evidência |
 | `results/uniprot/uniprot_sites.csv` | Sítio ativo, ligação ao substrato, pontes dissulfureto, péptido sinal |
 | `results/uniprot/uniprot_mutagenesis.csv` | Mutações com efeito medido na literatura |
@@ -110,6 +122,7 @@ PETase/
 | `results/interpro/interpro_matches.csv` | Assinaturas e entradas InterPro da PETase |
 | `results/interpro/interpro_architecture_homologs.csv` | Arquitetura de domínios dos homólogos revistos |
 | `results/interpro/catalytic_residues_check.csv` | Verificação dos resíduos catalíticos nas regiões atribuídas |
+| `results/interpro/pf12740_hmmer.csv` | E-values do `PF12740` no InterPro e recalculados com o HMMER |
 | `results/structure/structures_examined.csv` | Estruturas examinadas, com mutações e ligandos |
 | `results/structure/catalytic_triad_distances.csv` | Distâncias da tríade, no cristal e no modelo |
 | `results/structure/disulfide_bonds.csv` | Distâncias S-S das pontes dissulfureto |
@@ -118,22 +131,30 @@ PETase/
 | `results/structure/alphafold_plddt.csv` | Confiança por resíduo do modelo AlphaFold |
 | `results/structure/estrutura_plddt_e_bolsa.png` | Figura: confiança do modelo e proximidade ao nucleófilo |
 | `results/structure/alphafold_resumo.csv` | Modelo do AlphaFold: versão, pLDDT global e RMSD com a 6EQE |
+| `results/structure/sobreposicao_ligando.csv` | RMSD da sobreposição da 5XH3 à 6EQE, usada para colocar o ligando |
 | `results/phylogeny/conservacao_por_posicao.csv` | Conservação de cada posição no alinhamento |
 | `results/phylogeny/conservacao_alinhamento.png` | Figura: conservação com sítio ativo e bolsa marcados |
 | `results/phylogeny/arvore_nj.newick` | Árvore NJ enraizada, com suporte de bootstrap |
-| `results/phylogeny/arvore_nj.png` | Figura da árvore |
+| `results/phylogeny/arvore_nj.png` | Figura da árvore NJ |
+| `results/phylogeny/arvore_ml.png` | Figura da árvore de máxima verosimilhança |
+| `results/phylogeny/nj_vs_ml.csv` | Grupos da árvore NJ que existem na ML, com os suportes |
+| `results/phylogeny/mafft_vs_clustalo_resumo.csv` | Colunas e colunas conservadas dos dois alinhamentos |
+| `results/phylogeny/mafft_vs_clustalo_posicoes.csv` | Coluna de cada posição da PETase nos dois alinhamentos |
 | `results/phylogeny/sequencias_alinhadas.csv` | Sequências usadas, com organismo, género e filo |
 | `results/phylogeny/distancias_a_query.csv` | Distância de cada sequência à PETase |
-| `results/phylogeny/concordancia_com_taxonomia.csv` | Concordância entre a árvore e a taxonomia |
+| `results/phylogeny/concordancia_com_taxonomia.csv` | Concordância das árvores NJ e ML com a taxonomia |
 | `results/phylogeny/conservacao_por_grupo.csv` | Conservação média do sítio ativo, da bolsa e das posições mutadas |
-| `results/structure/estrutura_3d_sitio_ativo.png` | Figura 3D: esqueleto da proteína com a tríade, a bolsa e as posições mutadas identificadas |
+| `results/structure/estrutura_3d_sitio_ativo.png` | Figura 3D: esqueleto da proteína com a tríade, a bolsa, o ligando e as posições mutadas identificadas |
 | `results/protein/protein_properties.csv` | Massa, ponto isoelétrico, GRAVY e cisteínas do precursor, do péptido sinal e da proteína madura |
+| `results/protein/localizacao_prevista.csv` | Péptido sinal, regiões transmembranares e localização previstas |
 | `data/processed/nucleotide/PETase_upstream.fna` | 300 pb antes do codão de iniciação (região promotora) |
 | `results/regulation/reguladores_vizinhos.csv` | Reguladores transcricionais anotados perto do gene |
 | `results/regulation/promotor_motivos.csv` | Ocorrências dos motivos -35, -10 e Shine-Dalgarno na região a montante |
+| `results/regulation/promotor_esperado.csv` | Ocorrências encontradas e esperadas por acaso de cada motivo |
 | `results/variants/variantes_natureza_vs_laboratorio.csv` | Posições de interesse: variação natural contra mutações de laboratório |
 | `results/variants/variantes_naturais_homologos_proximos.csv` | Diferenças dos homólogos mais próximos nas posições de interesse |
 | `results/linha_tabela_turma.csv` | Linha para a tabela partilhada da turma |
+| `results/petase_tabela_turma.faa` | Sequência da proteína em FASTA, para partilhar com a turma |
 
 ## Pesquisas BLAST
 
@@ -148,7 +169,7 @@ Feitas a 27/12/2026 com `Blast.qblast` (blastp, BLASTP 2.18.0+), com a proteína
 
 ## Estado atual
 
-Trabalho em curso. O código de todas as secções já foi simplificado. O notebook foi testado de cima a baixo em 29/12/2026, num ambiente novo criado a partir do `environment.yml`: uma vez com os ficheiros guardados em `data/` e outra só com os resultados do BLAST guardados. As pesquisas BLAST não foram repetidas.
+Trabalho em curso. O código de todas as secções já foi simplificado. O notebook foi testado de cima a baixo em 30/12/2026, num ambiente novo criado a partir do `environment.yml`: uma vez com os ficheiros guardados em `data/` e outra só com os resultados do BLAST guardados. As pesquisas BLAST não foram repetidas.
 
 ## Limitações
 
@@ -175,4 +196,4 @@ Até ao momento não foi usado.
 
 ### Bases de dados e programas
 
-NCBI (GenBank, RefSeq, BLAST, Taxonomy), UniProt, InterPro, RCSB PDB, AlphaFold DB, Biopython, pandas, matplotlib e MAFFT.
+NCBI (GenBank, RefSeq, BLAST, Taxonomy), UniProt, InterPro, RCSB PDB, AlphaFold DB, Pfam, Biopython, pandas, matplotlib, MAFFT, Clustal Omega, IQ-TREE e HMMER.

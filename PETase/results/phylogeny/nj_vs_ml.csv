@@ -1,0 +1,21 @@
+Folhas no grupo,Inclui a PETase,Bootstrap no NJ,Existe no ML,UFBoot no ML,SH-aLRT no ML,Forte no ML,Folhas
+2,True,77.0,True,97.0,96.3,True,WP_054022242.1_P.sakaiensis; WP_316704339_R.gummiphilus
+4,True,100.0,True,98.0,93.7,True,MBX3625601_R.sp.; WP_054022242.1_P.sakaiensis; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus
+5,True,98.0,True,70.0,95.0,False,MBX3625601_R.sp.; MII2452345_S.bacterium; WP_054022242.1_P.sakaiensis; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus
+7,True,84.0,False,,,False,MBX3625601_R.sp.; MEY4563099_P.bacterium; MII2452345_S.bacterium; WP_054022242.1_P.sakaiensis; WP_201805836_P.sp.; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus
+8,True,92.0,False,,,False,BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; MII2452345_S.bacterium; WP_054022242.1_P.sakaiensis; WP_201805836_P.sp.; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus
+12,True,100.0,True,100.0,100.0,True,BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; MII2452341_S.bacterium; MII2452345_S.bacterium; MII2475321_S.bacterium; WP_054022242.1_P.sakaiensis; WP_201805836_P.sp.; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus; WP_480315472_P.sp.; WP_480326161_P.sp.
+15,True,95.0,True,100.0,99.8,True,BAB86909_A.delafieldii; MBX3625601_R.sp.; MEY4563099_P.bacterium; MII2452341_S.bacterium; MII2452345_S.bacterium; MII2475321_S.bacterium; MJC0054039_B.bacterium; MJC0748560_B.bacterium; WP_047194864_C.brevitalea; WP_054022242.1_P.sakaiensis; WP_201805836_P.sp.; WP_316702295_R.gummiphilus; WP_316704339_R.gummiphilus; WP_480315472_P.sp.; WP_480326161_P.sp.
+2,False,100.0,True,99.0,95.1,True,WP_399445504_S.sp.; WP_468429556_S.sp.
+2,False,98.0,True,99.0,90.4,True,E9LVH9_T.cellulosilytica; G8GER6_T.fusca
+2,False,98.0,True,99.0,91.6,True,E9LVH8_T.cellulosilytica; Q47RJ6_T.fusca
+2,False,100.0,True,97.0,100.0,True,D4Q9N1_T.alba; F7IX06_T.alba
+2,False,100.0,True,100.0,99.9,True,MJC0466706_H.sp.; WP_317013271_H.laoshanensis
+2,False,80.0,True,92.0,94.7,False,MII2475321_S.bacterium; WP_480326161_P.sp.
+2,False,100.0,True,100.0,100.0,True,MII2452341_S.bacterium; WP_480315472_P.sp.
+2,False,100.0,True,100.0,99.8,True,MJC0054039_B.bacterium; MJC0748560_B.bacterium
+3,False,100.0,True,100.0,100.0,True,Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_468429556_S.sp.
+4,False,83.0,False,,,False,E9LVH8_T.cellulosilytica; E9LVH9_T.cellulosilytica; G8GER6_T.fusca; Q47RJ6_T.fusca
+6,False,100.0,True,100.0,100.0,True,D4Q9N1_T.alba; E9LVH8_T.cellulosilytica; E9LVH9_T.cellulosilytica; F7IX06_T.alba; G8GER6_T.fusca; Q47RJ6_T.fusca
+13,False,87.0,True,97.0,91.6,True,A0AA82WPD4_unidentified_prokaryotic; D4Q9N1_T.alba; E9LVH8_T.cellulosilytica; E9LVH9_T.cellulosilytica; F7IX06_T.alba; G8GER6_T.fusca; GAA1866712_A.iriomotensis; P0DX29_A.mediterranei; Q47RJ6_T.fusca; Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_465457996_A.japonica; WP_468429556_S.sp.
+14,False,100.0,True,100.0,99.1,True,A0AA82WPD4_unidentified_prokaryotic; D4Q9N1_T.alba; E9LVH8_T.cellulosilytica; E9LVH9_T.cellulosilytica; F7IX06_T.alba; G8GER6_T.fusca; G9BY57_unidentified_prokaryotic; GAA1866712_A.iriomotensis; P0DX29_A.mediterranei; Q47RJ6_T.fusca; Q9L2J6_S.coelicolor; WP_399445504_S.sp.; WP_465457996_A.japonica; WP_468429556_S.sp.

@@ -1,0 +1,1363 @@
+Pesquisa,Acesso,Organismo,Origem,Identidade (%),Cobertura (%),S160,D206,H237,Tríade coberta,Tríade completa,W159,W185,C203,S214,S238,C239,C273,C289,As 8 iguais
+swissprot,A0A0K8P6T7,Pseudideonella sakaiensis,própria espécie,100.0,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+swissprot,Q47RJ6,Thermobifida fusca YX,outra espécie,51.1,91.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+swissprot,E9LVH8,Thermobifida cellulosilytica,outra espécie,51.7,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+swissprot,E9LVH9,Thermobifida cellulosilytica,outra espécie,50.2,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+swissprot,G8GER6,Thermobifida fusca,outra espécie,49.6,91.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+swissprot,Q9L2J6,Streptomyces coelicolor A3(2),outra espécie,47.8,91.4,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+swissprot,D4Q9N1,Thermobifida alba,outra espécie,50.2,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+swissprot,F7IX06,Thermobifida alba,outra espécie,50.2,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+swissprot,P0DX29,Amycolatopsis mediterranei S699,outra espécie,47.5,89.7,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+swissprot,G9BY57,unidentified prokaryotic organism,outra espécie,48.9,92.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+swissprot,A0AA82WPD4,unidentified prokaryotic organism,outra espécie,48.3,88.6,S,D,H,True,True,H,W,A,H,L,V,C,,False
+swissprot,P19833,Moraxella sp. TA144,outra espécie,45.2,83.4,S,D,H,True,True,W,Y,C,Y,F,C,C,C,False
+pdb,6EQD_A,Pseudideonella sakaiensis,própria espécie,100.0,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6QGC_A,Pseudideonella sakaiensis,própria espécie,100.0,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,7OSB_A,Pseudideonella sakaiensis,própria espécie,99.3,100.0,S,D,H,True,True,H,W,C,S,F,C,C,C,False
+pdb,8H83_A,Pseudideonella sakaiensis,própria espécie,96.9,99.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8J5N_A,Pseudideonella sakaiensis,própria espécie,96.6,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6KY5_A,Pseudideonella sakaiensis,própria espécie,96.6,100.0,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+pdb,6ANE_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6ILW_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8GU4_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9M8H_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9M8I_A,Pseudideonella sakaiensis,própria espécie,99.6,90.7,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+pdb,6ILX_A,Pseudideonella sakaiensis,própria espécie,99.6,90.7,S,D,H,True,True,F,W,C,S,S,C,C,C,False
+pdb,5XG0_A,Pseudideonella sakaiensis,própria espécie,100.0,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8J17_A,Pseudideonella sakaiensis,própria espécie,99.2,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,5YFE_A,Pseudideonella sakaiensis,própria espécie,98.9,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,5XFY_A,Pseudideonella sakaiensis,própria espécie,99.6,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+pdb,7CQB_A,Pseudideonella sakaiensis,própria espécie,99.6,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,5XFZ_A,Pseudideonella sakaiensis,própria espécie,99.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+pdb,5XJH_A,Pseudideonella sakaiensis,própria espécie,99.2,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,5XH3_A,Pseudideonella sakaiensis,própria espécie,99.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+pdb,6KUO_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,7CY0_A,Pseudideonella sakaiensis,própria espécie,98.9,90.0,A,D,H,True,False,W,W,C,H,S,C,C,C,False
+pdb,8VEK_A,Pseudideonella sakaiensis,própria espécie,98.5,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6IJ5_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6KUQ_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6IJ4_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8VEM_A,Pseudideonella sakaiensis,própria espécie,98.1,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6IJ3_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8J45_A,Pseudideonella sakaiensis,própria espécie,97.3,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,5YNS_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6KUS_A,Pseudideonella sakaiensis,própria espécie,97.7,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,6IJ6_A,Pseudideonella sakaiensis,própria espécie,98.1,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8VEL_A,Pseudideonella sakaiensis,própria espécie,97.7,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8VE9_A,Pseudideonella sakaiensis,própria espécie,96.9,90.3,S,D,H,True,True,W,W,C,T,S,C,C,C,False
+pdb,8H5M_A,Pseudideonella sakaiensis,própria espécie,96.9,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9XEM_A,Pseudideonella sakaiensis,própria espécie,95.1,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9LMS_A,Pseudideonella sakaiensis,própria espécie,97.3,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9XEH_A,Pseudideonella sakaiensis,própria espécie,95.1,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9LMT_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9LMW_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9LMU_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8H5O_A,Pseudideonella sakaiensis,própria espécie,96.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,7VWN_A,Pseudideonella sakaiensis,própria espécie,96.6,90.3,S,D,H,True,True,W,W,C,V,S,C,C,C,False
+pdb,8H5J_A,Pseudideonella sakaiensis,própria espécie,96.1,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,9LMX_A,Pseudideonella sakaiensis,própria espécie,96.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+pdb,9LMV_A,Pseudideonella sakaiensis,própria espécie,96.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+pdb,7SH6_A,Pseudideonella sakaiensis,própria espécie,93.0,97.9,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8H5K_A,Pseudideonella sakaiensis,própria espécie,94.2,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+pdb,8D1D_A,synthetic construct,construção sintética,94.2,89.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+pdb,7QVH_A,Pseudideonella sakaiensis,própria espécie,92.0,90.7,S,D,H,True,True,W,W,C,Y,S,C,C,C,False
+pdb,8H5L_A,Pseudideonella sakaiensis,própria espécie,92.3,89.3,S,D,H,True,True,W,W,C,Y,S,C,C,C,False
+pdb,8CRU_A,Pseudideonella sakaiensis,própria espécie,88.5,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+pdb,8C65_A,Acidovorax delafieldii,outra espécie,82.1,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+pdb,7DZU_A,Rhizobacter gummiphilus,outra espécie,81.6,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+pdb,7DZT_A,Rhizobacter gummiphilus,outra espécie,81.2,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+pdb,7DZV_A,Rhizobacter gummiphilus,outra espécie,81.2,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+pdb,7CWQ_A,Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,outra espécie,63.4,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+pdb,8AIR_A,Rhizobacter gummiphilus,outra espécie,65.6,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+pdb,8EU1_A,synthetic construct,construção sintética,57.3,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,8ETX_A,synthetic construct,construção sintética,57.3,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,8EU0_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,8ETY_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,8ETZ_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,8AIS_A,Pseudomonas saudimassiliensis,outra espécie,49.3,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+pdb,8AIT_A,Halopseudomonas bauzanensis,outra espécie,51.8,93.4,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+pdb,7VPA_A,unclassified Marinobacter,outra espécie,53.2,87.6,S,D,H,True,True,W,W,C,H,T,C,C,,False
+pdb,8IAN_A,Caldimonas taiwanensis,outra espécie,54.1,90.3,S,D,H,True,True,H,W,C,S,F,C,C,C,False
+pdb,8IBI_A,Caldimonas taiwanensis,outra espécie,53.7,90.3,A,D,H,True,False,H,W,C,S,F,C,C,C,False
+pdb,8IBJ_A,Caldimonas taiwanensis,outra espécie,53.7,90.3,A,D,H,True,False,H,W,C,S,L,C,C,C,False
+pdb,8OTU_A,Alkalilimnicola ehrlichii,outra espécie,53.6,87.9,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+pdb,9PM2_A,Thermobifida fusca,outra espécie,56.0,85.2,S,D,H,True,True,H,W,A,H,I,A,C,,False
+pdb,9PM1_A,Thermobifida fusca,outra espécie,55.6,85.2,S,D,H,True,True,H,W,A,H,I,A,C,,False
+pdb,7VMD_A,unclassified Marinobacter,outra espécie,50.6,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+pdb,7ECB_A,uncultured bacterium,outra espécie,52.5,89.0,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+pdb,7EC8_A,uncultured bacterium,outra espécie,54.0,89.0,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+pdb,7XTS_A,Thermobifida fusca,outra espécie,52.1,88.6,A,D,H,True,False,H,W,A,S,F,A,C,,False
+pdb,7XTT_A,Thermobifida fusca,outra espécie,52.1,88.6,A,D,H,True,False,H,W,A,S,F,A,C,,False
+pdb,7QJT_A,Thermobifida cellulosilytica TB100,outra espécie,53.9,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,7Z6B_A,Vibrio gazogenes DSM 21264 = NBRC 103151,outra espécie,49.4,90.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+pdb,5LUI_A,Thermobifida cellulosilytica,outra espécie,51.7,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,5ZOA_A,Thermobifida fusca,outra espécie,51.7,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,6SCD_A,Halopseudomonas aestusnigri,outra espécie,48.2,99.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+pdb,7XTU_A,Thermobifida fusca,outra espécie,51.3,88.6,A,D,H,True,False,H,W,A,H,F,A,C,,False
+pdb,6SBN_A,Halopseudomonas aestusnigri,outra espécie,47.9,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+pdb,5LUL_A,Thermobifida cellulosilytica,outra espécie,51.0,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,5LUK_A,Thermobifida cellulosilytica,outra espécie,50.6,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,7QJQ_A,Thermobifida fusca,outra espécie,51.0,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,5LUJ_A,Thermobifida cellulosilytica,outra espécie,50.2,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,7YKQ_A,Thermomonospora curvata DSM 43183,outra espécie,52.1,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+pdb,7QJS_A,Thermobifida fusca YX,outra espécie,50.2,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,9VZR_A,Pseudomonas sp.,outra espécie,49.4,89.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+pdb,8A2C_A,unclassified Amycolatopsis,outra espécie,49.8,89.7,A,D,H,True,False,H,W,A,H,F,A,C,C,False
+pdb,9J8I_A,Marinactinospora thermotolerans DSM 45154,outra espécie,49.4,88.3,C,D,H,True,False,H,W,C,H,F,A,C,,False
+pdb,9QNM_A,compost metagenome,outra espécie,52.5,88.6,S,D,H,True,True,H,W,A,H,L,V,C,,False
+pdb,9QV8_A,compost metagenome,outra espécie,52.1,88.6,S,D,H,True,True,H,W,A,H,L,V,C,,False
+pdb,9QYA_A,compost metagenome,outra espécie,52.5,88.6,S,D,H,True,True,H,W,A,H,T,V,C,,False
+pdb,6AID_A,Thermobifida alba,outra espécie,50.2,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,3VIS_A,Thermobifida alba,outra espécie,50.2,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+pdb,9QT8_A,compost metagenome,outra espécie,52.1,88.6,S,D,H,True,True,H,W,A,H,L,V,C,,False
+pdb,9QVA_A,compost metagenome,outra espécie,51.7,88.6,S,D,H,True,True,H,W,A,H,L,V,C,,False
+nr,6EQD_A,Pseudideonella sakaiensis,própria espécie,100.0,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WP_054022242,Pseudideonella sakaiensis,construção sintética,100.0,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,7OSB_A,Pseudideonella sakaiensis,própria espécie,99.3,100.0,S,D,H,True,True,H,W,C,S,F,C,C,C,False
+nr,MBX3625601,Rhizobacter sp.,outra espécie,97.9,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_316704339,Rhizobacter gummiphilus,outra espécie,97.2,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,8H83_A,Pseudideonella sakaiensis,própria espécie,96.9,99.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,8J5N_A,Pseudideonella sakaiensis,própria espécie,96.6,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WP_316702295,Rhizobacter gummiphilus,outra espécie,95.5,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,6KY5_A,Pseudideonella sakaiensis,própria espécie,96.6,100.0,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr,WCH76318,synthetic construct,construção sintética,96.4,94.5,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WCH76319,synthetic construct,construção sintética,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WCH76316,synthetic construct,construção sintética,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WCH76317,synthetic construct,construção sintética,99.6,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6ANE_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6ILW_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,8GU4_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9M8H_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9M8I_A,Pseudideonella sakaiensis,própria espécie,99.6,90.7,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr,6ILX_A,Pseudideonella sakaiensis,própria espécie,99.6,90.7,S,D,H,True,True,F,W,C,S,S,C,C,C,False
+nr,5XG0_A,Pseudideonella sakaiensis,própria espécie,100.0,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,8J17_A,Pseudideonella sakaiensis,própria espécie,99.2,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,5YFE_A,Pseudideonella sakaiensis,própria espécie,98.9,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,5XFY_A,Pseudideonella sakaiensis,própria espécie,99.6,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr,7CQB_A,Pseudideonella sakaiensis,própria espécie,99.6,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,5XFZ_A,Pseudideonella sakaiensis,própria espécie,99.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr,5XJH_A,Pseudideonella sakaiensis,própria espécie,99.2,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,5XH3_A,Pseudideonella sakaiensis,própria espécie,99.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr,6KUO_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WLY76727,synthetic construct,construção sintética,98.1,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,7CY0_A,Pseudideonella sakaiensis,própria espécie,98.9,90.0,A,D,H,True,False,W,W,C,H,S,C,C,C,False
+nr,8VEK_A,Pseudideonella sakaiensis,própria espécie,98.5,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6IJ5_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6KUQ_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6IJ4_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,MIR5613535,Rhizobacter sp.,outra espécie,94.8,98.6,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,8VEM_A,Pseudideonella sakaiensis,própria espécie,98.1,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6IJ3_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WCH76322,synthetic construct,construção sintética,92.7,94.5,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr,8J45_A,Pseudideonella sakaiensis,própria espécie,97.3,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,5YNS_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6KUS_A,Pseudideonella sakaiensis,própria espécie,97.7,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,6IJ6_A,Pseudideonella sakaiensis,própria espécie,98.1,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,8VEL_A,Pseudideonella sakaiensis,própria espécie,97.7,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WCH76323,synthetic construct,construção sintética,96.2,90.7,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr,8VE9_A,Pseudideonella sakaiensis,própria espécie,96.9,90.3,S,D,H,True,True,W,W,C,T,S,C,C,C,False
+nr,WCH76320,synthetic construct,construção sintética,96.2,90.7,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr,8H5M_A,Pseudideonella sakaiensis,própria espécie,96.9,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9XEM_A,Pseudideonella sakaiensis,própria espécie,95.1,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9LMS_A,Pseudideonella sakaiensis,própria espécie,97.3,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9XEH_A,Pseudideonella sakaiensis,própria espécie,95.1,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9LMT_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WCH76321,synthetic construct,construção sintética,95.8,91.0,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr,9LMW_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9LMU_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,8H5O_A,Pseudideonella sakaiensis,própria espécie,96.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,7VWN_A,Pseudideonella sakaiensis,própria espécie,96.6,90.3,S,D,H,True,True,W,W,C,V,S,C,C,C,False
+nr,8H5J_A,Pseudideonella sakaiensis,própria espécie,96.1,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,9LMX_A,Pseudideonella sakaiensis,própria espécie,96.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr,9LMV_A,Pseudideonella sakaiensis,própria espécie,96.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr,MET0335209,Rhizobacter sp.,outra espécie,89.7,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,7SH6_A,Pseudideonella sakaiensis,própria espécie,93.0,97.9,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,WPM03693,synthetic construct,construção sintética,97.4,91.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,MII2452345,Sphaerotilaceae bacterium SBD10-3,outra espécie,88.0,97.9,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_489547589,Rhizobacter sp.,outra espécie,80.4,98.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_257828484,Rhizobacter sp. J219,outra espécie,87.6,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_296686032,Rhizobacter sp.,outra espécie,83.2,94.5,S,D,H,True,True,W,Y,C,H,S,C,C,C,False
+nr,8H5K_A,Pseudideonella sakaiensis,própria espécie,94.2,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr,HEY0819596,Rhizobacter sp.,outra espécie,83.8,99.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MBC7991641,Rhizobacter sp.,outra espécie,82.8,94.5,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,8D1D_A,synthetic construct,construção sintética,94.2,89.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,7QVH_A,Pseudideonella sakaiensis,própria espécie,92.0,90.7,S,D,H,True,True,W,W,C,Y,S,C,C,C,False
+nr,8H5L_A,Pseudideonella sakaiensis,própria espécie,92.3,89.3,S,D,H,True,True,W,W,C,Y,S,C,C,C,False
+nr,WP_201805836,Piscinibacter sp. HJYY11,outra espécie,82.2,98.6,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,8CRU_A,Pseudideonella sakaiensis,própria espécie,88.5,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MEY4563099,Pseudomonadota bacterium,outra espécie,81.7,99.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MIR5682639,Rhizobacter sp.,outra espécie,79.5,90.7,S,D,H,True,True,W,W,C,H,T,C,C,C,False
+nr,WP_503654166,Rhizobacter sp.,outra espécie,84.3,94.5,S,D,H,True,True,W,Y,C,H,S,C,C,C,False
+nr,WP_503654163,Rhizobacter sp.,outra espécie,80.7,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_309725543,Rhizobacter sp.,outra espécie,75.4,97.9,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_309725553,Rhizobacter sp.,outra espécie,80.3,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MBC7995986,Rhizobacter sp.,outra espécie,80.3,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MBC7954605,Rhizobacter sp.,outra espécie,80.3,90.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_436018637,Rhizobacter sp. LjRoot28,outra espécie,84.7,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_296686022,Rhizobacter sp.,outra espécie,79.3,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MBC7956640,Rhizobacter sp.,outra espécie,81.3,97.9,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_296690480,Rhizobacter sp.,outra espécie,78.7,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MGE5864597,Rhizobacter sp.,outra espécie,82.1,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,8C65_A,Acidovorax delafieldii,outra espécie,82.1,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,BAB86909,Acidovorax delafieldii,outra espécie,82.1,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MIR5613648,Rhizobacter sp.,outra espécie,66.9,94.5,S,D,H,True,True,W,Y,C,H,T,C,C,,False
+nr,WP_480326161,Piscinibacter sp. PDB5-1,outra espécie,72.6,95.5,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_047194864,Caldimonas brevitalea,outra espécie,66.8,91.4,S,D,H,True,True,W,W,C,H,T,C,C,,False
+nr,7DZU_A,Rhizobacter gummiphilus,outra espécie,81.6,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr,WP_085749752,Rhizobacter gummiphilus,outra espécie,81.3,84.8,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr,WP_489547594,Rhizobacter sp.,outra espécie,67.4,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,7DZT_A,Rhizobacter gummiphilus,outra espécie,81.2,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr,7DZV_A,Rhizobacter gummiphilus,outra espécie,81.2,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr,MII2475321,Sphaerotilaceae bacterium SBD10-2,outra espécie,69.4,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MBX3621832,Rhizobacter sp.,outra espécie,67.8,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_257828480,Rhizobacter sp. J219,outra espécie,71.1,97.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MET0334288,Rhizobacter sp.,outra espécie,67.9,100.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_316702291,Rhizobacter gummiphilus,outra espécie,67.1,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MBX3625605,Rhizobacter sp.,outra espécie,66.8,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MII2475961,Sphaerotilaceae bacterium SBD10-2,outra espécie,66.8,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MIR5618079,Rhizobacter sp.,outra espécie,70.3,88.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MET0349822,Rhizobacter sp.,outra espécie,80.1,84.8,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr,WP_480315472,Piscinibacter sp. PDB1-1,outra espécie,67.0,97.2,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MJI2423426,Rhizobacter sp. HJSM1_1,outra espécie,65.0,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MGY4830699,Sphaerotilaceae bacterium SBD11-9,outra espécie,65.3,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_201805840,Piscinibacter sp. HJYY11,outra espécie,70.2,97.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_480326163,Piscinibacter sp. PDB5-1,outra espécie,72.0,88.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MIR5682635,Rhizobacter sp.,outra espécie,64.7,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,HEY0819593,Rhizobacter sp.,outra espécie,70.2,97.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_296686019,Rhizobacter sp.,outra espécie,64.3,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MIR5613531,Rhizobacter sp.,outra espécie,65.0,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_489541163,Rhizobacter sp.,outra espécie,64.9,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_503799999,Variovorax sp. CF391,outra espécie,65.6,97.2,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MGY4830701,Sphaerotilaceae bacterium SBD11-9,outra espécie,64.7,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MJI2423428,Rhizobacter sp. HJSM1_1,outra espécie,64.6,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,7CWQ_A,Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,outra espécie,63.4,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MJC0749422,Burkholderiaceae bacterium,outra espécie,64.2,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,WP_480315474,Piscinibacter sp. PDB1-1,outra espécie,64.3,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MJB7612976,Burkholderiaceae bacterium,outra espécie,63.8,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,OGB27210,Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,outra espécie,63.4,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MIR5682636,Rhizobacter sp.,outra espécie,66.3,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_480326165,Piscinibacter sp. PDB5-1,outra espécie,62.5,98.6,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MII2453457,Sphaerotilaceae bacterium SBD10-3,outra espécie,60.6,97.2,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+nr,MII2452341,Sphaerotilaceae bacterium SBD10-3,outra espécie,67.3,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MIR5682637,Rhizobacter sp.,outra espécie,65.6,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_085749238,Rhizobacter gummiphilus,outra espécie,65.6,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,8AIR_A,Rhizobacter gummiphilus,outra espécie,65.6,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,GIZ53341,Noviherbaspirillum aridicola,outra espécie,58.9,90.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,WP_480322869,Piscinibacter sp. PDB5-1,outra espécie,63.9,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MID8654735,Noviherbaspirillum sp.,outra espécie,64.8,88.3,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,WP_331942494,Noviherbaspirillum sp.,outra espécie,58.7,90.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,WP_334187338,Noviherbaspirillum sp.,outra espécie,64.5,88.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,MJC0054039,Burkholderiaceae bacterium,outra espécie,66.0,88.3,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,MCW8195791,Proteobacteria bacterium 005FR1,outra espécie,58.7,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,MBI3384080,Aquabacterium sp.,outra espécie,58.1,90.7,S,D,H,True,True,H,W,C,H,L,C,C,C,False
+nr,WP_290695176,Aquabacterium sp.,outra espécie,58.1,90.7,S,D,H,True,True,H,W,C,H,L,C,C,C,False
+nr,MFP5392626,Gammaproteobacteria bacterium,outra espécie,58.0,90.0,S,D,H,True,True,H,W,C,H,I,C,C,C,False
+nr,MID8653384,Noviherbaspirillum sp.,outra espécie,63.6,88.3,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,MBC7956904,Rhizobacter sp.,outra espécie,73.3,80.0,S,D,P,True,False,S,S,C,Q,F,C,,,False
+nr,MJC0053155,Burkholderiaceae bacterium,outra espécie,56.9,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,OGB26481,Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,outra espécie,65.3,84.5,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr,MEY4561633,Pseudomonadota bacterium,outra espécie,61.5,88.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr,MJC0748560,Burkholderiaceae bacterium,outra espécie,65.9,87.9,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,MCW8195792,Proteobacteria bacterium 005FR1,outra espécie,61.2,88.6,S,D,H,True,True,W,Y,C,H,S,C,C,,False
+nr,MEY4563480,Pseudomonadota bacterium,outra espécie,61.3,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MGE5864286,Rhizobacter sp.,outra espécie,61.5,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MJB7616147,Burkholderiaceae bacterium,outra espécie,65.5,87.9,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,PKM05449,Gammaproteobacteria bacterium HGW-Gammaproteobacteria-6,outra espécie,54.5,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_445617810,Gilvimarinus sp. F26214L,outra espécie,58.1,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr,MJC0746242,Burkholderiaceae bacterium,outra espécie,60.7,87.6,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr,8EU1_A,synthetic construct,construção sintética,57.3,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr,MEY4563481,Pseudomonadota bacterium,outra espécie,60.3,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MIR5659599,Rhodoferax sp.,outra espécie,56.2,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MJB7615915,Burkholderiaceae bacterium,outra espécie,60.7,87.6,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr,MIR5659600,Rhodoferax sp.,outra espécie,56.2,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,8ETX_A,synthetic construct,construção sintética,57.3,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr,8EU0_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr,WP_436019638,Rhizobacter sp. LjRoot28,outra espécie,60.1,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,8ETY_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr,8ETZ_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr,WP_487155282,Halopseudomonas sp. 4NH20-0008,outra espécie,54.0,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_334189629,Noviherbaspirillum sp.,outra espécie,60.4,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,WP_329680356,Aquabacterium sp.,outra espécie,51.0,97.9,S,D,H,True,True,Y,W,C,H,F,C,Q,,False
+nr,WP_326857427,Noviherbaspirillum sp.,outra espécie,60.1,90.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,WP_304640135,Pseudomonas sp.,outra espécie,53.1,96.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MID8654313,Noviherbaspirillum sp.,outra espécie,60.0,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,MHR7146128,Cellvibrionaceae bacterium,outra espécie,57.5,87.6,S,D,H,True,True,W,Y,C,H,Y,C,C,,False
+nr,MJB7615914,Burkholderiaceae bacterium,outra espécie,58.4,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,WP_290594301,Ketobacter sp.,outra espécie,55.0,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,MJC0468388,Halopseudomonas sp.,outra espécie,55.3,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_044499735,Pseudomonas saudimassiliensis,outra espécie,50.3,96.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,8AIS_A,Pseudomonas saudimassiliensis,outra espécie,49.3,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MII2453641,Sphaerotilaceae bacterium SBD10-3,outra espécie,51.5,97.6,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr,MBI27746,Pseudomonadales bacterium,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,MCK5791816,Ketobacter sp.,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,WP_285259726,Halopseudomonas bauzanensis,outra espécie,50.5,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MAA58622,Pseudomonadales bacterium,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,MJC0746243,Burkholderiaceae bacterium,outra espécie,56.2,93.8,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,HAU15919,Gammaproteobacteria bacterium,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,MGB1060864,Ketobacter sp.,outra espécie,56.0,85.9,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,HCB39294,Gammaproteobacteria bacterium,outra espécie,50.2,95.9,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,MBX3618418,Rhizobacter sp.,outra espécie,54.3,93.4,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr,BJH31126,Maricurvus nonylphenolicus,outra espécie,49.0,99.7,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr,MFT6029033,Oleiphilaceae bacterium,outra espécie,58.5,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,WP_392500069,Pseudomonas sp. zbq_18,outra espécie,51.6,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_460225302,Aurantivibrio infirmus,outra espécie,56.4,85.2,S,D,H,True,True,W,Y,C,H,Y,C,C,,False
+nr,WP_092009807,Marinobacter daqiaonensis,outra espécie,55.4,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr,WP_068824795,Pseudomonas sp. BMS12,outra espécie,55.3,88.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr,WP_223655417,Pseudomonas nanhaiensis,outra espécie,54.4,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_105645204,Pseudomonas sp. MYb185,outra espécie,52.1,93.8,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_335605500,Halopseudomonas sp.,outra espécie,54.0,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr,WP_461423132,Ketobacter sp.,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr,WP_198043520,Ketobacter nezhaii,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr,MVF13068,Ketobacter nezhaii,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr,RLP53020,Ketobacter sp.,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr,WP_101893885,Ketobacter alkanivorans,outra espécie,55.6,87.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr,MCP5015470,Ketobacter sp.,outra espécie,55.2,87.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr,WP_394558319,Aquipseudomonas alcaligenes,outra espécie,51.6,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,GAA6136217,Oceaniserpentilla sp. 4NH20-0058,outra espécie,53.4,88.6,S,D,H,True,True,W,Y,C,H,Y,C,C,,False
+nr,MGL4318534,Pseudomonas sp.,outra espécie,51.2,98.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr,MIE6408403,Halopseudomonas pertucinogena DSM 18268,outra espécie,51.3,89.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_192329846,Pseudomonas sp. PDM14,outra espécie,50.5,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr,WP_156114969,Pseudomonas sp. ML96,outra espécie,51.2,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_122164848,Stutzerimonas zhaodongensis,outra espécie,50.3,98.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr,MHJ9863941,Pseudomonadota bacterium,outra espécie,54.7,89.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,WP_036989706,Halopseudomonas bauzanensis,outra espécie,51.8,93.4,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_460403762,Actinophytocola sediminis,outra espécie,52.3,95.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr,MFV1873934,Oleiphilus sp.,outra espécie,58.1,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,8AIT_A,Halopseudomonas bauzanensis,outra espécie,51.8,93.4,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_462938887,Stutzerimonas zhaodongensis,outra espécie,50.3,98.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr,WP_339843916,uncultured Halopseudomonas sp.,outra espécie,53.2,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr,WP_156871850,Ketobacter sp.,outra espécie,55.6,86.9,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr,WP_461430358,Ketobacter sp.,outra espécie,55.6,86.9,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr,MIE6535109,Halopseudomonas xiamenensis DSM 22326,outra espécie,52.9,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_277688238,Pseudomonas sp. GOM6,outra espécie,50.5,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr,MFT6326249,Crocinitomicaceae bacterium,outra espécie,54.2,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr,HWP19508,Burkholderiaceae bacterium,outra espécie,55.3,92.1,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr,WP_409662323,Caldimonas sp.,outra espécie,57.0,82.8,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr,MBA1146895,Ectothiorhodospiraceae bacterium WFHF3C12,outra espécie,52.9,87.6,S,D,H,True,True,W,W,C,H,T,C,C,,False
+nr,MIR6347352,Aquabacterium sp.,outra espécie,48.4,96.9,S,D,H,True,True,Y,W,C,H,F,C,K,,False
+nr,MHT8109570,Steroidobacter sp.,outra espécie,52.9,94.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr,WP_409702847,Caldimonas sp.,outra espécie,56.5,83.4,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr,MBL4835459,Pseudomonas sp.,outra espécie,52.9,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr,MGH1451465,Pseudomonadaceae bacterium,outra espécie,53.2,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr,WP_225592223,Pseudomonas sp. PDM15,outra espécie,50.5,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,YEV88600,Pseudomonas subflava,outra espécie,50.5,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_440290752,Halopseudomonas sp. Lyrl_26,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_223655416,Pseudomonas nanhaiensis,outra espécie,48.5,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_289535734,Pseudomonas sp. SO81,outra espécie,50.2,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_090272969,Halopseudomonas litoralis,outra espécie,49.8,99.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MDX9686523,Halopseudomonas formosensis,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,SFQ81467,Halopseudomonas formosensis,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MHJ9863942,Pseudomonadota bacterium,outra espécie,57.1,83.4,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr,BJH16175,Halioxenophilus aromaticivorans,outra espécie,52.9,87.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr,WP_273813526,Pseudomonas sp. Gutcm_11s,outra espécie,50.5,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_218569290,Pseudomonas sp. F(2018),outra espécie,49.8,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,MBD9425412,Pseudomonas sp. PDM15,outra espécie,50.7,96.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr,WP_116813002,Steroidobacter cummioxidans,outra espécie,52.3,93.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr,NLC01318,Halopseudomonas formosensis,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,WP_335605499,Halopseudomonas sp.,outra espécie,52.9,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr,MBL4835460,Pseudomonas sp.,outra espécie,53.4,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr,WP_185266504,Halopseudomonas xiamenensis,outra espécie,52.5,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MBL4611385,Pseudomonas sp.,outra espécie,52.9,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr,MBQ0729274,Oleispira antarctica,outra espécie,54.8,87.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr,MID1760938,Gammaproteobacteria bacterium,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr,MIR5616224,Rhizobacter sp.,outra espécie,52.8,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,6EQD_A,Pseudideonella sakaiensis,própria espécie,100.0,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WP_054022242,Pseudideonella sakaiensis,construção sintética,100.0,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,7OSB_A,Pseudideonella sakaiensis,própria espécie,99.3,100.0,S,D,H,True,True,H,W,C,S,F,C,C,C,False
+nr_deep,MBX3625601,Rhizobacter sp.,outra espécie,97.9,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_316704339,Rhizobacter gummiphilus,outra espécie,97.2,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,8H83_A,Pseudideonella sakaiensis,própria espécie,96.9,99.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,8J5N_A,Pseudideonella sakaiensis,própria espécie,96.6,100.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WP_316702295,Rhizobacter gummiphilus,outra espécie,95.5,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,6KY5_A,Pseudideonella sakaiensis,própria espécie,96.6,100.0,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr_deep,WCH76318,synthetic construct,construção sintética,96.4,94.5,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WCH76319,synthetic construct,construção sintética,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WCH76316,synthetic construct,construção sintética,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WCH76317,synthetic construct,construção sintética,99.6,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6ANE_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6ILW_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,8GU4_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9M8H_A,Pseudideonella sakaiensis,própria espécie,100.0,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9M8I_A,Pseudideonella sakaiensis,própria espécie,99.6,90.7,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr_deep,6ILX_A,Pseudideonella sakaiensis,própria espécie,99.6,90.7,S,D,H,True,True,F,W,C,S,S,C,C,C,False
+nr_deep,5XG0_A,Pseudideonella sakaiensis,própria espécie,100.0,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,8J17_A,Pseudideonella sakaiensis,própria espécie,99.2,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,5YFE_A,Pseudideonella sakaiensis,própria espécie,98.9,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,5XFY_A,Pseudideonella sakaiensis,própria espécie,99.6,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr_deep,7CQB_A,Pseudideonella sakaiensis,própria espécie,99.6,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,5XFZ_A,Pseudideonella sakaiensis,própria espécie,99.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr_deep,5XJH_A,Pseudideonella sakaiensis,própria espécie,99.2,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,5XH3_A,Pseudideonella sakaiensis,própria espécie,99.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr_deep,6KUO_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WLY76727,synthetic construct,construção sintética,98.1,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,7CY0_A,Pseudideonella sakaiensis,própria espécie,98.9,90.0,A,D,H,True,False,W,W,C,H,S,C,C,C,False
+nr_deep,8VEK_A,Pseudideonella sakaiensis,própria espécie,98.5,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6IJ5_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6KUQ_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6IJ4_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,MIR5613535,Rhizobacter sp.,outra espécie,94.8,98.6,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,8VEM_A,Pseudideonella sakaiensis,própria espécie,98.1,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6IJ3_A,Pseudideonella sakaiensis,própria espécie,98.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WCH76322,synthetic construct,construção sintética,92.7,94.5,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr_deep,8J45_A,Pseudideonella sakaiensis,própria espécie,97.3,90.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,5YNS_A,Pseudideonella sakaiensis,própria espécie,98.8,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6KUS_A,Pseudideonella sakaiensis,própria espécie,97.7,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,6IJ6_A,Pseudideonella sakaiensis,própria espécie,98.1,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,8VEL_A,Pseudideonella sakaiensis,própria espécie,97.7,90.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WCH76323,synthetic construct,construção sintética,96.2,90.7,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr_deep,8VE9_A,Pseudideonella sakaiensis,própria espécie,96.9,90.3,S,D,H,True,True,W,W,C,T,S,C,C,C,False
+nr_deep,WCH76320,synthetic construct,construção sintética,96.2,90.7,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr_deep,8H5M_A,Pseudideonella sakaiensis,própria espécie,96.9,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9XEM_A,Pseudideonella sakaiensis,própria espécie,95.1,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9LMS_A,Pseudideonella sakaiensis,própria espécie,97.3,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9XEH_A,Pseudideonella sakaiensis,própria espécie,95.1,91.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9LMT_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WCH76321,synthetic construct,construção sintética,95.8,91.0,S,D,H,True,True,H,W,C,H,S,C,C,C,False
+nr_deep,9LMW_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9LMU_A,Pseudideonella sakaiensis,própria espécie,96.9,90.0,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,8H5O_A,Pseudideonella sakaiensis,própria espécie,96.5,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,7VWN_A,Pseudideonella sakaiensis,própria espécie,96.6,90.3,S,D,H,True,True,W,W,C,V,S,C,C,C,False
+nr_deep,8H5J_A,Pseudideonella sakaiensis,própria espécie,96.1,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,9LMX_A,Pseudideonella sakaiensis,própria espécie,96.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr_deep,9LMV_A,Pseudideonella sakaiensis,própria espécie,96.2,90.0,A,D,H,True,False,W,W,C,S,S,C,C,C,True
+nr_deep,MET0335209,Rhizobacter sp.,outra espécie,89.7,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,7SH6_A,Pseudideonella sakaiensis,própria espécie,93.0,97.9,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,WPM03693,synthetic construct,construção sintética,97.4,91.7,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,MII2452345,Sphaerotilaceae bacterium SBD10-3,outra espécie,88.0,97.9,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_489547589,Rhizobacter sp.,outra espécie,80.4,98.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_257828484,Rhizobacter sp. J219,outra espécie,87.6,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_296686032,Rhizobacter sp.,outra espécie,83.2,94.5,S,D,H,True,True,W,Y,C,H,S,C,C,C,False
+nr_deep,8H5K_A,Pseudideonella sakaiensis,própria espécie,94.2,89.3,S,D,H,True,True,W,W,C,S,S,C,C,C,True
+nr_deep,HEY0819596,Rhizobacter sp.,outra espécie,83.8,99.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MBC7991641,Rhizobacter sp.,outra espécie,82.8,94.5,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,8D1D_A,synthetic construct,construção sintética,94.2,89.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,7QVH_A,Pseudideonella sakaiensis,própria espécie,92.0,90.7,S,D,H,True,True,W,W,C,Y,S,C,C,C,False
+nr_deep,8H5L_A,Pseudideonella sakaiensis,própria espécie,92.3,89.3,S,D,H,True,True,W,W,C,Y,S,C,C,C,False
+nr_deep,WP_201805836,Piscinibacter sp. HJYY11,outra espécie,82.2,98.6,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,8CRU_A,Pseudideonella sakaiensis,própria espécie,88.5,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MEY4563099,Pseudomonadota bacterium,outra espécie,81.7,99.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MIR5682639,Rhizobacter sp.,outra espécie,79.5,90.7,S,D,H,True,True,W,W,C,H,T,C,C,C,False
+nr_deep,WP_503654166,Rhizobacter sp.,outra espécie,84.3,94.5,S,D,H,True,True,W,Y,C,H,S,C,C,C,False
+nr_deep,WP_503654163,Rhizobacter sp.,outra espécie,80.7,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_309725543,Rhizobacter sp.,outra espécie,75.4,97.9,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_309725553,Rhizobacter sp.,outra espécie,80.3,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MBC7995986,Rhizobacter sp.,outra espécie,80.3,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MBC7954605,Rhizobacter sp.,outra espécie,80.3,90.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_436018637,Rhizobacter sp. LjRoot28,outra espécie,84.7,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_296686022,Rhizobacter sp.,outra espécie,79.3,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MBC7956640,Rhizobacter sp.,outra espécie,81.3,97.9,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_296690480,Rhizobacter sp.,outra espécie,78.7,100.0,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MGE5864597,Rhizobacter sp.,outra espécie,82.1,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,8C65_A,Acidovorax delafieldii,outra espécie,82.1,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,BAB86909,Acidovorax delafieldii,outra espécie,82.1,90.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MIR5613648,Rhizobacter sp.,outra espécie,66.9,94.5,S,D,H,True,True,W,Y,C,H,T,C,C,,False
+nr_deep,WP_480326161,Piscinibacter sp. PDB5-1,outra espécie,72.6,95.5,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_047194864,Caldimonas brevitalea,outra espécie,66.8,91.4,S,D,H,True,True,W,W,C,H,T,C,C,,False
+nr_deep,7DZU_A,Rhizobacter gummiphilus,outra espécie,81.6,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr_deep,WP_085749752,Rhizobacter gummiphilus,outra espécie,81.3,84.8,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr_deep,WP_489547594,Rhizobacter sp.,outra espécie,67.4,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,7DZT_A,Rhizobacter gummiphilus,outra espécie,81.2,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr_deep,7DZV_A,Rhizobacter gummiphilus,outra espécie,81.2,84.5,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr_deep,MII2475321,Sphaerotilaceae bacterium SBD10-2,outra espécie,69.4,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MBX3621832,Rhizobacter sp.,outra espécie,67.8,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_257828480,Rhizobacter sp. J219,outra espécie,71.1,97.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MET0334288,Rhizobacter sp.,outra espécie,67.9,100.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_316702291,Rhizobacter gummiphilus,outra espécie,67.1,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MBX3625605,Rhizobacter sp.,outra espécie,66.8,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MII2475961,Sphaerotilaceae bacterium SBD10-2,outra espécie,66.8,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MIR5618079,Rhizobacter sp.,outra espécie,70.3,88.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MET0349822,Rhizobacter sp.,outra espécie,80.1,84.8,S,D,H,True,True,W,-,C,H,S,C,C,,False
+nr_deep,WP_480315472,Piscinibacter sp. PDB1-1,outra espécie,67.0,97.2,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MJI2423426,Rhizobacter sp. HJSM1_1,outra espécie,65.0,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MGY4830699,Sphaerotilaceae bacterium SBD11-9,outra espécie,65.3,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_201805840,Piscinibacter sp. HJYY11,outra espécie,70.2,97.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_480326163,Piscinibacter sp. PDB5-1,outra espécie,72.0,88.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MIR5682635,Rhizobacter sp.,outra espécie,64.7,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,HEY0819593,Rhizobacter sp.,outra espécie,70.2,97.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_296686019,Rhizobacter sp.,outra espécie,64.3,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MIR5613531,Rhizobacter sp.,outra espécie,65.0,98.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_489541163,Rhizobacter sp.,outra espécie,64.9,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_503799999,Variovorax sp. CF391,outra espécie,65.6,97.2,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MGY4830701,Sphaerotilaceae bacterium SBD11-9,outra espécie,64.7,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MJI2423428,Rhizobacter sp. HJSM1_1,outra espécie,64.6,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,7CWQ_A,Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,outra espécie,63.4,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MJC0749422,Burkholderiaceae bacterium,outra espécie,64.2,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_480315474,Piscinibacter sp. PDB1-1,outra espécie,64.3,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MJB7612976,Burkholderiaceae bacterium,outra espécie,63.8,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,OGB27210,Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,outra espécie,63.4,89.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MIR5682636,Rhizobacter sp.,outra espécie,66.3,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_480326165,Piscinibacter sp. PDB5-1,outra espécie,62.5,98.6,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MII2453457,Sphaerotilaceae bacterium SBD10-3,outra espécie,60.6,97.2,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+nr_deep,MII2452341,Sphaerotilaceae bacterium SBD10-3,outra espécie,67.3,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MIR5682637,Rhizobacter sp.,outra espécie,65.6,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_085749238,Rhizobacter gummiphilus,outra espécie,65.6,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,8AIR_A,Rhizobacter gummiphilus,outra espécie,65.6,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,GIZ53341,Noviherbaspirillum aridicola,outra espécie,58.9,90.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_480322869,Piscinibacter sp. PDB5-1,outra espécie,63.9,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MID8654735,Noviherbaspirillum sp.,outra espécie,64.8,88.3,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WP_331942494,Noviherbaspirillum sp.,outra espécie,58.7,90.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_334187338,Noviherbaspirillum sp.,outra espécie,64.5,88.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,MJC0054039,Burkholderiaceae bacterium,outra espécie,66.0,88.3,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,MCW8195791,Proteobacteria bacterium 005FR1,outra espécie,58.7,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,MBI3384080,Aquabacterium sp.,outra espécie,58.1,90.7,S,D,H,True,True,H,W,C,H,L,C,C,C,False
+nr_deep,WP_290695176,Aquabacterium sp.,outra espécie,58.1,90.7,S,D,H,True,True,H,W,C,H,L,C,C,C,False
+nr_deep,MFP5392626,Gammaproteobacteria bacterium,outra espécie,58.0,90.0,S,D,H,True,True,H,W,C,H,I,C,C,C,False
+nr_deep,MID8653384,Noviherbaspirillum sp.,outra espécie,63.6,88.3,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,MBC7956904,Rhizobacter sp.,outra espécie,73.3,80.0,S,D,P,True,False,S,S,C,Q,F,C,,,False
+nr_deep,MJC0053155,Burkholderiaceae bacterium,outra espécie,56.9,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,OGB26481,Burkholderiales bacterium RIFCSPLOWO2_02_FULL_57_36,outra espécie,65.3,84.5,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,MEY4561633,Pseudomonadota bacterium,outra espécie,61.5,88.3,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,MJC0748560,Burkholderiaceae bacterium,outra espécie,65.9,87.9,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,MCW8195792,Proteobacteria bacterium 005FR1,outra espécie,61.2,88.6,S,D,H,True,True,W,Y,C,H,S,C,C,,False
+nr_deep,MEY4563480,Pseudomonadota bacterium,outra espécie,61.3,87.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MGE5864286,Rhizobacter sp.,outra espécie,61.5,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MJB7616147,Burkholderiaceae bacterium,outra espécie,65.5,87.9,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,PKM05449,Gammaproteobacteria bacterium HGW-Gammaproteobacteria-6,outra espécie,54.5,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_445617810,Gilvimarinus sp. F26214L,outra espécie,58.1,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,MJC0746242,Burkholderiaceae bacterium,outra espécie,60.7,87.6,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,8EU1_A,synthetic construct,construção sintética,57.3,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MEY4563481,Pseudomonadota bacterium,outra espécie,60.3,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MIR5659599,Rhodoferax sp.,outra espécie,56.2,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MJB7615915,Burkholderiaceae bacterium,outra espécie,60.7,87.6,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,MIR5659600,Rhodoferax sp.,outra espécie,56.2,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,8ETX_A,synthetic construct,construção sintética,57.3,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,8EU0_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_436019638,Rhizobacter sp. LjRoot28,outra espécie,60.1,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,8ETY_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,8ETZ_A,synthetic construct,construção sintética,56.9,88.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_487155282,Halopseudomonas sp. 4NH20-0008,outra espécie,54.0,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_334189629,Noviherbaspirillum sp.,outra espécie,60.4,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_329680356,Aquabacterium sp.,outra espécie,51.0,97.9,S,D,H,True,True,Y,W,C,H,F,C,Q,,False
+nr_deep,WP_326857427,Noviherbaspirillum sp.,outra espécie,60.1,90.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_304640135,Pseudomonas sp.,outra espécie,53.1,96.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MID8654313,Noviherbaspirillum sp.,outra espécie,60.0,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,MHR7146128,Cellvibrionaceae bacterium,outra espécie,57.5,87.6,S,D,H,True,True,W,Y,C,H,Y,C,C,,False
+nr_deep,MJB7615914,Burkholderiaceae bacterium,outra espécie,58.4,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_290594301,Ketobacter sp.,outra espécie,55.0,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,MJC0468388,Halopseudomonas sp.,outra espécie,55.3,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_044499735,Pseudomonas saudimassiliensis,outra espécie,50.3,96.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,8AIS_A,Pseudomonas saudimassiliensis,outra espécie,49.3,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MII2453641,Sphaerotilaceae bacterium SBD10-3,outra espécie,51.5,97.6,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,MBI27746,Pseudomonadales bacterium,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,MCK5791816,Ketobacter sp.,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,WP_285259726,Halopseudomonas bauzanensis,outra espécie,50.5,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MAA58622,Pseudomonadales bacterium,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,MJC0746243,Burkholderiaceae bacterium,outra espécie,56.2,93.8,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,HAU15919,Gammaproteobacteria bacterium,outra espécie,54.6,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,MGB1060864,Ketobacter sp.,outra espécie,56.0,85.9,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,HCB39294,Gammaproteobacteria bacterium,outra espécie,50.2,95.9,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,MBX3618418,Rhizobacter sp.,outra espécie,54.3,93.4,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,BJH31126,Maricurvus nonylphenolicus,outra espécie,49.0,99.7,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MFT6029033,Oleiphilaceae bacterium,outra espécie,58.5,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WP_392500069,Pseudomonas sp. zbq_18,outra espécie,51.6,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_460225302,Aurantivibrio infirmus,outra espécie,56.4,85.2,S,D,H,True,True,W,Y,C,H,Y,C,C,,False
+nr_deep,WP_092009807,Marinobacter daqiaonensis,outra espécie,55.4,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_068824795,Pseudomonas sp. BMS12,outra espécie,55.3,88.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_223655417,Pseudomonas nanhaiensis,outra espécie,54.4,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_105645204,Pseudomonas sp. MYb185,outra espécie,52.1,93.8,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_335605500,Halopseudomonas sp.,outra espécie,54.0,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,WP_461423132,Ketobacter sp.,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_198043520,Ketobacter nezhaii,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,MVF13068,Ketobacter nezhaii,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,RLP53020,Ketobacter sp.,outra espécie,57.3,87.2,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_101893885,Ketobacter alkanivorans,outra espécie,55.6,87.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,MCP5015470,Ketobacter sp.,outra espécie,55.2,87.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_394558319,Aquipseudomonas alcaligenes,outra espécie,51.6,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,GAA6136217,Oceaniserpentilla sp. 4NH20-0058,outra espécie,53.4,88.6,S,D,H,True,True,W,Y,C,H,Y,C,C,,False
+nr_deep,MGL4318534,Pseudomonas sp.,outra espécie,51.2,98.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MIE6408403,Halopseudomonas pertucinogena DSM 18268,outra espécie,51.3,89.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_192329846,Pseudomonas sp. PDM14,outra espécie,50.5,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_156114969,Pseudomonas sp. ML96,outra espécie,51.2,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_122164848,Stutzerimonas zhaodongensis,outra espécie,50.3,98.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MHJ9863941,Pseudomonadota bacterium,outra espécie,54.7,89.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_036989706,Halopseudomonas bauzanensis,outra espécie,51.8,93.4,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_460403762,Actinophytocola sediminis,outra espécie,52.3,95.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFV1873934,Oleiphilus sp.,outra espécie,58.1,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,8AIT_A,Halopseudomonas bauzanensis,outra espécie,51.8,93.4,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_462938887,Stutzerimonas zhaodongensis,outra espécie,50.3,98.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_339843916,uncultured Halopseudomonas sp.,outra espécie,53.2,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,WP_156871850,Ketobacter sp.,outra espécie,55.6,86.9,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_461430358,Ketobacter sp.,outra espécie,55.6,86.9,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,MIE6535109,Halopseudomonas xiamenensis DSM 22326,outra espécie,52.9,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_277688238,Pseudomonas sp. GOM6,outra espécie,50.5,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MFT6326249,Crocinitomicaceae bacterium,outra espécie,54.2,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,HWP19508,Burkholderiaceae bacterium,outra espécie,55.3,92.1,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_409662323,Caldimonas sp.,outra espécie,57.0,82.8,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,MBA1146895,Ectothiorhodospiraceae bacterium WFHF3C12,outra espécie,52.9,87.6,S,D,H,True,True,W,W,C,H,T,C,C,,False
+nr_deep,MIR6347352,Aquabacterium sp.,outra espécie,48.4,96.9,S,D,H,True,True,Y,W,C,H,F,C,K,,False
+nr_deep,MHT8109570,Steroidobacter sp.,outra espécie,52.9,94.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_409702847,Caldimonas sp.,outra espécie,56.5,83.4,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,MBL4835459,Pseudomonas sp.,outra espécie,52.9,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,MGH1451465,Pseudomonadaceae bacterium,outra espécie,53.2,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,WP_225592223,Pseudomonas sp. PDM15,outra espécie,50.5,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,YEV88600,Pseudomonas subflava,outra espécie,50.5,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_440290752,Halopseudomonas sp. Lyrl_26,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_223655416,Pseudomonas nanhaiensis,outra espécie,48.5,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_289535734,Pseudomonas sp. SO81,outra espécie,50.2,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_090272969,Halopseudomonas litoralis,outra espécie,49.8,99.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MDX9686523,Halopseudomonas formosensis,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,SFQ81467,Halopseudomonas formosensis,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MHJ9863942,Pseudomonadota bacterium,outra espécie,57.1,83.4,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,BJH16175,Halioxenophilus aromaticivorans,outra espécie,52.9,87.6,S,D,H,True,True,W,Y,C,H,F,C,C,,False
+nr_deep,WP_273813526,Pseudomonas sp. Gutcm_11s,outra espécie,50.5,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_218569290,Pseudomonas sp. F(2018),outra espécie,49.8,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MBD9425412,Pseudomonas sp. PDM15,outra espécie,50.7,96.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_116813002,Steroidobacter cummioxidans,outra espécie,52.3,93.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,NLC01318,Halopseudomonas formosensis,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_335605499,Halopseudomonas sp.,outra espécie,52.9,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,MBL4835460,Pseudomonas sp.,outra espécie,53.4,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,WP_185266504,Halopseudomonas xiamenensis,outra espécie,52.5,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MBL4611385,Pseudomonas sp.,outra espécie,52.9,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,MBQ0729274,Oleispira antarctica,outra espécie,54.8,87.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,MID1760938,Gammaproteobacteria bacterium,outra espécie,48.8,99.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MIR5616224,Rhizobacter sp.,outra espécie,52.8,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_193075114,Pseudomonas sp. FME51,outra espécie,49.2,99.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_169406150,Pseudomonas sp. gcc21,outra espécie,47.4,100.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_241787060,Stutzerimonas stutzeri,outra espécie,50.0,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_329681000,Aquabacterium sp.,outra espécie,51.7,92.4,S,D,H,True,True,H,W,C,H,F,C,Q,,False
+nr_deep,WP_455432696,Dolomitihabitans soli,outra espécie,51.2,95.5,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,NLY58972,Gammaproteobacteria bacterium,outra espécie,50.6,90.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MCG8535116,Pseudomonadales bacterium,outra espécie,54.9,86.9,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,MBB4909754,Actinophytocola algeriensis,outra espécie,51.8,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MIR6347714,Aquabacterium sp.,outra espécie,51.7,92.4,S,D,H,True,True,H,W,C,H,F,C,Q,,False
+nr_deep,WP_102852227,Stutzerimonas stutzeri,outra espécie,50.0,97.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_439133283,Pseudomaricurvus sp.,outra espécie,54.2,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_184682765,Pseudomonas fluvialis,outra espécie,52.3,88.3,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_417547160,Marinobacter segnicrescens,outra espécie,51.5,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_068824797,Pseudomonas sp. BMS12,outra espécie,52.5,93.1,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_111494953,Marinobacter,outra espécie,49.5,95.9,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_392632110,Stutzerimonas stutzeri,outra espécie,50.3,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_380602540,Steroidobacter flavus,outra espécie,52.2,93.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,HEB3530099,Burkholderia cenocepacia,outra espécie,50.6,89.0,S,D,H,True,True,W,K,C,Y,N,C,C,,False
+nr_deep,7VPA_A,unclassified Marinobacter,outra espécie,53.2,87.6,S,D,H,True,True,W,W,C,H,T,C,C,,False
+nr_deep,WP_339843917,uncultured Halopseudomonas sp.,outra espécie,52.9,89.0,S,D,H,True,True,W,Y,C,H,T,C,C,C,False
+nr_deep,WP_212618002,Stutzerimonas stutzeri,outra espécie,50.3,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,GAA6133750,Oceaniserpentilla sp. 4NH20-0058,outra espécie,52.6,90.0,S,D,H,True,True,W,Y,C,H,Y,C,C,C,False
+nr_deep,UUT36763,Marinobacter sp.,outra espécie,53.2,87.6,S,D,H,True,True,W,W,C,H,T,C,C,,False
+nr_deep,WP_279865285,Pseudomonas sp. GD04019,outra espécie,49.3,96.2,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_344804818,Allohahella marinimesophila,outra espécie,56.5,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,GGY74990,Marinobacter zhanjiangensis,outra espécie,51.4,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,RZJ09278,Rubrivivax sp.,outra espécie,51.0,99.7,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MCG5212563,Dolomitihabitans soli,outra espécie,51.4,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_075137652,Actinophytocola xinjiangensis,outra espécie,50.0,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEX1034007,Cellvibrionaceae bacterium,outra espécie,58.5,87.6,S,D,H,True,True,W,Y,C,H,S,C,C,,False
+nr_deep,WP_091849896,Marinobacter segnicrescens,outra espécie,51.5,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_092388077,Halopseudomonas salegens,outra espécie,52.4,89.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MEY4561409,Pseudomonadota bacterium,outra espécie,50.5,96.6,S,D,H,True,True,H,W,C,H,F,C,N,,False
+nr_deep,RPM52859,Pseudomonas aeruginosa,outra espécie,52.9,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_172829808,Halopseudomonas xinjiangensis,outra espécie,52.5,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,PZV99050,Micromonospora phaseoli,outra espécie,53.5,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_339802426,uncultured Marinobacter sp.,outra espécie,53.8,89.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,8IAN_A,Caldimonas taiwanensis,outra espécie,54.1,90.3,S,D,H,True,True,H,W,C,S,F,C,C,C,False
+nr_deep,WP_489545911,Rhizobacter sp.,outra espécie,50.3,96.2,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,WP_290577639,Ketobacter sp.,outra espécie,53.1,87.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_219725338,Stutzerimonas stutzeri,outra espécie,49.7,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MFC4258182,Marinobacter lacisalsi,outra espécie,51.7,87.6,S,D,H,True,True,W,W,C,H,T,C,C,,False
+nr_deep,WP_357344282,Micromonospora sp. NPDC023966,outra espécie,51.9,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_481726165,Aquipseudomonas alcaligenes,outra espécie,49.1,96.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_483324068,Pseudomonas sp. GW-45,outra espécie,51.3,89.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_357147418,Micromonospora sp. NPDC023956,outra espécie,52.6,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEY4561407,Pseudomonadota bacterium,outra espécie,51.1,92.8,S,D,H,True,True,H,W,C,H,F,C,,,False
+nr_deep,WP_459803697,Herbidospora sp. RD11066,outra espécie,53.2,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,PNG04480,Stutzerimonas stutzeri,outra espécie,52.5,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_484527971,Micromonospora sp. Utrum1,outra espécie,51.9,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBA55398,Pseudomonadales bacterium,outra espécie,52.1,88.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,MDQ3790578,Actinomycetota bacterium,outra espécie,49.6,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_328185870,Marinobacter sp. OP 3.4,outra espécie,51.5,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_043216370,Aquipseudomonas alcaligenes,outra espécie,49.3,96.6,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_378030863,Actinoplanes sp. GCM10030250,outra espécie,50.7,97.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,8IBI_A,Caldimonas taiwanensis,outra espécie,53.7,90.3,A,D,H,True,False,H,W,C,S,F,C,C,C,False
+nr_deep,WP_436022922,Rhizobacter sp. LjRoot28,outra espécie,52.5,87.6,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,WP_180893269,Haloechinothrix aidingensis,outra espécie,49.3,98.3,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,MBU3069122,Pseudomaricurvus albidus,outra espécie,54.8,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MFT5716682,Oleiphilaceae bacterium,outra espécie,58.1,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WP_342405044,Stutzerimonas chloritidismutans,outra espécie,50.0,97.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MBU1194958,Pseudomonadota bacterium,outra espécie,52.1,87.2,S,D,H,True,True,H,W,C,H,L,A,C,,False
+nr_deep,WP_358451840,Spirillospora sp. NPDC048819,outra espécie,49.3,95.5,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,RLU00031,Ketobacter sp.,outra espécie,50.4,88.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_406070289,Micromonospora sp. NBC_01638,outra espécie,50.9,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_037003877,Stutzerimonas stutzeri,outra espécie,49.7,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,8IBJ_A,Caldimonas taiwanensis,outra espécie,53.7,90.3,A,D,H,True,False,H,W,C,S,L,C,C,C,False
+nr_deep,GAA4291813,Actinokineospora soli,outra espécie,50.5,93.8,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,GAA6133756,Oceaniserpentilla sp. 4NH20-0058,outra espécie,50.6,88.6,S,D,H,True,True,W,Y,C,H,Y,C,C,,False
+nr_deep,WP_116302305,Alkalilimnicola ehrlichii,outra espécie,53.6,87.9,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,8OTU_A,Alkalilimnicola ehrlichii,outra espécie,53.6,87.9,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_201803940,Piscinibacter sp. HJYY11,outra espécie,49.3,98.3,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,MGK0248429,Oleispira sp.,outra espécie,52.1,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,MBQ0777802,Pseudomonas sp.,outra espécie,50.2,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_354969987,Micromonospora sp. NPDC005220,outra espécie,50.2,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MJC0466706,Halopseudomonas sp.,outra espécie,49.8,95.9,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,HET9447896,Steroidobacteraceae bacterium,outra espécie,53.6,89.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MBQ0742801,Pseudomonas sp.,outra espécie,50.2,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MCY1141152,Paractinoplanes pyxinae,outra espécie,52.4,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_459723007,Actinophytocola sp. KF-1,outra espécie,49.6,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_073887229,Saccharothrix sp. CB00851,outra espécie,49.1,98.3,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,MEY4563482,Pseudomonadota bacterium,outra espécie,60.3,88.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_092377453,Micromonospora phaseoli,outra espécie,53.8,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_396750624,Micromonospora sp. NPDC050187,outra espécie,51.9,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_415055749,Halopseudomonas sp.,outra espécie,50.2,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MIR6291442,Aquabacterium sp.,outra espécie,53.8,86.2,S,D,H,True,True,H,W,C,H,F,C,A,,False
+nr_deep,HRH16873,Aquabacterium sp.,outra espécie,53.4,86.2,S,D,H,True,True,H,W,C,H,F,C,A,,False
+nr_deep,MFN3579961,Pseudomonas sp.,outra espécie,51.9,90.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,HEY5759335,Steroidobacter sp.,outra espécie,51.1,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,NUT53577,Saccharothrix sp.,outra espécie,48.6,97.9,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,9PM2_A,Thermobifida fusca,outra espécie,56.0,85.2,S,D,H,True,True,H,W,A,H,I,A,C,,False
+nr_deep,9PM1_A,Thermobifida fusca,outra espécie,55.6,85.2,S,D,H,True,True,H,W,A,H,I,A,C,,False
+nr_deep,WP_317013271,Halopseudomonas laoshanensis,outra espécie,49.8,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,7VMD_A,unclassified Marinobacter,outra espécie,50.6,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,HXX35918,Thermodesulfobacteriota bacterium,outra espécie,52.4,85.9,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_201802855,Piscinibacter sp. HJYY11,outra espécie,52.0,90.7,S,D,H,True,True,H,W,G,Y,L,F,C,C,False
+nr_deep,MBC7994397,Rhizobacter sp.,outra espécie,51.0,96.9,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,MER5264147,Actinosynnema sp. NPDC002837,outra espécie,48.8,98.3,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,MEO5878151,Streptosporangiaceae bacterium,outra espécie,50.4,90.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,GGS33946,Actinokineospora fastidiosa,outra espécie,50.5,96.6,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,MIR5682342,Rhizobacter sp.,outra espécie,50.0,96.2,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,WP_413043312,Pseudomonas sp. YJ42,outra espécie,49.3,97.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,HKQ12966,Steroidobacteraceae bacterium,outra espécie,53.4,95.2,S,D,H,True,True,H,W,G,H,F,A,C,,False
+nr_deep,MCO8275797,Paractinoplanes aksuensis,outra espécie,52.4,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_142197250,Streptomyces calvus,outra espécie,51.3,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_149331473,Halopseudomonas laoshanensis,outra espécie,49.8,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MFZ2289573,Halopseudomonas yangmingensis,outra espécie,51.7,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,GLY50510,Lentzea sp. NBRC 102530,outra espécie,50.5,95.5,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,UUT36764,Marinobacter sp.,outra espécie,50.6,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_045162803,Stutzerimonas stutzeri,outra espécie,49.3,97.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_471854108,Roseateles sp. AC306,outra espécie,54.6,87.9,S,D,H,True,True,H,W,S,H,F,T,C,C,False
+nr_deep,HTN35417,Marinobacter sp.,outra espécie,54.1,89.7,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WIN00789,Actinoplanes oblitus,outra espécie,51.5,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_217476933,Stutzerimonas stutzeri,outra espécie,49.0,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_452262690,Lentzea sp. NPDC054927,outra espécie,51.5,92.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_093473685,Halopseudomonas yangmingensis,outra espécie,51.7,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_185046595,Actinoplanes octamycinicus,outra espécie,52.6,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_239609774,Pseudomonas sp. KSR10,outra espécie,49.3,97.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_407653637,Actinoplanes oblitus,outra espécie,51.5,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,NAS24852,Herbidospora solisilvae,outra espécie,52.8,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_480313980,Piscinibacter sp. PDB1-1,outra espécie,51.2,96.2,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,MBB4740944,Actinoplanes octamycinicus,outra espécie,52.6,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MAQ49969,Pseudomonas sp.,outra espécie,50.9,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_077315388,Vibrio palustris,outra espécie,49.1,92.4,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_407929418,Herbidospora sp. NBRC 101105,outra espécie,52.8,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_201803942,Piscinibacter sp. HJYY11,outra espécie,50.0,97.6,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,HXS89346,Steroidobacteraceae bacterium,outra espécie,53.6,89.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_434443894,Lentzea xerophila,outra espécie,49.3,95.9,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_085750434,Rhizobacter gummiphilus,outra espécie,49.8,97.2,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_465505584,Amycolatopsis sp. NPDC033938,outra espécie,49.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_483231792,Halopseudomonas pachastrellae,outra espécie,50.9,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_316703444,Rhizobacter gummiphilus,outra espécie,49.7,97.6,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_382454455,Lentzea sp. NPDC060358,outra espécie,50.7,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,GGC89047,Halopseudomonas salina,outra espécie,49.4,90.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,UPQ84568,Pseudomonas knackmussii,outra espécie,49.3,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_347332822,Marinimicrobium locisalis,outra espécie,54.0,87.6,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,WP_245777812,Lentzea xinjiangensis,outra espécie,50.7,92.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,7ECB_A,uncultured bacterium,outra espécie,52.5,89.0,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+nr_deep,MFT6448073,Oleispira sp.,outra espécie,54.1,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WP_470278278,Amycolatopsis sp. NPDC039088,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MCM4075945,Paractinoplanes hotanensis,outra espécie,52.6,90.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_088983797,Micromonospora echinospora,outra espécie,51.4,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_451838284,Streptomyces sp. NPDC005009,outra espécie,49.6,95.5,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_487154109,Halopseudomonas sp. 4NH20-0008,outra espécie,47.0,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MFN3579616,Pseudomonas sp.,outra espécie,50.4,90.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_396122770,Actinokineospora sp. UTMC 2448,outra espécie,50.2,96.6,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WP_279910968,Pseudomonas sp. GD03985,outra espécie,53.5,85.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MHS3330738,Aquabacterium sp.,outra espécie,52.6,86.2,S,D,H,True,True,H,W,C,H,F,C,A,,False
+nr_deep,WP_222911733,Pseudomonas sp. DNDY-54,outra espécie,48.1,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_132353424,Micromonospora sp. 15K316,outra espécie,51.6,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,7EC8_A,uncultured bacterium,outra espécie,54.0,89.0,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+nr_deep,WP_478229617,Amycolatopsis sp. NPDC043889,outra espécie,49.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_339802429,uncultured Marinobacter sp.,outra espécie,50.6,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_503655059,Rhizobacter sp.,outra espécie,50.5,96.9,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,SIQ74804,Micromonospora avicenniae,outra espécie,50.7,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_083602694,Vibrio spartinae,outra espécie,50.2,90.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_233820567,Saccharothrix sp. S26,outra espécie,49.3,96.9,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MFT6907616,Oleiphilaceae bacterium,outra espécie,49.5,97.6,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,MFN3579962,Pseudomonas sp.,outra espécie,51.3,89.0,S,D,H,True,True,W,Y,C,H,Y,C,C,C,False
+nr_deep,SEQ90307,Lentzea xinjiangensis,outra espécie,50.7,92.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MII2453640,Sphaerotilaceae bacterium SBD10-3,outra espécie,49.0,96.9,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_296689941,Rhizobacter sp.,outra espécie,52.1,89.0,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,WP_355294350,Lentzea sp. NPDC003310,outra espécie,51.6,93.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MIU1476966,Stutzerimonas xanthomarina,outra espécie,49.0,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_483463421,Halopseudomonas pachastrellae,outra espécie,50.6,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MFN3579958,Pseudomonas sp.,outra espécie,50.2,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_384717279,Streptomyces sp. NPDC059454,outra espécie,51.7,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,OGI66810,Candidatus Muproteobacteria bacterium RBG_16_60_9,outra espécie,60.5,87.2,S,D,H,True,True,W,Y,C,H,S,C,C,,False
+nr_deep,WP_463602129,Stutzerimonas stutzeri,outra espécie,49.3,96.9,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_169407362,Pseudomonas sp. gcc21,outra espécie,46.2,100.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MFS0703202,Cellulomonas pasadenensis,outra espécie,51.0,88.6,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WP_219150816,Amycolatopsis sp. TNS106,outra espécie,50.2,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MDX8033355,Lentzea miocenica,outra espécie,52.0,91.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_019560450,Caldimonas manganoxidans,outra espécie,53.4,89.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,GLY22818,Micromonospora sp. NBRC 101691,outra espécie,50.7,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_387132004,Micromonospora sp. NPDC000316,outra espécie,49.5,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBX3624428,Rhizobacter sp.,outra espécie,50.0,97.6,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_316703445,Rhizobacter gummiphilus,outra espécie,49.3,98.3,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,RZL00883,Rubrivivax sp.,outra espécie,50.3,98.6,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_372956650,Marinobacter sp.,outra espécie,52.3,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_503655060,Rhizobacter sp.,outra espécie,52.4,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBL4610876,Pseudomonas sp.,outra espécie,49.6,90.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_396107441,Actinophytocola sp. NPDC049390,outra espécie,49.6,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MII2477236,Sphaerotilaceae bacterium SBD10-2,outra espécie,50.0,97.6,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_150300936,Pseudomonas sp. OIL-1,outra espécie,50.6,89.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MDQ0585057,Streptomyces rishiriensis,outra espécie,50.9,95.9,S,D,H,True,True,H,W,S,H,F,T,C,C,False
+nr_deep,WP_037262622,Kibdelosporangium aridum,outra espécie,48.8,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_364501919,Actinoplanes sp. NPDC051851,outra espécie,49.8,93.8,S,D,H,True,True,Y,W,G,H,S,A,C,C,False
+nr_deep,WP_082377379,Micromonospora profundi,outra espécie,49.5,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,PKM29547,Gammaproteobacteria bacterium HGW-Gammaproteobacteria-11,outra espécie,47.4,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,GIX24446,Caldimonas sp.,outra espécie,53.4,89.0,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_373428938,Streptomyces rishiriensis,outra espécie,50.9,95.9,S,D,H,True,True,H,W,S,H,F,T,C,C,False
+nr_deep,XTZ17268,Micromonospora echinospora,outra espécie,51.0,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MIR6502864,Aquabacterium sp.,outra espécie,50.5,97.6,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_321350036,Halopseudomonas oceani,outra espécie,51.3,89.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_219910592,Saccharothrix carnea,outra espécie,47.4,98.3,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,MIK3507018,Streptomyces sp. ZSW5,outra espécie,47.9,95.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_073934119,Streptomyces sp. CB02400,outra espécie,50.9,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_335605360,Halopseudomonas sp.,outra espécie,49.6,90.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_476485901,Vibrio ruber,outra espécie,50.8,90.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_170062967,Halopseudomonas oceani,outra espécie,51.3,89.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_125795263,Amycolatopsis sp. WAC 01376,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,TVP88069,Pseudomonadaceae bacterium,outra espécie,50.9,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MER7441404,Micromonospora avicenniae,outra espécie,51.2,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MJA7428154,Aquabacterium sp.,outra espécie,52.2,86.2,S,D,H,True,True,H,W,C,H,F,C,A,,False
+nr_deep,WP_327545814,Amycolatopsis sp.,outra espécie,51.3,94.5,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,GGW94644,Streptomyces malachitofuscus,outra espécie,49.6,95.5,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_363835882,Lentzea sp. NPDC051208,outra espécie,50.4,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MEU7851475,Micromonospora parva,outra espécie,49.5,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_426518988,Streptomyces sp. WG5,outra espécie,50.0,92.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,MDX8049757,Lentzea kristufekii,outra espécie,50.7,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_307488971,Cellulomonas humilata,outra espécie,48.5,93.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MDI6099944,Actinoplanes sandaracinus,outra espécie,49.7,97.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_480313978,Piscinibacter sp. PDB1-1,outra espécie,49.3,98.3,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_378367355,Amycolatopsis sp. NPDC058340,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEU5963907,Micromonospora parva,outra espécie,49.5,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,POB06234,Halopseudomonas oceani,outra espécie,51.3,89.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,GAA1866712,Asanoa iriomotensis,outra espécie,49.8,95.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_030456026,Herbidospora cretacea,outra espécie,52.0,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_398936132,Streptomyces sp. NPDC018955,outra espécie,50.9,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,PSL58497,Saccharothrix carnea,outra espécie,47.4,98.3,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WP_245828194,Micromonospora avicenniae,outra espécie,51.2,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,OUS39971,Oleispira antarctica,outra espécie,54.6,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WP_465457996,Amycolatopsis japonica,outra espécie,49.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_099857587,Micromonospora sp. CNZ299,outra espécie,50.2,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_387487323,Saccharothrix saharensis,outra espécie,47.4,98.3,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,MCC8250312,Saccharothrix luteola,outra espécie,47.8,98.3,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WP_410584288,Amycolatopsis sp. lyj-108,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_030499223,Micromonospora chalcea,outra espécie,50.5,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,CAR3294972,Steroidobacteraceae bacterium,outra espécie,52.5,89.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_225565394,Isoptericola luteus,outra espécie,49.8,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_240593356,Amycolatopsis sp. EV170708-02-1,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_391794133,Streptomyces sp. NPDC014676,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_468659028,Streptomyces sp. NPDC031445,outra espécie,49.8,95.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_398925681,Streptomyces sp. NPDC018964,outra espécie,50.6,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_424871417,Streptomyces sp. SAI-229,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_157620280,Saccharothrix sp. NRRL B-16348,outra espécie,51.5,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_476402585,Halopseudomonas sabulinigri,outra espécie,49.4,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,GIE97240,Paractinoplanes rishiriensis,outra espécie,50.4,93.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_404441337,Stutzerimonas chloritidismutans,outra espécie,51.0,88.6,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,WP_482334531,Amycolatopsis sp. CA-211722,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_365564308,Streptomyces sp. NPDC050085,outra espécie,48.6,97.6,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_433824929,Actinoplanes sp. CA-015351,outra espécie,51.1,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBU2664600,Paractinoplanes bogorensis,outra espécie,51.1,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_217134131,Streptomyces sp. NPDC012403,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MBC7955519,Rhizobacter sp.,outra espécie,50.0,96.2,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,KOT40875,Streptomyces caelestis,outra espécie,48.6,95.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_121225790,Saccharothrix variisporea,outra espécie,50.7,91.7,S,D,H,True,True,H,W,A,H,Y,A,C,C,False
+nr_deep,WP_469022624,Streptomyces sp. NPDC041135,outra espécie,51.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,KOX27531,Saccharothrix sp. NRRL B-16348,outra espécie,51.5,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,PKM30861,Gammaproteobacteria bacterium HGW-Gammaproteobacteria-11,outra espécie,49.4,90.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,SDS76214,Halopseudomonas sabulinigri,outra espécie,48.1,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_378057224,Actinophytocola glycyrrhizae,outra espécie,52.1,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,NJC12598,Micromonospora profundi,outra espécie,49.1,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_340688219,Amycolatopsis coloradensis,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_467644613,Streptomyces sp. NPDC017430,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_366753952,Streptomyces sp. NPDC047841,outra espécie,49.5,95.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,TKK88911,Herbidospora galbida,outra espécie,51.3,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_393212780,Streptomyces sp. NPDC048584,outra espécie,50.6,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MIL9103017,Streptomyces sp. PB7,outra espécie,49.3,95.5,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_146099624,Kineococcus xinjiangensis,outra espécie,48.8,98.3,S,D,H,True,True,H,W,A,H,S,A,C,C,False
+nr_deep,KGM02800,Cellulomonas cellasea DSM 20118,outra espécie,51.3,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_125682128,Amycolatopsis sp. WAC 04182,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFQ3170131,Oleispira sp.,outra espécie,53.7,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WP_141909810,Micromonospora sp. A202,outra espécie,49.8,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MCL1126513,Shewanella surugensis,outra espécie,51.0,87.6,S,D,H,True,True,Y,W,C,H,S,C,C,,False
+nr_deep,WP_464382426,Halopseudomonas sp. T1L2,outra espécie,48.5,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_425546831,Asanoa iriomotensis,outra espécie,49.8,95.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBE1489362,Plantactinospora soyae,outra espécie,50.7,94.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEH6688920,Halopseudomonas sabulinigri,outra espécie,49.2,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_356605485,Streptomyces sp. NPDC047868,outra espécie,47.5,95.9,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_483324069,Pseudomonas sp. GW-45,outra espécie,49.2,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MGO8991563,bacterium,outra espécie,52.2,91.0,S,D,H,True,True,W,W,C,H,F,C,C,,False
+nr_deep,WP_478241756,Amycolatopsis japonica,outra espécie,49.5,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_231701947,Halopseudomonas sabulinigri,outra espécie,48.1,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_357483628,Micromonospora sp. NPDC047467,outra espécie,49.1,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_085753242,Rhizobacter gummiphilus,outra espécie,52.8,90.7,S,D,H,True,True,H,W,C,H,F,C,,,False
+nr_deep,WP_357372599,Micromonospora sp. NPDC048839,outra espécie,49.5,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_453843394,Streptomyces sp. JK94,outra espécie,48.2,95.9,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_210895263,Micromonospora chalcea,outra espécie,49.8,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,ASA57064,Vibrio gazogenes,outra espécie,48.4,95.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MBM0104689,Steroidobacter gossypii,outra espécie,52.9,87.9,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,SDJ09235,Lentzea albidocapillata subsp. violacea,outra espécie,49.6,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_116111971,Amycolatopsis,outra espécie,51.7,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,UQS27976,Amycolatopsis thermalba,outra espécie,51.7,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_356999970,Micromonospora sp. NPDC047527,outra espécie,49.1,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_353389325,Halopseudomonas sabulinigri,outra espécie,47.5,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MEU8416381,Amycolatopsis japonica,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_398790988,Streptomyces sp. NPDC018972,outra espécie,49.8,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_357761125,Micromonospora sp. NPDC005710,outra espécie,48.8,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_310308263,Saccharothrix longispora,outra espécie,51.3,90.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_465366745,Amycolatopsis japonica,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_021018894,Vibrio gazogenes,outra espécie,48.4,95.9,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,ODU60407,Comamonadaceae bacterium SCN 68-20,outra espécie,50.0,89.0,S,D,H,True,True,W,K,C,W,F,C,C,C,False
+nr_deep,WP_378199547,Cellulomonas sp. NPDC057328,outra espécie,49.4,91.4,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WP_090004458,Lentzea albidocapillata,outra espécie,50.4,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,GAA3462700,Saccharothrix longispora,outra espécie,51.3,90.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_360324983,Actinoplanes sp. NPDC026670,outra espécie,52.5,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_246056367,Cellulomonas cellasea,outra espécie,51.3,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MFN3579959,Pseudomonas sp.,outra espécie,49.4,90.3,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_203120288,Micromonospora sp. NPDC051227,outra espécie,49.5,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_400315732,Micromonospora chalcea,outra espécie,50.2,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_432569505,Halopseudomonas pachastrellae,outra espécie,50.0,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_380720736,Saccharothrix hoggarensis,outra espécie,46.4,98.3,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WP_016335551,Amycolatopsis keratiniphila,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_394818144,Streptomyces sp. NPDC090114,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_240807606,Actinomadura sp. NPDC049382,outra espécie,50.4,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,GEA87623,Cellulomonas cellasea,outra espécie,51.3,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_470221067,Amycolatopsis japonica,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_030218848,Streptomyces,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_311702109,Cellulomonas cellasea,outra espécie,50.9,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,KOX09930,Micromonospora sp. NRRL B-16802,outra espécie,49.6,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_394362612,Amycolatopsis sp. SB7-3,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_360384978,Lentzea sp. NPDC042327,outra espécie,51.3,92.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_092388080,Halopseudomonas salegens,outra espécie,50.0,90.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MBL4835547,Pseudomonas sp.,outra espécie,48.3,90.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_354710853,Amycolatopsis sp. NPDC006125,outra espécie,51.7,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_410651160,Amycolatopsis sp. cmx-4-54,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_266037283,Lentzea sp. NEAU-D7,outra espécie,50.4,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_392500068,Pseudomonas sp. zbq_18,outra espécie,51.0,85.2,S,D,H,True,True,W,Y,C,H,F,C,C,C,False
+nr_deep,MIK0070886,Amycolatopsis thermalba,outra espécie,51.3,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_478245173,Amycolatopsis japonica,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_037345357,Amycolatopsis japonica,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,SMD21773,Kibdelosporangium aridum,outra espécie,50.0,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_380640057,Saccharothrix lopnurensis,outra espécie,50.0,95.9,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_439896400,Lentzea flaviverrucosa,outra espécie,50.0,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_465386844,Actinoplanes sp. NPDC021490,outra espécie,50.5,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFT4776569,Oleispira sp.,outra espécie,53.3,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,WP_392887540,Streptomyces sp. NPDC045960,outra espécie,47.5,95.9,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_125787497,Amycolatopsis sp. WAC 01416,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_311845356,Vibrio ruber,outra espécie,50.4,90.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_335610197,Halopseudomonas sp.,outra espécie,50.0,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MEV0328113,Micromonospora echinospora,outra espécie,53.1,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_396687683,Micromonospora zamorensis,outra espécie,49.8,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_377515442,Micromonospora vulcania,outra espécie,49.5,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MDX3659160,Streptomyces sp. ID05-26A,outra espécie,50.0,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_350593000,Amycolatopsis sp. NPDC102389,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_139344129,Vibrio rubrogenes,outra espécie,50.4,90.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_487156170,Halopseudomonas sp. 4NH20-0008,outra espécie,47.7,97.6,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MFC0107125,Kibdelosporangium aridum subsp. largum,outra espécie,50.0,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_360835370,Actinoplanes sp. NPDC048791,outra espécie,51.5,91.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_414938444,unclassified Amycolatopsis,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GAA4441473,Actinokineospora soli,outra espécie,48.1,96.9,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,WP_400300584,Micromonospora chalcea,outra espécie,50.2,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_425460142,Herbidospora galbida,outra espécie,51.3,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_020421368,Amycolatopsis tucumanensis,outra espécie,51.7,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_037313507,Amycolatopsis orientalis,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,HEY8983559,Streptomyces sp.,outra espécie,49.4,91.4,S,D,H,True,True,W,W,A,Y,S,-,C,,False
+nr_deep,WP_484518644,Micromonospora echinospora,outra espécie,50.9,95.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MET1073477,Umezawaea sp.,outra espécie,49.1,96.6,S,D,H,True,True,H,W,A,H,L,T,C,C,False
+nr_deep,WP_465329940,Amycolatopsis orientalis,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_073848943,Amycolatopsis sp. CB00013,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_399983316,Streptomyces sp. NPDC086080,outra espécie,50.6,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_007031282,Amycolatopsis decaplanina,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,SCG34276,Micromonospora coxensis,outra espécie,51.6,95.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_365504245,Streptomyces sp. NPDC052225,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MFB9362171,Actinoplanes nipponensis,outra espécie,50.4,93.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_433717341,Actinoplanes sp. CA-051413,outra espécie,51.7,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_354950331,Amycolatopsis sp. NPDC006131,outra espécie,51.7,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WBW04151,synthetic construct,construção sintética,53.2,88.3,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+nr_deep,WP_173125978,Kibdelosporangium persicum,outra espécie,51.9,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,7XTS_A,Thermobifida fusca,outra espécie,52.1,88.6,A,D,H,True,False,H,W,A,S,F,A,C,,False
+nr_deep,WP_392732244,Actinomadura geliboluensis,outra espécie,50.4,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,XWI68129,Actinomadura geliboluensis,outra espécie,50.4,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_335610198,Halopseudomonas sp.,outra espécie,48.9,89.0,S,D,H,True,True,W,Y,C,H,Y,C,C,C,False
+nr_deep,WP_409493000,Amycolatopsis sp. cmx-11-12,outra espécie,50.2,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MER7486036,Streptomyces sp. NPDC126497,outra espécie,49.4,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_150299537,Pseudomonas sp. OIL-1,outra espécie,45.5,98.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_382441980,Lentzea sp. NPDC058450,outra espécie,50.0,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_094008491,Amycolatopsis sp. KNN50.9b,outra espécie,51.3,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_091296889,Micromonospora halophytica,outra espécie,50.5,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,7XTT_A,Thermobifida fusca,outra espécie,52.1,88.6,A,D,H,True,False,H,W,A,S,F,A,C,,False
+nr_deep,WP_443217835,unclassified Saccharothrix,outra espécie,51.1,91.7,S,D,H,True,True,H,W,A,H,Y,A,C,C,False
+nr_deep,WP_385056311,Streptomyces sp. NPDC059781,outra espécie,49.6,92.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_233578769,Micromonospora sp. BL4,outra espécie,50.7,95.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_111653955,Actinoplanes lutulentus,outra espécie,50.7,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_023363810,Actinoplanes friuliensis,outra espécie,49.3,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_387070525,Actinomadura geliboluensis,outra espécie,50.4,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MFE9104908,Actinomadura geliboluensis,outra espécie,50.4,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_232306517,Thermobifida cellulosilytica,outra espécie,52.8,92.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_182247328,Pseudomonas neustonica,outra espécie,45.4,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,ACC95208,uncultured bacterium,outra espécie,53.2,89.0,S,D,H,True,True,W,W,C,H,W,C,C,C,False
+nr_deep,MFC4071372,Actinoplanes subglobosus,outra espécie,49.3,92.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MCG8535117,Pseudomonadales bacterium,outra espécie,53.6,92.1,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_394619539,Lentzea sp. JNUCC 0626,outra espécie,50.4,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,XWH87381,Lentzea jiangxiensis,outra espécie,46.7,98.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_466933701,Streptomyces malachitofuscus,outra espécie,49.6,94.1,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,7QJT_A,Thermobifida cellulosilytica TB100,outra espécie,53.9,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_337727925,Saccharothrix sp. CCNWLY140-2,outra espécie,51.1,91.7,S,D,H,True,True,H,W,A,H,Y,A,C,C,False
+nr_deep,WP_465432259,Amycolatopsis lurida,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFI5560014,Amycolatopsis japonica,outra espécie,48.4,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_245571545,Catelliglobosispora koreensis,outra espécie,51.9,92.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MCR3750069,Lentzea californiensis,outra espécie,49.6,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,TVP87420,Pseudomonadaceae bacterium,outra espécie,50.6,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_053722414,Saccharothrix sp. NRRL B-16348,outra espécie,49.4,90.7,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WUR87838,Streptomyces sp. NBC_01262,outra espécie,47.7,95.5,S,D,H,True,True,W,W,A,F,F,T,C,,False
+nr_deep,MDT0399500,Streptomyces edwardsiae,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_410599277,Amycolatopsis sp. lyj-90,outra espécie,51.5,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_044851171,Amycolatopsis orientalis,outra espécie,48.4,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GIG78198,Planotetraspora kaengkrachanensis,outra espécie,48.6,97.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,HEY6746698,Mycobacteriales bacterium,outra espécie,50.9,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MDT0403538,Streptomyces edwardsiae,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_248232622,Marinobacter bryozoorum,outra espécie,51.9,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_187689820,Micromonospora aurantiaca (nom. illeg.),outra espécie,51.1,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MER6671320,Amycolatopsis japonica,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_433211352,Lentzea sp. CA-135723,outra espécie,50.0,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_203882005,Planotetraspora kaengkrachanensis,outra espécie,48.6,97.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GAA6132542,Halopseudomonas sabulinigri,outra espécie,49.0,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_355588831,Micromonospora profundi,outra espécie,48.8,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_436971059,Micromonospora coxensis,outra espécie,50.2,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_013286782,Micromonospora aurantiaca (nom. illeg.),outra espécie,51.1,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_065921540,Lentzea guizhouensis,outra espécie,50.9,92.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,SCG55327,Micromonospora halophytica,outra espécie,50.5,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_366765904,Streptomyces sp. NPDC046870,outra espécie,50.9,91.7,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_410660078,Amycolatopsis sp. lyj-112,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_465478107,Actinoplanes sp. NPDC051405,outra espécie,51.3,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,NES27187,Micromonospora terminaliae,outra espécie,51.7,91.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_202276941,Streptomyces sp. M2CJ-2,outra espécie,50.2,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,GAC3020069,Candidatus Dormibacterales bacterium,outra espécie,50.0,89.3,S,D,H,True,True,H,W,A,F,S,T,C,,False
+nr_deep,WP_449712963,Actinosynnema sp. NPDC004786,outra espécie,47.6,98.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_173063698,Phytohabitans houttuyneae,outra espécie,49.5,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MCG5463371,Micromonospora alfalfae,outra espécie,49.1,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBL4827328,Spongiibacteraceae bacterium,outra espécie,49.3,98.6,S,D,H,True,True,W,Y,C,H,Y,C,C,C,False
+nr_deep,MCU1497839,Acidimicrobiales bacterium,outra espécie,52.2,85.9,S,D,H,True,True,W,W,C,H,G,C,C,,False
+nr_deep,WP_470249901,Amycolatopsis japonica,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_013476469,Micromonospora aurantiaca (nom. illeg.),outra espécie,51.1,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_385198678,Streptomyces sp. NPDC059787,outra espécie,49.8,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_167537096,Micromonospora terminaliae,outra espécie,51.7,91.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,CAR3292647,Steroidobacteraceae bacterium,outra espécie,51.7,89.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_396554960,Amycolatopsis sp. NPDC052450,outra espécie,49.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_082536249,unclassified Roseateles,outra espécie,51.7,91.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,GAA4589871,Planotetraspora phitsanulokensis,outra espécie,48.3,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_290663158,Aquabacterium sp.,outra espécie,51.3,92.8,S,D,H,True,True,H,W,C,H,S,C,C,,False
+nr_deep,WP_443066439,Streptomyces sp. NBC_01262,outra espécie,48.7,92.1,S,D,H,True,True,W,W,A,F,F,T,C,,False
+nr_deep,WP_088974058,Micromonospora coxensis,outra espécie,51.8,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MCR6485657,Amycolatopsis iheyensis,outra espécie,50.7,92.8,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,MJB2458133,Halopseudomonas sp.,outra espécie,47.8,92.8,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_011291330,Thermobifida fusca,outra espécie,51.1,91.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_030821198,Streptomyces heliomycini,outra espécie,49.4,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MEB8340351,Streptomyces endophyticus,outra espécie,50.0,94.8,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_354863967,Micromonospora sp. NPDC005652,outra espécie,50.4,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MIK0114343,Streptomyces sp. SAP2,outra espécie,49.1,92.8,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,WP_433124583,Micromonospora sp. CA-240977,outra espécie,48.6,96.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBB3193170,Roseateles terrae,outra espécie,49.5,97.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MBX3624429,Rhizobacter sp.,outra espécie,51.7,89.0,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_233583900,Micromonospora sp. CV4,outra espécie,50.4,95.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_400984996,Amycolatopsis thermoflava,outra espécie,51.0,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_377657498,Micromonospora echinospora,outra espécie,50.7,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_258724804,Cellulomonas sp. NS3,outra espécie,50.2,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,SCE72613,Micromonospora chaiyaphumensis,outra espécie,52.1,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_204073806,Planotetraspora phitsanulokensis,outra espécie,48.3,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_127507248,Actinoplanes solisilvae,outra espécie,51.9,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_439657343,Lentzea sp. HUAS TT2,outra espécie,49.3,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_358852219,Streptomyces sp. NPDC005907,outra espécie,51.7,89.7,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_467609688,Streptomyces sp. NPDC024698,outra espécie,49.3,97.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_366481442,Streptomyces sp. YIM B13518,outra espécie,49.4,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_354991945,Micromonospora sp. NPDC005189,outra espécie,49.6,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MII2477235,Sphaerotilaceae bacterium SBD10-2,outra espécie,51.7,89.0,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_388789949,Streptomyces sp. NPDC005551,outra espécie,51.7,89.7,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_385556912,Streptomyces sp. NPDC060053,outra espécie,50.5,95.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_498714600,Actinosynnema sp. CA-299493,outra espécie,50.9,92.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_468429556,Streptomyces sp. NPDC107665,outra espécie,49.8,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,GAA1312960,Saccharothrix xinjiangensis,outra espécie,50.8,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MBB4762574,Actinoplanes digitatis,outra espécie,49.1,97.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFS0700760,Cellulomonas jepli,outra espécie,50.6,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_218130479,Lentzea jiangxiensis,outra espécie,48.9,95.9,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_407650824,Actinoplanes lobatus,outra espécie,51.1,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_380646624,Saccharothrix xinjiangensis,outra espécie,50.8,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_399445504,Streptomyces sp. NPDC051740,outra espécie,49.8,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_091259881,Micromonospora chaiyaphumensis,outra espécie,52.1,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_383506870,Streptomyces sp. NPDC003456,outra espécie,50.4,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_309716824,Rhizobacter sp.,outra espécie,52.6,89.0,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,WP_396783662,Micromonospora aurantiaca (nom. illeg.),outra espécie,51.1,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_359203816,Streptomyces sp. NPDC000134,outra espécie,48.2,93.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_101608904,Amycolatopsis sp. BJA-103,outra espécie,50.8,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,TMR39757,Actinomadura geliboluensis,outra espécie,50.4,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_381225918,Streptomyces caelestis,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_219910696,Saccharothrix carnea,outra espécie,51.1,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_425678996,Micromonospora sp. DT31,outra espécie,51.7,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_377665415,Micromonospora profundi,outra espécie,49.3,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,UJW36858,Saccharothrix sp. AJ9571,outra espécie,51.4,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,RLP88473,Micromonospora sp. BL4,outra espécie,51.3,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_470927032,Streptomyces sp. NPDC037275,outra espécie,48.9,92.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_338212404,Halopseudomonas aestusnigri,outra espécie,48.2,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,6SCD_A,Halopseudomonas aestusnigri,outra espécie,48.2,99.7,S,D,H,True,True,W,W,C,H,S,C,C,C,False
+nr_deep,WP_426597715,Streptomyces sp. WG7,outra espécie,48.9,92.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_183219016,Actinoplanes campanulatus,outra espécie,50.4,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MGY4829442,Sphaerotilaceae bacterium SBD11-9,outra espécie,50.6,89.0,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,MJI2422149,Rhizobacter sp. HJSM1_1,outra espécie,51.3,89.0,S,D,H,True,True,H,W,A,H,F,F,C,C,False
+nr_deep,WP_424091249,Micromonospora citrea,outra espécie,51.1,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_458432623,Lentzea sp. NPDC036955,outra espécie,52.3,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_030611248,Streptomyces sclerotialus,outra espécie,50.2,91.7,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,HEY0818725,Rhizobacter sp.,outra espécie,50.2,99.3,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,MEU7954282,Micromonospora chalcea,outra espécie,49.5,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_299011092,uncultured Shewanella sp.,outra espécie,50.8,89.7,S,D,H,True,True,Y,W,C,H,D,C,C,,False
+nr_deep,WP_363876911,Micromonospora coxensis,outra espécie,51.8,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GIF61273,Asanoa iriomotensis,outra espécie,51.5,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GGM75902,Lentzea pudingi,outra espécie,49.6,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_184892515,Amycolatopsis umgeniensis,outra espécie,50.8,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WOR09925,synthetic construct,construção sintética,50.7,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_403874549,Streptomyces sp. NPDC102259,outra espécie,51.3,94.1,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MIR9779494,Streptomyces sp. Md12,outra espécie,48.7,92.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_250008156,Actinoplanes sp. M2I2,outra espécie,51.5,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MGY4829443,Sphaerotilaceae bacterium SBD11-9,outra espécie,50.3,96.2,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,WP_229830274,Actinoplanes ianthinogenes,outra espécie,51.1,89.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_393511241,Micromonospora sp. NPDC049282,outra espécie,50.9,95.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_221479409,Actinoplanes digitatis,outra espécie,50.0,94.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_092287378,Halopseudomonas sabulinigri,outra espécie,48.7,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MJH4751478,Amycolatopsis sp. BX17,outra espécie,50.8,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_091674271,Amycolatopsis marina,outra espécie,48.5,92.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_360634235,Actinoplanes sp. NPDC026623,outra espécie,49.6,92.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_468602924,Streptomyces sp. NPDC031379,outra espécie,49.4,91.7,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_405015614,Kitasatospora sp. NBC_01539,outra espécie,50.4,89.7,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,MEV6367991,Micromonospora musae,outra espécie,51.3,89.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_382412602,Lentzea sp. NPDC059081,outra espécie,49.3,95.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_055421254,Streptomyces pactum,outra espécie,49.5,92.4,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_040907995,Streptomyces fungicidicus,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_452284554,Micromonospora sp. NPDC004704,outra espécie,49.6,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEE3156868,Pseudomonadota bacterium,outra espécie,48.4,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_407916919,Kitasatospora sp. NE20-6,outra espécie,50.4,89.7,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,RLP93066,Micromonospora sp. CV4,outra espécie,50.9,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,SFB37296,Amycolatopsis marina,outra espécie,48.5,92.1,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MEU5565153,Micromonospora musae,outra espécie,51.3,89.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MET0533077,Steroidobacter sp.,outra espécie,53.0,89.0,S,D,H,True,True,H,W,A,H,L,A,C,,False
+nr_deep,HEV7761169,Acidimicrobiales bacterium,outra espécie,49.1,91.0,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,WP_167184072,Micromonospora sp. CNZ280,outra espécie,51.0,97.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,HKH04258,Acidimicrobiales bacterium,outra espécie,47.8,94.5,S,D,H,True,True,H,W,A,H,G,V,C,,False
+nr_deep,WP_193587071,Thermobifida fusca,outra espécie,50.7,91.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_360404034,Actinoplanes sp. NPDC026619,outra espécie,50.8,88.3,S,D,H,True,True,H,W,A,H,L,F,C,,False
+nr_deep,WP_013769543,Cellulomonas fimi,outra espécie,47.2,98.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_425772887,Micromonospora sp. DT228,outra espécie,47.9,96.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_360798046,Actinosynnema sp. NPDC023658,outra espécie,45.8,97.2,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_360157585,Asanoa sp. NPDC050611,outra espécie,50.8,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GHF25227,Amycolatopsis deserti,outra espécie,49.1,96.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MET0351974,Rhizobacter sp.,outra espécie,50.0,96.2,S,D,H,True,True,H,W,C,H,F,C,S,,False
+nr_deep,WP_030481633,Lentzea albidocapillata,outra espécie,50.4,93.8,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,RKN22691,Micromonospora musae,outra espécie,51.3,89.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_272611819,Micromonospora sp. LH3U1,outra espécie,49.6,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_435089327,Micromonospora aurantiaca (nom. illeg.),outra espécie,51.1,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_121544724,Streptomyces fungicidicus,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MET0491796,Actinoplanes sp.,outra espécie,50.2,91.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_029384251,Streptomyces leeuwenhoekii,outra espécie,49.5,95.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_317792377,Actinoplanes sichuanensis,outra espécie,50.0,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBC7994398,Rhizobacter sp.,outra espécie,49.3,96.2,S,D,H,True,True,H,W,G,H,F,F,C,C,False
+nr_deep,WP_120689848,Micromonospora musae,outra espécie,51.3,89.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEV4268158,Micromonospora aurantiaca (nom. illeg.),outra espécie,50.7,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_479019495,Streptomyces sp. NPDC045957,outra espécie,47.6,92.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_123685830,Amycolatopsis thermoflava,outra espécie,50.6,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_470691442,Streptomyces pactum,outra espécie,49.5,92.4,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_452253816,Lentzea sp. NPDC055074,outra espécie,48.8,95.5,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_148478899,Micromonospora sp. WP24,outra espécie,51.3,89.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEC3979318,Amycolatopsis sp. H20-H5,outra espécie,47.5,96.6,S,D,H,True,True,H,Y,V,H,S,T,C,C,False
+nr_deep,WP_359564552,Streptomyces fungicidicus,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MFT7184831,Pseudohongiellaceae bacterium,outra espécie,56.2,87.6,S,D,H,True,True,W,W,C,H,S,C,C,,False
+nr_deep,MHE5064265,Myxococcota bacterium,outra espécie,50.7,89.7,S,D,H,True,True,H,W,C,H,F,C,C,C,False
+nr_deep,WP_483418081,Halopseudomonas aestusnigri,outra espécie,47.9,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_355351869,Micromonospora sp. NPDC004551,outra espécie,52.3,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_463217226,Pseudomonas neustonica,outra espécie,45.4,98.3,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MFJ3980928,Streptomyces fungicidicus,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MGC2998711,Streptomyces sp. G35A,outra espécie,49.8,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_075975245,Actinokineospora bangkokensis,outra espécie,50.6,89.7,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,WP_228247074,Pseudomonadales bacterium,outra espécie,47.9,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_431943391,Micromonospora marina,outra espécie,51.9,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,HEU0171593,Acidimicrobiales bacterium,outra espécie,50.6,90.0,S,D,H,True,True,H,W,A,H,F,V,C,,False
+nr_deep,WP_088276085,Halopseudomonas aestusnigri,outra espécie,47.9,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,NUT95150,Saccharothrix sp.,outra espécie,50.0,91.7,S,D,H,True,True,H,W,A,H,Y,A,C,C,False
+nr_deep,WP_425221518,Pseudomonas sp.,outra espécie,49.6,89.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WVG07331,Streptomyces iakyrus,outra espécie,50.0,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_432569504,Halopseudomonas pachastrellae,outra espécie,49.6,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_499187334,Saccharothrix sp. AJ9571,outra espécie,52.8,90.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MGX7829749,Actinokineospora lacus,outra espécie,50.0,96.6,S,D,H,True,True,H,W,A,H,S,A,C,,False
+nr_deep,6SBN_A,Halopseudomonas aestusnigri,outra espécie,47.9,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,EFL43114,Streptomyces griseoflavus Tu4000,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MEU4768720,Actinosynnema sp. NPDC023794,outra espécie,49.8,90.0,S,D,H,True,True,H,W,A,H,Y,A,C,,False
+nr_deep,WP_285677831,Halopseudomonas aestusnigri,outra espécie,48.0,99.7,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,MEU4761653,Actinosynnema sp. NPDC023794,outra espécie,50.8,90.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_113692243,Amycolatopsis albispora,outra espécie,52.4,90.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,EGX54930,Streptomyces zinciresistens K42,outra espécie,50.2,92.4,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,WP_027928566,Amycolatopsis thermoflava,outra espécie,50.6,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_184949819,Paractinoplanes abujensis,outra espécie,51.0,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MBW6435319,Actinoplanes hulinensis,outra espécie,50.4,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GJF33596,Kitasatospora sp. NE20-6,outra espécie,50.4,89.7,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_043734743,Streptomyces zinciresistens,outra espécie,50.2,92.4,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,MFC4258183,Marinobacter lacisalsi,outra espécie,50.4,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_478724478,Streptomyces sp. NPDC042367,outra espécie,49.4,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_376331074,Streptomyces sp. NPDC055952,outra espécie,50.0,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MEU6204392,Micromonospora musae,outra espécie,51.3,89.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MGX7828146,Actinokineospora lacus,outra espécie,50.6,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WWQ63727,Streptomyces citrinus,outra espécie,49.4,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_281577567,Micromonospora sp. WMMA1947,outra espécie,51.2,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_374238229,Actinoplanes sp. DH11,outra espécie,51.5,89.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_089330545,Actinomadura meyerae,outra espécie,50.2,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MFD7656047,Actinosynnema sp. NPDC059797,outra espécie,49.8,89.7,S,D,H,True,True,H,W,A,H,S,A,C,C,False
+nr_deep,MBB2902170,Kineococcus radiotolerans,outra espécie,48.4,93.8,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,WP_469677146,Streptomyces sp. NPDC085943,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_425566915,Sphaerisporangium flaviroseum,outra espécie,47.9,95.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFC3453449,Amycolatopsis speibonae,outra espécie,50.2,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_465507532,Amycolatopsis sp. NPDC102522,outra espécie,49.8,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEU8242725,Actinoplanes missouriensis,outra espécie,50.8,89.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_465491332,Amycolatopsis sp. NPDC031561,outra espécie,50.0,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MAY07254,Pseudomonadales bacterium,outra espécie,47.9,99.7,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_478854769,Streptomyces sp. NPDC043878,outra espécie,50.2,92.8,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MBO3738917,Actinoplanes flavus,outra espécie,51.5,89.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_451916460,Actinoplanes sp. NPDC004185,outra espécie,50.9,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MET0423220,Actinoplanes sp.,outra espécie,50.6,90.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEU5992536,Spirillospora sp. NPDC047418,outra espécie,49.8,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MAH01338,Pseudomonadales bacterium,outra espécie,47.8,98.3,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_304640094,Pseudomonas sp.,outra espécie,50.6,89.0,S,D,H,True,True,W,W,C,H,F,C,C,C,False
+nr_deep,WP_437111388,Streptomyces sp. NPDC028127,outra espécie,49.4,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,BFF41621,Halopseudomonas sp.,outra espécie,47.5,99.7,A,D,H,True,False,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_416398726,Allohahella sp. A8,outra espécie,55.4,87.6,S,D,H,True,True,W,W,C,H,R,C,C,,False
+nr_deep,WP_175870324,Burkholderia sp. BCC0397,outra espécie,49.8,94.8,S,D,H,True,True,G,K,C,Y,L,C,C,,False
+nr_deep,WGD44761,Streptomyces cathayae,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MFI7070091,Micromonospora sediminicola,outra espécie,50.7,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_384208703,Streptomyces sp. NPDC058442,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_436656739,Actinoplanes sp. URMC 104,outra espécie,50.0,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,XWI53704,Actinosynnema sp. CA-254689,outra espécie,50.4,91.7,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,WP_326558052,Micromonospora sp. NBC_01796,outra espécie,49.3,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_467429637,Streptomyces sp. NPDC016677,outra espécie,48.7,92.8,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,WP_475536341,Streptomyces sp. 63XJN7_1_ISO-PGPR-S23-121,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,MEV4490187,Micromonospora coxensis,outra espécie,50.4,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,NUT97030,Saccharothrix sp.,outra espécie,51.5,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_363754647,Micromonospora sp. NPDC049301,outra espécie,49.3,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_416904152,Micromonospora echinospora,outra espécie,51.1,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_344449651,Actinocorallia aurantiaca,outra espécie,51.3,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_374198378,Streptomyces sp. ISL-12,outra espécie,48.4,92.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_465464952,Amycolatopsis sp. NPDC034160,outra espécie,48.8,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_238869820,Halopseudomonas maritima,outra espécie,49.6,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MEY2838806,Pseudomonadota bacterium,outra espécie,53.9,92.4,S,D,H,True,True,H,W,C,H,S,C,D,,False
+nr_deep,WP_300547301,Aquabacterium sp.,outra espécie,50.7,94.1,S,D,H,True,True,H,W,C,H,F,C,C,,False
+nr_deep,WP_360554832,Actinoplanes sp. NPDC048967,outra espécie,51.4,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MHK4752529,Pseudomonadota bacterium,outra espécie,49.8,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,MEW2441058,Micromonospora marina,outra espécie,51.5,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_431878358,Micromonospora marina,outra espécie,51.5,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_423836060,Streptomyces cathayae,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,NKZ08808,Actinomadura latina,outra espécie,48.9,91.4,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_474406194,Actinoplanes sp. 13,outra espécie,51.7,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_428831207,Actinomadura chokoriensis,outra espécie,49.8,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_391970619,Streptomyces sp. NPDC041968,outra espécie,47.3,92.8,S,D,H,True,True,H,W,A,H,F,S,C,C,False
+nr_deep,WP_387039310,Streptomyces sp. NPDC001812,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_391033178,Streptomyces sp. NPDC007904,outra espécie,48.7,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MBL7258929,Paractinoplanes lichenicola,outra espécie,51.4,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_396090679,Actinoplanes sp. NPDC049599,outra espécie,48.8,96.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_014444986,Actinoplanes missouriensis,outra espécie,50.4,89.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MHI5283668,Actinomycetota bacterium SID8463,outra espécie,49.8,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_470226059,Amycolatopsis regifaucium,outra espécie,48.4,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,PWR08224,Micromonospora acroterricola,outra espécie,51.1,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_364338128,Actinosynnema sp. NPDC050801,outra espécie,51.4,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MBG0562294,Actinoplanes aureus,outra espécie,51.3,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_174531303,Micromonospora maritima,outra espécie,50.4,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_364236360,Actinoplanes sp. NPDC051861,outra espécie,51.3,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_061983794,Amycolatopsis regifaucium,outra espécie,48.4,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_238682542,Micromonospora sp. NBC_00362,outra espécie,50.0,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_216934699,Micromonospora sp. b486,outra espécie,51.6,87.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_361548593,Streptomyces sp. NPDC046716,outra espécie,50.2,92.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MET7959268,Micromonospora zamorensis,outra espécie,50.0,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_420867444,Actinomadura bangladeshensis,outra espécie,49.8,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MIS7959274,Actinomycetota bacterium SID8464,outra espécie,49.8,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,CAR3315758,Steroidobacteraceae bacterium,outra espécie,51.7,89.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_357057557,Micromonospora sp. NPDC048909,outra espécie,51.5,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MCG5470238,Micromonospora cabrerizensis,outra espécie,51.4,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,XVV07984,Actinosynnema sp. CA-248983,outra espécie,52.1,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_096345769,Halopseudomonas pelagia,outra espécie,49.0,89.0,S,D,H,True,True,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_406081696,Micromonospora sp. NBC_00858,outra espécie,50.4,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MHS3238101,Acidimicrobiales bacterium,outra espécie,48.4,93.4,S,D,H,True,True,H,W,A,H,F,V,C,,False
+nr_deep,WP_175819463,Burkholderia sp. BCC0419,outra espécie,52.1,89.7,S,D,H,True,True,G,K,C,Y,L,C,C,,False
+nr_deep,PZG24300,Micromonospora craterilacus,outra espécie,51.3,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_424229200,Actinophytocola sp.,outra espécie,50.4,89.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,HTJ18077,Steroidobacteraceae bacterium,outra espécie,55.1,84.5,S,D,H,True,True,H,W,G,H,F,A,C,,False
+nr_deep,WP_383349816,Streptomyces sp. NPDC057236,outra espécie,49.8,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,GGU97293,Actinomadura cremea,outra espécie,49.6,91.0,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_442934287,Micromonospora sp. CPCC 205539,outra espécie,51.0,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_328185892,Marinobacter sp. OP 3.4,outra espécie,49.0,87.6,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,BFF41622,Halopseudomonas sp.,outra espécie,47.5,99.7,S,N,H,True,False,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_089020556,Micromonospora coriariae,outra espécie,50.4,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_281592706,Micromonospora sp. WMMA1998,outra espécie,50.4,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_320064467,Micromonospora sp. RTGN7,outra espécie,49.2,97.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MET7832389,Micromonospora sediminicola,outra espécie,50.4,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEU1842730,Micromonospora sediminicola,outra espécie,50.4,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MCZ7437040,Micromonospora sp. WMMC241,outra espécie,51.2,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_396697660,Micromonospora sp. NPDC051006,outra espécie,51.5,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFD1503058,Streptosporangium lutulentum,outra espécie,52.1,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,SNT59860,Actinomadura meyerae,outra espécie,50.2,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_099164540,Micromonospora sp. WMMD754,outra espécie,50.4,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_091577483,Micromonospora sediminicola,outra espécie,50.4,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_433790135,Actinoplanes sp. CA-252034,outra espécie,48.3,97.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_395984732,Actinomadura sp. 9N407,outra espécie,48.8,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MER7591731,Micromonospora sp. NPDC127501,outra espécie,50.8,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_363783515,Micromonospora avicenniae,outra espécie,50.4,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MIZ1863717,Hydrogenophaga sp.,outra espécie,51.9,98.6,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,MIV0892484,Roseateles sp.,outra espécie,51.5,87.9,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,GGS00152,Micromonospora fulviviridis,outra espécie,51.5,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_396035178,Actinoplanes sp. NPDC051513,outra espécie,50.6,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_377440760,Plantactinospora sp. GCM10030261,outra espécie,49.1,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,TWP45633,Lentzea tibetensis,outra espécie,50.6,87.6,S,D,H,True,True,H,W,A,H,S,A,C,,False
+nr_deep,XVY64979,Actinoplanes sp. CA-295638,outra espécie,50.9,93.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_350870233,Micromonospora sp. NPDC093243,outra espécie,51.5,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_355613921,Micromonospora sp. NPDC005173,outra espécie,50.0,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_363956897,Micromonospora sp. NPDC051296,outra espécie,50.9,94.5,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_299491006,uncultured Shewanella sp.,outra espécie,50.6,87.6,S,D,H,True,True,Y,W,C,H,D,C,C,,False
+nr_deep,WP_252415309,Micromonospora sp. RHAY321,outra espécie,50.0,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MDT7802303,Actinomycetota bacterium,outra espécie,50.9,89.7,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,MBM2619777,Paractinoplanes ovalisporus,outra espécie,49.6,90.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_479271860,Actinotalea fermentans,outra espécie,49.6,90.7,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_235922161,Lentzea tibetensis,outra espécie,50.6,87.6,S,D,H,True,True,H,W,A,H,S,A,C,,False
+nr_deep,WP_204298279,Actinoplanes campanulatus,outra espécie,49.6,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_209665144,Amycolatopsis magusensis,outra espécie,52.1,90.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,XVY58632,Actinoplanes auranticolor,outra espécie,50.2,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,GGY74997,Marinobacter zhanjiangensis,outra espécie,51.4,83.4,S,D,H,True,True,W,W,C,H,Y,C,C,,False
+nr_deep,WP_073828641,Micromonospora chalcea,outra espécie,50.4,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_354727198,Actinoplanes sp. NPDC005259,outra espécie,50.4,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MEV4198423,Micromonospora globbae,outra espécie,50.2,95.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_269705583,Micromonospora sp. CA-248089,outra espécie,50.4,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_051712657,Spirillospora albida,outra espécie,49.6,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MBB5475796,Micromonospora parathelypteridis,outra espécie,48.9,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,XVZ89094,Actinoplanes auranticolor,outra espécie,50.2,91.7,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFA1548420,Actinomadura chokoriensis,outra espécie,49.4,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_386984599,Micromonospora sp. NPDC000668,outra espécie,50.0,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_278153053,Micromonospora sp. WMMD1120,outra espécie,50.6,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MFT4807396,Paraglaciecola sp.,outra espécie,52.7,87.6,S,D,H,True,True,F,Y,C,H,N,C,C,,False
+nr_deep,WP_330466702,Micromonospora zamorensis,outra espécie,51.4,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_179779545,Micromonospora jinlongensis,outra espécie,51.0,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_442929850,Micromonospora sp. WMMC241,outra espécie,51.2,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_091056612,Micromonospora humi,outra espécie,51.2,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_034316122,Amycolatopsis lurida,outra espécie,49.6,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_396861422,Micromonospora echinospora,outra espécie,51.9,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_210913216,Micromonospora sp. U21,outra espécie,50.4,91.0,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,XWJ22349,Micromonospora zamorensis,outra espécie,51.4,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,BFF41623,Halopseudomonas sp.,outra espécie,47.5,99.7,S,D,N,True,False,W,W,C,H,Y,C,C,C,False
+nr_deep,WP_120326365,Micromonospora globbae,outra espécie,49.7,96.2,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,NEA28244,Actinomadura bangladeshensis,outra espécie,49.8,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,MEU1395319,Micromonospora zamorensis,outra espécie,51.0,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_254715825,Actinomadura sp. NAK00032,outra espécie,49.4,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_160701924,Amycolatopsis sp. SID8362,outra espécie,50.4,91.4,S,D,H,True,True,H,W,A,H,F,A,C,C,False
+nr_deep,WP_330437799,Micromonospora sp. NBC_00821,outra espécie,49.6,93.1,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_194799122,Micromonospora sp. ANENR4,outra espécie,50.4,88.3,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,MGQ5261123,Micromonospora yongxingensis,outra espécie,50.0,93.8,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_354980723,Micromonospora sp. MGP-C2,outra espécie,51.0,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_387205013,Micromonospora sp. NPDC005203,outra espécie,50.6,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_433550092,Micromonospora zamorensis,outra espécie,51.0,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_404799261,Actinoplanes sp. NPDC049668,outra espécie,50.4,88.6,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_442480523,Streptosporangium lutulentum,outra espécie,52.1,87.6,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_433650412,Micromonospora zamorensis,outra espécie,51.4,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_085576151,Streptomyces sp. 13-12-16,outra espécie,49.1,91.4,S,D,H,True,True,H,W,A,H,F,T,C,C,False
+nr_deep,WP_393240873,Micromonospora sp. NPDC048898,outra espécie,50.6,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_387382360,Micromonospora zamorensis,outra espécie,51.4,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_298772618,uncultured Shewanella sp.,outra espécie,50.6,89.3,S,D,H,True,True,Y,W,C,H,D,C,C,,False
+nr_deep,XWJ15670,Actinosynnema sp. CA-253339,outra espécie,51.7,88.3,S,D,H,True,True,H,W,A,H,F,A,C,,False
+nr_deep,WP_396683958,Micromonospora zamorensis,outra espécie,51.0,87.9,S,D,H,True,True,H,W,G,H,F,F,C,,False
+nr_deep,WP_357410246,Micromonospora sp. NPDC049044,outra espécie,48.9,92.4,S,D,H,True,True,H,W,G,H,F,F,C,,False
