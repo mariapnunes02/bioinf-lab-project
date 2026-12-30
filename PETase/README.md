@@ -48,6 +48,8 @@ O `environment.yml` já instala os quatro programas externos: MAFFT, Clustal Ome
 
 Os resultados demorados, como o BLAST, estão guardados em `data/` e o notebook carrega-os. Com esses ficheiros presentes, o notebook corre sem internet. Para repetir uma consulta, apaga-se o ficheiro correspondente e corre-se de novo, com ligação à internet.
 
+Antes de correr o notebook de raiz, é preciso definir a variável de ambiente `ENTREZ_EMAIL` com um endereço de contacto (por exemplo, `export ENTREZ_EMAIL="nome@exemplo.pt"`, antes de abrir o Jupyter), porque o NCBI exige identificação. Com os ficheiros guardados em `data/`, não é preciso.
+
 ## Estrutura de pastas
 
 ```text
