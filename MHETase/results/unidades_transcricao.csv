@@ -1,0 +1,6 @@
+unidade,genes,cadeia,inicio,fim,contém o alvo
+1,0223 0224,−,540,3215,True
+2,0225,−,3892,4173,False
+3,0226 0227 0228 0229 0230,+,4303,9019,False
+4,0231,+,9265,10083,False
+5,0232,−,10548,10667,False

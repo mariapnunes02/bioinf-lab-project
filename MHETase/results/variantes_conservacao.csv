@@ -1,0 +1,8 @@
+mutação,conservação (%),resíduos nos homólogos,"no bolso (≤5 Å, 6QGA)",dist. ao ligando (Å),zona,efeito (literatura)
+T159V,55.0,"{'T': 12, 'V': 10}",False,18.3,longe do ligando (>10 Å),não verificado
+M192Y,55.0,"{'H': 12, 'F': 8, 'M': 2}",False,7.1,vizinhança (5–10 Å),não verificado
+Y252F,41.0,"{'M': 9, 'Y': 7, 'L': 3, 'I': 2, 'F': 1}",False,9.3,vizinhança (5–10 Å),não verificado
+Y503W,68.0,"{'Y': 15, 'W': 7}",False,16.9,longe do ligando (>10 Å),não verificado
+(tríade) Ser225,100.0,{'S': 22},True,,,não verificado
+(tríade) Asp492,100.0,{'D': 22},False,,,não verificado
+(tríade) His528,100.0,{'H': 22},True,,,não verificado

@@ -1,0 +1,11 @@
+locus_tag,inicio,fim,cadeia,produto,melhor_hit_SwissProt,id_%,cob_%,classe,espaco_ao_seguinte_pb,mesmo_sentido_que_alvo
+ISF6_0223,540,1283,-1,pca regulon regulatory protein PcaR,Pca regulon regulatory protein ,37.4,99.2,regulador,120.0,True
+ISF6_0224,1404,3215,-1,chlorogenate esterase,,,,-,676.0,True
+ISF6_0225,3892,4173,-1,pca regulon regulatory protein PcaR,Pca operon regulatory protein ,46.6,78.5,regulador,129.0,True
+ISF6_0226,4303,5271,1,putative exported protein,UPF0065 protein in clcB-clcD intergenic region,36.4,97.5,transporte,8.0,False
+ISF6_0227,5280,6524,1,"ortho-halobenzoate 1,2-dioxygenase alpha-ISP protein OhbB","Terephthalate 1,2-dioxygenase, terminal oxygenase compon",79.0,97.6,via do tereftalato/aromáticos,40.0,False
+ISF6_0228,6565,7029,1,"ortho-halobenzoate 1,2-dioxygenase beta-ISP protein OhbA","Terephthalate 1,2-dioxygenase, terminal oxygenase compon",66.9,100.0,via do tereftalato/aromáticos,-4.0,False
+ISF6_0229,7026,8006,1,4-hydroxythreonine-4-phosphate dehydrogenase,"1,2-dihydroxy-3,5-cyclohexadiene-1,4-dicarboxylate dehyd",67.2,93.6,via do tereftalato/aromáticos,-4.0,False
+ISF6_0230,8003,9019,1,"2-polyprenylphenol hydroxylase and related flavodoxin oxidoreductase/CDP-6-deoxy-delta-3,4-glucoseen reductase-like","Terephthalate 1,2-dioxygenase, reductase component 2",59.1,98.2,via do tereftalato/aromáticos,245.0,False
+ISF6_0231,9265,10083,1,"transcriptional regulator, LysR family",HTH-type transcriptional regulator CatR,30.1,97.1,regulador,464.0,False
+ISF6_0232,10548,10667,-1,hypothetical protein,sem hits,,,-,,True

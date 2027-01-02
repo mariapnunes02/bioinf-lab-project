@@ -1,0 +1,16 @@
+proteina,organismo,estirpe,identidade_%,replicao,tipo,tamanho_pb,CDS_na_janela,elementos_moveis,genes_via/transporte/regulador
+WP_428576700,Piscinibacter sp.,,99.8,NZ_JBFXIO010000131.1,indeterminado,11687,12,1,6
+WP_349335423,Delftia sp. DS1230,DS1230,99.3,NZ_CP157763.1,cromossoma,6275976,17,4,10
+WP_294371556,Pseudacidovorax sp.,,98.8,NZ_JAGOPN010000010.1,indeterminado,221019,19,1,9
+WP_304304429,Comamonadaceae,,98.8,NZ_CALFYD010000065.1,indeterminado,31832,19,1,9
+WP_304304429,Comamonadaceae,,98.8,NZ_JBIQLJ010000074.1,indeterminado,21885,14,0,8
+WP_304304429,Comamonadaceae,,98.8,NZ_JBIQNC010000065.1,indeterminado,21885,14,0,8
+WP_316702591,Rhizobacter gummiphilus,SBD 7-3,98.7,NZ_CP136336.1,cromossoma,5594180,19,1,9
+WP_277849200,Delftia tsuruhatensis,Ery-6A,98.7,NZ_CP120956.1,cromossoma,6633560,12,4,3
+WP_034389536,Comamonas thiooxydans,DS1,81.9,NZ_AWTM01000129.1,contig/scaffold (não diz),8749,11,1,3
+WP_034389536,Comamonas thiooxydans,DF1,81.9,NZ_AWTO01000005.1,contig/scaffold (não diz),8711,11,1,3
+WP_034389536,Comamonas thiooxydans,DF2,81.9,NZ_AWTP01000151.1,contig/scaffold (não diz),8752,11,1,3
+WP_083293388,Hydrogenophaga sp. PML113,PML113,75.4,NZ_MIYM01000023.1,indeterminado,12719,12,0,6
+WP_297658250,Hydrogenophaga sp.,,72.9,NZ_JAILWB010000034.1,indeterminado,13356,13,0,6
+WP_488929870,Hydrogenophaga sp. FG152,FG152,72.7,NZ_JBMDKH010000037.1,indeterminado,13355,13,0,6
+WP_421564526,Paracidovorax sp. MALMAid1276,MALMAid1276,72.7,NZ_JBMIRS010000240.1,indeterminado,13362,13,0,6

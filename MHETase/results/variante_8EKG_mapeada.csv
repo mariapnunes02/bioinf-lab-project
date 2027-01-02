@@ -1,0 +1,5 @@
+mutação,confere com UniProt e 6QGA,dist. ao ligando (Å),dist. à Ser225 OG (Å),zona
+T159V,True,18.3,20.5,longe do ligando (>10 Å)
+M192Y,True,7.1,10.0,vizinhança (5–10 Å)
+Y252F,True,9.3,8.1,vizinhança (5–10 Å)
+Y503W,True,16.9,14.8,longe do ligando (>10 Å)

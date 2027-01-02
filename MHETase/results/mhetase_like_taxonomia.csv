@@ -1,0 +1,12 @@
+accession,organismo,familia,identity_%,query_cov_%,menor_nivel_partilhado_com_P.sakaiensis
+WP_428576700,Piscinibacter sp.,Sphaerotilaceae,99.8,100.0,family
+WP_349335423,Delftia sp. DS1230,Comamonadaceae,99.3,100.0,order
+WP_294371556,Pseudacidovorax sp.,Comamonadaceae,98.8,100.0,order
+WP_304304429,Comamonadaceae,,98.8,100.0,order
+WP_316702591,Rhizobacter gummiphilus,Sphaerotilaceae,98.7,100.0,family
+WP_277849200,Delftia tsuruhatensis,Comamonadaceae,98.7,100.0,order
+WP_034389536,Comamonas thiooxydans,Comamonadaceae,81.9,99.8,order
+WP_083293388,Hydrogenophaga sp. PML113,Comamonadaceae,75.4,94.4,order
+WP_297658250,Hydrogenophaga sp.,Comamonadaceae,72.9,99.2,order
+WP_488929870,Hydrogenophaga sp. FG152,Comamonadaceae,72.7,99.2,order
+WP_421564526,Paracidovorax sp. MALMAid1276,Comamonadaceae,72.7,99.2,order

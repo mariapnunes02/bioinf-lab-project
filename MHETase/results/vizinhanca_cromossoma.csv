@@ -1,0 +1,20 @@
+locus_tag,antigo,tag_blast,inicio,fim,cadeia,produto,alvo,melhor_hit_SwissProt,id_%,cob_%,classe,unidade,espaco_ao_seguinte_pb
+ABFT21_RS17675,ABFT21_17675,ABFT21_17675,3929813,3930829,1,ImmA/IrrE family metallo-endopeptidase,False,sem hits,,,-,1,-4.0
+ABFT21_RS17680,ABFT21_17680,ABFT21_17680,3930826,3931626,1,gasdermin,False,RecName: Full=Gasdermin bGSDM; Short=bGSDM; AltName: Full=Bacterial ga,100.0,100.0,-,1,580.0
+ABFT21_RS17685,ABFT21_17685,ABFT21_17685,3932207,3934678,1,type-F conjugative transfer system mating-pair stabilization protein TraN,False,sem hits,,,-,2,-4.0
+ABFT21_RS17690,ABFT21_17690,ABFT21_17690,3934675,3935064,1,hypothetical protein,False,só anotação RefSeq,,,-,2,10.0
+ABFT21_RS17695,ABFT21_17695,ABFT21_17695,3935075,3935986,1,conjugal transfer protein TraF,False,só anotação RefSeq,,,móvel,2,47.0
+ABFT21_RS17700,ABFT21_17700,ABFT21_17700,3936034,3937488,1,conjugal transfer protein TraH,False,só anotação RefSeq,,,móvel,2,77.0
+ABFT21_RS17705,ABFT21_17705,ABFT21_17705,3937566,3938591,1,conjugal transfer protein TraG N-terminal domain-containing protein,False,só anotação RefSeq,,,móvel,2,357.0
+ABFT21_RS17710,ABFT21_17710,ISF6_0223,3938949,3939692,-1,IclR family transcriptional regulator domain-containing protein,False,RecName: Full=Pca regulon regulatory protein [Pseudomonas putida],37.4,99.2,regulador,3,120.0
+ABFT21_RS17715,ABFT21_17715,ISF6_0224,3939813,3941624,-1,mono(2-hydroxyethyl) terephthalate hydrolase,True,,,,via do tereftalato/aromáticos,3,129.0
+ABFT21_RS17720,ABFT21_17720,ABFT21_17720,3941754,3942341,-1,IclR family transcriptional regulator domain-containing protein,False,só anotação RefSeq,,,regulador,3,-41.0
+ABFT21_RS17725,ABFT21_17725,ISF6_0225,3942301,3942582,-1,helix-turn-helix domain-containing protein,False,RecName: Full=Pca operon regulatory protein [Acinetobacter baylyi ADP1,46.6,78.5,regulador,3,129.0
+ABFT21_RS17730,ABFT21_17730,ISF6_0226,3942712,3943680,1,Bug family tripartite tricarboxylate transporter substrate binding protein,False,RecName: Full=UPF0065 protein in clcB-clcD intergenic region; Flags: P,36.4,97.5,transporte,4,8.0
+ABFT21_RS17735,ABFT21_17735,ISF6_0227,3943689,3944933,1,aromatic ring-hydroxylating dioxygenase subunit alpha,False,"RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase compon",79.0,97.6,via do tereftalato/aromáticos,4,40.0
+ABFT21_RS17740,ABFT21_17740,ISF6_0228,3944974,3945438,1,aromatic-ring-hydroxylating dioxygenase subunit beta,False,"RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase compon",66.9,100.0,via do tereftalato/aromáticos,4,-4.0
+ABFT21_RS17745,ABFT21_17745,ISF6_0229,3945435,3946415,1,PdxA family dehydrogenase,False,"RecName: Full=1,2-dihydroxy-3,5-cyclohexadiene-1,4-dicarboxylate dehyd",67.2,93.6,via do tereftalato/aromáticos,4,-4.0
+ABFT21_RS17750,ABFT21_17750,ISF6_0230,3946412,3947428,1,2Fe-2S iron-sulfur cluster-binding protein,False,"RecName: Full=Terephthalate 1,2-dioxygenase, reductase component 2; Al",59.1,98.2,via do tereftalato/aromáticos,4,170.0
+ABFT21_RS17755,ABFT21_17755,ABFT21_17755,3947599,3948492,1,LysR family transcriptional regulator,False,só anotação RefSeq,,,regulador,4,1264.0
+ABFT21_RS17765,ABFT21_17765,ABFT21_17765,3949757,3951271,-1,transposase,False,só anotação RefSeq,,,móvel,5,130.0
+ABFT21_RS17770,ABFT21_17770,ABFT21_17770,3951402,3951624,-1,helix-turn-helix transcriptional regulator,False,só anotação RefSeq,,,regulador,5,

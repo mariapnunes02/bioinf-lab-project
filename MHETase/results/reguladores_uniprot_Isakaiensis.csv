@@ -1,0 +1,201 @@
+Entry,Gene Names (ORF),Protein names,Length,Reviewed
+A0A0K8P865,ISF6_5490,Hydrogenase transcriptional regulatory protein HoxA,536,unreviewed
+A0A0K8P1T1,ISF6_2418,Transcriptional regulator,326,unreviewed
+A0A0K8NW57,ISF6_5106,Phosphate regulon transcriptional regulatory protein PhoB,233,unreviewed
+A0A0K8P3F2,ISF6_2949,Transcriptional regulator MraZ,146,unreviewed
+A0A0K8P1Z9,ISF6_2527,"Transcriptional regulator, IclR family",300,unreviewed
+A0A0K8P4E2,ISF6_3478,Flagellar transcriptional regulator FlhC,179,unreviewed
+A0A0K8P4F7,ISF6_3477,Flagellar transcriptional regulator FlhD,107,unreviewed
+A0A0K8NXT0,ISF6_5443,Sensory/regulatory protein RpfC (EC 2.7.13.3) (Virulence sensor protein BvgS),1003,unreviewed
+A0A0K8P575,ISF6_3803,Sensory/regulatory protein RpfC (EC 2.7.13.3) (Virulence sensor protein BvgS),1279,unreviewed
+A0A0K8P7R9,ISF6_5246,Cu(I)-responsive transcriptional regulator,140,unreviewed
+A0A0K8NW94,ISF6_3984,Cu(I)-responsive transcriptional regulator,163,unreviewed
+A0A0K8P2C7,ISF6_2621,LysR family transcriptional regulator STM3121,377,unreviewed
+A0A0K8NUQ8,ISF6_3440,Cu(I)-responsive transcriptional regulator,149,unreviewed
+A0A0K8P670,ISF6_3645,Energy-dependent translational throttle protein EttA (EC 3.6.1.-) (Translational regulatory factor EttA),554,unreviewed
+A0A0K8NZH5,ISF6_1556,"Transcriptional regulator, GntR family domain/aspartate aminotransferase (EC 2.6.1.1)",507,unreviewed
+A0A0K8P0W5,ISF6_2009,"Transcriptional regulator, GntR family domain/aspartate aminotransferase (EC 2.6.1.1)",476,unreviewed
+A0A0K8P2D0,ISF6_2626,"Transcriptional regulator, GntR family domain/aspartate aminotransferase (EC 2.6.1.1)",476,unreviewed
+A0A0K8P0I2,ISF6_1904,"Transcriptional regulator, GntR family domain/aspartate aminotransferase (EC 2.6.1.1)",490,unreviewed
+A0A0K8P1C9,ISF6_2184,"Transcriptional regulator, GntR family domain/aspartate aminotransferase (EC 2.6.1.1)",503,unreviewed
+A0A0K8P269,ISF6_2105,"Transcriptional regulator, GntR family domain/aspartate aminotransferase (EC 2.6.1.1)",468,unreviewed
+A0A0K8NVS6,ISF6_3466,HTH-type transcriptional regulator MerD (Mercuric resistance protein MerD),121,unreviewed
+A0A0K8P6Z2,ISF6_4845,"Putative phosphoenolpyruvate synthase regulatory protein (PEP synthase regulatory protein) (PSRP) (EC 2.7.11.33) (EC 2.7.4.28) (Pyruvate, water dikinase regulatory protein)",279,unreviewed
+A0A0K8P1L5,ISF6_2269,Regulatory protein RecX,203,unreviewed
+A0A0K8P2T0,ISF6_2837,DNA-binding transcriptional regulator NtrC (Nitrogen regulation protein NR(I)),509,unreviewed
+A0A0K8P885,ISF6_4868,ATP phosphoribosyltransferase regulatory subunit,390,unreviewed
+A0A0K8NUG2,ISF6_3462,Mercuric resistance operon regulatory protein,144,unreviewed
+A0A0K8P8G6,ISF6_4943,Nitrogen regulatory protein P-II,112,unreviewed
+A0A0K8NUG5,ISF6_3458,Mercuric resistance operon regulatory protein,132,unreviewed
+A0A0K8NV19,ISF6_3992,Nitrogen regulatory protein P-II,111,unreviewed
+A0A0K8NV50,ISF6_4050,Mercuric resistance operon regulatory protein,135,unreviewed
+A0A0K8P1T6,ISF6_2467,"Response regulator receiver, transcriptional regulatory protein",152,unreviewed
+A0A0K8NTS9,ISF6_1023,Sensory/regulatory protein RpfC (EC 2.7.13.3) (Virulence sensor protein BvgS),833,unreviewed
+A0A0K8NZA9,ISF6_1481,Sensory/regulatory protein RpfC (EC 2.7.13.3) (Virulence sensor protein BvgS),1297,unreviewed
+A0A0K8P7A8,ISF6_4284,Sensory/regulatory protein RpfC (EC 2.7.13.3) (Virulence sensor protein BvgS),932,unreviewed
+A0A0K8NYM6,ISF6_0590,Response regulator,286,unreviewed
+A0A0K8P3S4,ISF6_2725,Transcriptional repressor NrdR,147,unreviewed
+A0A0K8P4Q5,ISF6_3587,Transcriptional regulatory protein,295,unreviewed
+A0A0K8P627,ISF6_4188,Transcriptional regulatory protein ompR,241,unreviewed
+A0A0K8P0R2,ISF6_1979,Putative transcriptional regulatory protein,120,unreviewed
+A0A0K8P0R9,ISF6_2092,Transcriptional regulatory protein UhpA,220,unreviewed
+A0A0K8P6P7,ISF6_4383,Two-component response regulator,235,unreviewed
+A0A0K8NX94,ISF6_0548,Two-component response regulator,341,unreviewed
+A0A0K8P3M0,ISF6_2670,Two-component response regulator,238,unreviewed
+A0A0K8P8K0,ISF6_5493,Putative nickel-responsive regulator,190,unreviewed
+A0A0K8P7X0,ISF6_5275,DNA-binding response regulator KdpE,284,unreviewed
+A0A0K8NUC6,ISF6_1652,Two-component system response regulator,479,unreviewed
+A0A0K8P3M4,ISF6_3098,DNA-binding response regulator KdpE,229,unreviewed
+A0A0K8NTI7,ISF6_0979,Sigma-54 dependent response regulator,489,unreviewed
+A0A0K8P2V0,ISF6_2340,Two-component response regulator CreB,252,unreviewed
+A0A0K8NVQ5,ISF6_4534,Transcriptional regulator,119,unreviewed
+A0A0K8P194,ISF6_2233,Transcriptional regulator,352,unreviewed
+A0A0K8P389,ISF6_2933,Transcriptional regulator,333,unreviewed
+A0A0K8P561,ISF6_3727,Transcriptional regulator,223,unreviewed
+A0A0K8P7J6,ISF6_5155,Transcriptional regulator,301,unreviewed
+A0A0K8NUM0,ISF6_3847,Transcriptional regulator,310,unreviewed
+A0A0K8NVG7,ISF6_4548,Transcriptional regulator,309,unreviewed
+A0A0K8NX30,ISF6_0483,Transcriptional regulator,72,unreviewed
+A0A0K8P3H2,ISF6_3047,Transcriptional regulator,315,unreviewed
+A0A0K8P4E3,ISF6_3331,Transcriptional regulator,301,unreviewed
+A0A0K8P4L7,ISF6_3547,Transcriptional regulator,304,unreviewed
+A0A0K8P5M4,ISF6_4207,Transcriptional regulator,413,unreviewed
+A0A0K8P6G3,ISF6_4375,Transcriptional regulator,258,unreviewed
+A0A0K8NZJ1,ISF6_0951,Transcriptional regulator,284,unreviewed
+A0A0K8P287,ISF6_2581,Transcriptional regulator,227,unreviewed
+A0A0K8P6U3,ISF6_4795,Transcriptional regulator,297,unreviewed
+A0A0K8P8U8,ISF6_0774,Transcriptional regulator,298,unreviewed
+A0A0K8NZH0,ISF6_1447,Transcriptional regulator,306,unreviewed
+A0A0K8P3R9,ISF6_3112,Transcriptional regulator,347,unreviewed
+A0A0K8P5M3,ISF6_3739,Transcriptional regulator,335,unreviewed
+A0A0K8P2G2,ISF6_2648,Probable transcriptional regulatory protein ISF6_2648,242,unreviewed
+A0A0K8P6D5,ISF6_4293,"Regulatory protein, LuxR:response regulator receiver",212,unreviewed
+A0A0K8P2B9,ISF6_2662,Response regulator of the LytR/AlgR family,297,unreviewed
+A0A0K8P577,ISF6_3594,Alkanesulfonate utilization operon LysR-family regulator CbI,224,unreviewed
+A0A0K8NYS2,ISF6_0630,Putative transcriptional regulator,371,unreviewed
+A0A0K8P2R8,ISF6_2310,Putative transcriptional regulator,246,unreviewed
+A0A0K8P5J7,ISF6_3806,Transcriptional regulator protein,264,unreviewed
+A0A0K8P910,ISF6_5203,Putative transcriptional regulator,101,unreviewed
+A0A0K8NUJ1,ISF6_3845,Transcriptional regulator NfxB,199,unreviewed
+A0A0K8P660,ISF6_4285,Transcriptional regulator SoxR,110,unreviewed
+A0A0K8P7V5,ISF6_5286,Transcriptional regulator SoxR,117,unreviewed
+A0A0K8P2G8,ISF6_2653,Transcriptional regulator protein,297,unreviewed
+A0A0K8NU84,ISF6_1706,"Transcriptional regulator, ArsR family",126,unreviewed
+A0A0K8NUK5,ISF6_3860,"Transcriptional regulator, MarR family",176,unreviewed
+A0A0K8NV40,ISF6_4017,"Transcriptional regulator, MerR family",157,unreviewed
+A0A0K8NV45,ISF6_4022,"Transcriptional regulator, MerR family",147,unreviewed
+A0A0K8NVD7,ISF6_4518,"Transcriptional regulator, LysR family",306,unreviewed
+A0A0K8NX74,ISF6_4705,"Transcriptional regulator, GntR family",231,unreviewed
+A0A0K8NXS8,ISF6_0793,"Transcriptional regulator, GntR family",258,unreviewed
+A0A0K8NXT9,ISF6_5453,"Transcriptional regulator, TetR family",225,unreviewed
+A0A0K8NYB0,ISF6_1163,"Transcriptional regulator, IclR family",281,unreviewed
+A0A0K8NYD3,ISF6_0485,"Transcriptional regulator, LysR family",277,unreviewed
+A0A0K8NYJ2,ISF6_1224,"Transcriptional regulator, AsnC family",161,unreviewed
+A0A0K8NZB6,ISF6_1417,"Transcriptional regulator, GntR family",229,unreviewed
+A0A0K8NZV3,ISF6_1772,"Transcriptional regulator, LysR family",330,unreviewed
+A0A0K8P0B2,ISF6_1819,"Transcriptional regulator, AraC family",335,unreviewed
+A0A0K8P0G6,ISF6_1966,"Transcriptional regulator, LysR family",301,unreviewed
+A0A0K8P0J9,ISF6_1988,"Transcriptional regulator, TetR family",241,unreviewed
+A0A0K8P0K4,ISF6_2022,"Transcriptional regulator, LysR family",314,unreviewed
+A0A0K8P1I8,ISF6_2328,"Transcriptional regulator, LacI family",348,unreviewed
+A0A0K8P1W3,ISF6_2379,"Transcriptional regulator, LysR family",298,unreviewed
+A0A0K8P2W2,ISF6_2350,"Transcriptional regulator, AraC family",290,unreviewed
+A0A0K8P493,ISF6_3323,"Transcriptional regulator, LacI family",392,unreviewed
+A0A0K8P4C3,ISF6_3352,"Transcriptional regulator, AraC family",313,unreviewed
+A0A0K8P573,ISF6_3742,"Transcriptional regulator, MarR family",164,unreviewed
+A0A0K8P5P1,ISF6_4115,"Transcriptional regulator, GntR family",246,unreviewed
+A0A0K8P5V4,ISF6_4165,"Transcriptional regulator, IclR family",277,unreviewed
+A0A0K8P7M9,ISF6_4379,"Transcriptional regulator, MerR family",147,unreviewed
+A0A0K8P819,ISF6_4803,"Transcriptional regulator, TetR family",194,unreviewed
+A0A0K8P8Y0,ISF6_0388,"Transcriptional regulator, GntR family",244,unreviewed
+A0A0K8NUQ7,ISF6_0106,"Transcriptional regulator, IclR family",271,unreviewed
+A0A0K8NX50,ISF6_0503,"Transcriptional regulator, GntR family",236,unreviewed
+A0A0K8NXR3,ISF6_0778,"Transcriptional regulator, LysR family",303,unreviewed
+A0A0K8NY03,ISF6_0878,"Transcriptional regulator, TetR family",228,unreviewed
+A0A0K8NYP5,ISF6_1266,"Transcriptional regulator, GntR family",229,unreviewed
+A0A0K8NZB3,ISF6_1510,"Transcriptional regulator, ArsR family",106,unreviewed
+A0A0K8P0Q8,ISF6_2053,"Transcriptional regulator, LysR family",329,unreviewed
+A0A0K8P137,ISF6_1725,"Transcriptional regulator, AraC family",316,unreviewed
+A0A0K8P1W4,ISF6_2453,"Transcriptional regulator, LysR family",322,unreviewed
+A0A0K8P215,ISF6_2506,"Transcriptional regulator, MarR family",154,unreviewed
+A0A0K8P294,ISF6_2578,"Transcriptional regulator, TetR family",210,unreviewed
+A0A0K8P3F4,ISF6_3022,"Transcriptional regulator, AraC family",301,unreviewed
+A0A0K8P3K1,ISF6_3062,"Transcriptional regulator, AraC family",366,unreviewed
+A0A0K8P3M1,ISF6_3093,"Transcriptional regulator, TetR family",221,unreviewed
+A0A0K8P465,ISF6_2835,"Transcriptional regulator, GntR family",245,unreviewed
+A0A0K8P6A7,ISF6_4331,"Transcriptional regulator, GntR family",265,unreviewed
+A0A0K8P6W9,ISF6_4820,"Transcriptional regulator, LysR family",311,unreviewed
+A0A0K8P7F2,ISF6_5015,"Transcriptional regulator, LysR family",295,unreviewed
+A0A0K8P846,ISF6_5470,"Transcriptional regulator, GntR family",235,unreviewed
+A0A0K8NVC5,ISF6_1673,"Transcriptional regulator, LysR family",313,unreviewed
+A0A0K8NVS9,ISF6_4672,"Transcriptional regulator, IclR family",293,unreviewed
+A0A0K8NWS4,ISF6_5437,"Transcriptional regulator, TetR family",215,unreviewed
+A0A0K8NX15,ISF6_0468,"Transcriptional regulator, ArsR family",109,unreviewed
+A0A0K8NZY9,ISF6_1783,"Transcriptional regulator, AraC family",270,unreviewed
+A0A0K8NZZ9,ISF6_1793,"Transcriptional regulator, GntR family",227,unreviewed
+A0A0K8P020,ISF6_1724,"Transcriptional regulator, LysR family",312,unreviewed
+A0A0K8P072,ISF6_1868,"Transcriptional regulator, AraC family",324,unreviewed
+A0A0K8P0X3,ISF6_2019,"Transcriptional regulator, TetR family",292,unreviewed
+A0A0K8P126,ISF6_2079,"Transcriptional regulator, AsnC family",223,unreviewed
+A0A0K8P1J8,ISF6_2346,"Transcriptional regulator, GntR family",233,unreviewed
+A0A0K8P1P5,ISF6_2299,"Transcriptional regulator, TetR family",243,unreviewed
+A0A0K8P1Y6,ISF6_2015,"Transcriptional regulator, IclR family",270,unreviewed
+A0A0K8P240,ISF6_2508,"Transcriptional regulator, TetR family",181,unreviewed
+A0A0K8P2F7,ISF6_2697,"Transcriptional regulator, MarR family",242,unreviewed
+A0A0K8P2K5,ISF6_2701,"Transcriptional regulator, PadR family",152,unreviewed
+A0A0K8P2U3,ISF6_2806,"Transcriptional regulator, GntR family",217,unreviewed
+A0A0K8P351,ISF6_2445,"Transcriptional regulator, MarR family",166,unreviewed
+A0A0K8P3D4,ISF6_2525,"Transcriptional regulator, AsnC family",127,unreviewed
+A0A0K8P3J0,ISF6_2625,"Transcriptional regulator, ArsR family",298,unreviewed
+A0A0K8P485,ISF6_3312,"Transcriptional regulator, GntR family",243,unreviewed
+A0A0K8P4R4,ISF6_3556,"Transcriptional regulator, MarR family",155,unreviewed
+A0A0K8P506,ISF6_3733,"Transcriptional regulator, LysR family",335,unreviewed
+A0A0K8P5E0,ISF6_3746,"Transcriptional regulator, LysR family",291,unreviewed
+A0A0K8P5M8,ISF6_4212,"Transcriptional regulator, AraC family",290,unreviewed
+A0A0K8P5N3,ISF6_3754,"Transcriptional regulator, TetR family",187,unreviewed
+A0A0K8P755,ISF6_4807,"Transcriptional regulator, LysR family",310,unreviewed
+A0A0K8P7H9,ISF6_5139,"Transcriptional regulator, GntR family",115,unreviewed
+A0A0K8P7M5,ISF6_4374,"Transcriptional regulator, XRE family",54,unreviewed
+A0A0K8NUN6,ISF6_3862,"Transcriptional regulator, ArsR family",123,unreviewed
+A0A0K8NUU4,ISF6_3838,"Transcriptional regulator, LysR family",321,unreviewed
+A0A0K8NVT1,ISF6_4677,"Transcriptional regulator, IclR family",274,unreviewed
+A0A0K8NWC3,ISF6_5376,"Transcriptional regulator, MarR family",261,unreviewed
+A0A0K8NYD8,ISF6_0490,"Transcriptional regulator, TetR family",231,unreviewed
+A0A0K8NYE4,ISF6_1164,"Transcriptional regulator, LysR family",300,unreviewed
+A0A0K8NYE7,ISF6_1198,"Transcriptional regulator, GntR family",134,unreviewed
+A0A0K8NYN4,ISF6_1285,"Transcriptional regulator, MerR family",317,unreviewed
+A0A0K8NZH1,ISF6_1575,"Transcriptional regulator, IclR family",257,unreviewed
+A0A0K8NZT5,ISF6_1728,"Transcriptional regulator, TetR family",179,unreviewed
+A0A0K8P013,ISF6_1832,"Transcriptional regulator, TetR family",198,unreviewed
+A0A0K8P095,ISF6_1912,"Transcriptional regulator, IclR family",283,unreviewed
+A0A0K8P1Z6,ISF6_2483,"Transcriptional regulator, MarR family",146,unreviewed
+A0A0K8P220,ISF6_2516,"Transcriptional regulator, AraC family",333,unreviewed
+A0A0K8P2E4,ISF6_2185,"Transcriptional regulator, AsnC family",158,unreviewed
+A0A0K8P2S4,ISF6_2315,"Transcriptional regulator, LysR family",317,unreviewed
+A0A0K8P3C9,ISF6_3007,"Transcriptional regulator, GntR family",251,unreviewed
+A0A0K8P3P1,ISF6_3029,"Transcriptional regulator, AsnC family",160,unreviewed
+A0A0K8P4D7,ISF6_3367,"Transcriptional regulator, MarR family",154,unreviewed
+A0A0K8P529,ISF6_3616,"Transcriptional regulator, TetR family",434,unreviewed
+A0A0K8P541,ISF6_3763,"Transcriptional regulator, LacI family",348,unreviewed
+A0A0K8P5U8,ISF6_4176,"Transcriptional regulator, LysR family",296,unreviewed
+A0A0K8P5W9,ISF6_4113,"Transcriptional regulator, GntR family",290,unreviewed
+A0A0K8P623,ISF6_4178,"Transcriptional regulator, AraC family",319,unreviewed
+A0A0K8P658,ISF6_3630,"Transcriptional regulator, TetR family",259,unreviewed
+A0A0K8P6A6,ISF6_4402,"Transcriptional regulator, LysR family",307,unreviewed
+A0A0K8P6X3,ISF6_4825,"Transcriptional regulator, LysR family",285,unreviewed
+A0A0K8P707,ISF6_4762,CopG family transcriptional regulator,96,unreviewed
+A0A0K8P7E7,ISF6_5010,"Transcriptional regulator, LysR family",312,unreviewed
+A0A0K8P7P7,ISF6_5022,"Transcriptional regulator, AsnC family",165,unreviewed
+A0A0K8P849,ISF6_5222,"Transcriptional regulator, MarR family",53,unreviewed
+A0A0K8P8D9,ISF6_0231,"Transcriptional regulator, LysR family",272,unreviewed
+A0A0K8P8J9,ISF6_0392,"Transcriptional regulator, GntR family",253,unreviewed
+A0A0K8NUQ4,ISF6_0101,"Transcriptional regulator, GntR family",224,unreviewed
+A0A0K8NVB4,ISF6_4493,"Transcriptional regulator, LysR family",299,unreviewed
+A0A0K8NYL4,ISF6_1160,"Transcriptional regulator, IclR family",304,unreviewed
+A0A0K8NYL7,ISF6_1249,"Transcriptional regulator, LuxR family",239,unreviewed
+A0A0K8NZ22,ISF6_1327,"Transcriptional regulator, GntR family",265,unreviewed
+A0A0K8NZ45,ISF6_0781,"Transcriptional regulator, GntR family",232,unreviewed
+A0A0K8NZP8,ISF6_1532,LysR-family transcriptional regulator,346,unreviewed
+A0A0K8NZS6,ISF6_1651,"Transcriptional regulator, GntR family",261,unreviewed
+A0A0K8NZW7,ISF6_1766,"Transcriptional regulator, MarR family",158,unreviewed
+A0A0K8P044,ISF6_1862,"Transcriptional regulator, LysR family",297,unreviewed

@@ -1,0 +1,7 @@
+Id,Source,Nucleotide Accession,Start,Stop,Strand,Protein,Protein Name,Organism,Strain,Assembly,replicao
+86986523,RefSeq,NZ_CP166677.1,3939813.0,3941624.0,-,WP_054022745.1,mono(2-hydroxyethyl) terephthalate hydrolase,Pseudideonella sakaiensis,201-F6,GCF_056715965.1,"Pseudideonella sakaiensis strain 201-F6 chromosome, complete genome"
+86986523,RefSeq,NZ_JBSXQH010000001.1,4483260.0,4485071.0,-,WP_054022745.1,mono(2-hydroxyethyl) terephthalate hydrolase,Pseudideonella sakaiensis,DSM 112585,GCF_055361595.1,"Pseudideonella sakaiensis strain DSM 112585 CVM085_Ideonella_sakaiensis_1, whole genome sequence"
+86986523,INSDC,BBYR02000001.1,30093.0,31904.0,+,GMY39902.1,Chlorogenate esterase,Pseudideonella sakaiensis,201-F6,GCA_001293525.2,"Pseudideonella sakaiensis strain 201-F6 DNA, contig1, whole genome sequence"
+86986523,INSDC,JBFBPI010000104.1,1460.0,3271.0,-,MFG5411239.1,mono(2-hydroxyethyl) terephthalate hydrolase,Pseudideonella sakaiensis,201-F6,GCA_043357095.1,ERRO: RuntimeError: Invalid uid JBFBPI010000104.1 at position= 0
+86986523,INSDC,JBSXQH010000001.1,4483260.0,4485071.0,-,MHF3933084.1,mono(2-hydroxyethyl) terephthalate hydrolase,Pseudideonella sakaiensis,DSM 112585,GCA_055361595.1,ERRO: RuntimeError: Invalid uid JBSXQH010000001.1 at position= 0
+86986523,INSDC,CP166677.1,3939813.0,3941624.0,-,YDX79707.1,mono(2-hydroxyethyl) terephthalate hydrolase,Pseudideonella sakaiensis,201-F6,GCA_056715965.1,"Pseudideonella sakaiensis strain 201-F6 chromosome, complete genome"
