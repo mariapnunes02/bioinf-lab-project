@@ -1,0 +1,40 @@
+{
+  "INFO": {
+    "failedjobs": 0,
+    "size": 1
+  },
+  "CSV_FILE": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/prediction_results.txt",
+  "MATURE_FILE": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/processed_entries.fasta",
+  "GFF_FILE": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/output.gff3",
+  "ZIP_FILE": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/output_all_results.zip",
+  "SEQUENCES": {
+    "sp_A0A0K8P8E7_MHETH_PSEAN Mono_2-hydroxyethyl_ terephthalate hydrolase OS_Pseudideonella sakaiensis OX_1547922 GN_ISF6_0224 PE_1 SV_1": {
+      "Name": "sp_A0A0K8P8E7_MHETH_PSEAN Mono_2-hydroxyethyl_ terephthalate hydrolase OS_Pseudideonella sakaiensis OX_1547922 GN_ISF6_0224 PE_1 SV_1",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/output_sp_A0A0K8P8E7_MHETH_PSEAN_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/output_sp_A0A0K8P8E7_MHETH_PSEAN_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/output_sp_A0A0K8P8E7_MHETH_PSEAN_plot.txt",
+      "Prediction": "Lipoprotein signal peptide (Sec/SPII)",
+      "Likelihood": [
+        0.0002,
+        0.1542,
+        0.8454,
+        0.0001,
+        0.0001,
+        0.0001
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": "Cleavage site between pos. 17 and 18. Probability 0.821119"
+    }
+  },
+  "FORMAT": "all",
+  "ORG": "other",
+  "MODE": "fast",
+  "REGION_GFF_FILE": "/services/SignalP-6.0/tmp/6B2EA66D0021C73A1871DE24/region_output.gff3"
+}
