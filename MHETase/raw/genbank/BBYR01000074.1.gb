@@ -1,0 +1,162 @@
+LOCUS       BBYR01000074            4023 bp    DNA     linear   BCT 05-AUG-2023
+DEFINITION  Ideonella sakaiensis DNA, contig: ISCTG074, whole genome sequence.
+ACCESSION   BBYR01000074
+VERSION     BBYR01000074.1
+DBLINK      BioProject: PRJDB4046
+            BioSample: SAMD00034998
+KEYWORDS    WGS; STANDARD_DRAFT.
+SOURCE      Pseudideonella sakaiensis
+  ORGANISM  Pseudideonella sakaiensis
+            Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria;
+            Burkholderiales; Sphaerotilaceae; Pseudideonella.
+REFERENCE   1
+  AUTHORS   Yoshida,S., Hiraga,K., Takehana,T., Taniguchi,I., Yamaji,H.,
+            Maeda,Y., Toyohara,K., Miyamoto,K., Kimura,Y. and Oda,K.
+  TITLE     A bacterium that degrades and assimilates poly(ethylene
+            terephthalate)
+  JOURNAL   Science 351 (6278), 1196-1199 (2016)
+   PUBMED   26965627
+  REMARK    DOI:10.1126/science.aad6359
+REFERENCE   2  (bases 1 to 4023)
+  AUTHORS   Yoshida,S. and Miyamoto,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-JUL-2015) Contact:Shosuke Yoshida Kyoto University,
+            Department of Polymer Chemistry, Graduate School of Engineering; 302
+            Katsura Int'tech Center Kyotodaigaku-Katsura, Nishikyo-ku, Kyoto,
+            Kyoto 615-8530, Japan
+COMMENT     ##Genome-Assembly-Data-START##
+            Assembly Method       :: CLC Genomics Workbench v. 6.5.1
+            Genome Coverage       :: 1050x
+            Sequencing Technology :: llumina Genome Analyzer IIx
+            ##Genome-Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..4023
+                     /organism="Pseudideonella sakaiensis"
+                     /mol_type="genomic DNA"
+                     /strain="201-F6"
+                     /type_material="type strain of Ideonella sakaiensis"
+                     /db_xref="taxon:1547922"
+                     /note="contig: ISCTG074"
+     gene            44..394
+                     /locus_tag="ISF6_4829"
+     CDS             44..394
+                     /locus_tag="ISF6_4829"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="GAP38371.1"
+                     /translation="MLDAHPELSLDALARKLGYSHQVMSRLFSSAVGMSMRDYQNWLKQ
+                     RRVYDVLYTRRSITQVAYLAGFADSPQFTRTFQRWYGQTPSTARDPKHVRVFIHGGSNQ
+                     PPAAPGAPQDAG"
+     gene            complement(379..972)
+                     /locus_tag="ISF6_4830"
+     CDS             complement(379..972)
+                     /locus_tag="ISF6_4830"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="GAP38372.1"
+                     /translation="MRGPANEPTGASAAAASSSVMVADASGANLDAARLFELGFAGGLV
+                     IDRDTRAVIEAVLNSMPEQPSADDLQRLERTLREGLPREDAERALKLFGSYRDYTADVR
+                     RQMEPLGVPRNLQEMNAFFDQMEAIKQRHFDAATAQALFGPADMHARVSMEAMFVDQDP
+                     SLTLEQKKQRLDELRAKLPPDQRSLIPEPSQPAS"
+     gene            1351..2223
+                     /locus_tag="ISF6_4831"
+     CDS             1351..2223
+                     /locus_tag="ISF6_4831"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="lipase"
+                     /protein_id="GAP38373.1"
+                     /translation="MNFPRASRLMQAAVLGGLMAVSAAATAQTNPYARGPNPTAASLEA
+                     SAGPFTVRSFTVSRPSGYGAGTVYYPTNAGGTVGAIAIVPGYTARQSSIKWWGPRLASH
+                     GFVVITIDTNSTLDQPSSRSSQQMAALRQVASLNGTSSSPIYGKVDTARMGVMGWSMGG
+                     GGSLISAANNPSLKAAAPQAPWDSSTNFSSVTVPTLIFACENDSIAPVNSSALPIYDSM
+                     SRNAKQFLEINGGSHSCANSGNSNQALIGKKGVAWMKRFMDNDTRYSTFACENPNSTRV
+                     SDFRTANCS"
+     gene            complement(2333..3388)
+                     /locus_tag="ISF6_4832"
+     CDS             complement(2333..3388)
+                     /locus_tag="ISF6_4832"
+                     /EC_number="3.5.2.3"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="dihydroorotase"
+                     /protein_id="GAP38374.1"
+                     /translation="MTSTPTTLTFTRPDDWHLHVRDGAALHAVVPDTARQFGRAIIMPN
+                     LKPPVTTAAQAVAYRERILAAVPASLKEQGLSFEPLMTLYLTDNLPPEEIRRAKEAGVV
+                     ALKLYPAGATTNSDAGVTDLRKTYATLEAMQREGLKLLVHGEVTSPDIDLFDREKAFID
+                     TQLIPLRRDFPELKIVFEHITTREAAQYVPEAGPYTAATITAHHLLYNRNAIFLGGVRP
+                     HYYCLPVLKREEHRRALVAAATSGSDRFFLGTDSAPHPAHLKEHATGCAGCYTALSALE
+                     LYAEAFESVGALDKLEAFASFHGPAFYGLPRNRGTVTLKKEGWTLPEALPFGDAELKPL
+                     RGGESLAWKLA"
+ORIGIN
+        1 ccgtttgaaa ttcctatgcg cgcgcgcgct gccgctcatc cgcatgctcg acgcccaccc
+       61 cgagctgagc ctcgatgcac tcgcgcgcaa gctcggctac tcgcaccagg tgatgtcgcg
+      121 gctcttctcg tcggcggtgg gcatgtcgat gcgcgactat cagaactggc tcaagcagcg
+      181 ccgggtgtac gacgtgctct acacccgccg ctcgatcacg caggtggcct acctcgcggg
+      241 ctttgccgat tcaccccagt tcacgcgcac cttccagcgc tggtacgggc agacgccctc
+      301 gaccgcgcgc gacccgaagc acgtgcgggt gttcatccac ggcggcagca accagccgcc
+      361 ggccgccccc ggcgcgcctc aagacgccgg ctgagacggc tcggggatca gcgagcgctg
+      421 atcggggggc agcttggcgc gcagctcgtc gagccgctgc ttcttctgct cgagcgtgag
+      481 cgacgggtcc tggtcgacga acatcgcctc catcgacacc cgcgcatgca tgtcggccgg
+      541 gccgaagagc gcctgggcgg tggcggcgtc gaaatggcgc tgcttgatcg cctccatctg
+      601 gtcgaagaag gcgttcatct cctgcaggtt gcgcggcacg ccgagcggct ccatctgccg
+      661 gcgcacgtcg gcggtgtagt cgcggtagga gccgaagagc ttgagcgcac gctcggcgtc
+      721 ttcgcgcggc aggccctcgc gcagggtgcg ctccaggcgc tgcaggtcgt cggccgaggg
+      781 ctgctcgggc atggagttga gcaccgcctc gatcaccgcg cgggtgtcgc ggtcgatcac
+      841 caggccgccg gcaaagccga gttcgaagag gcgcgcggcg tcgaggttgg cgcccgaggc
+      901 gtcggccacc atcaccgacg acgaggcggc ggctgcggac gcgccggtgg gctcgttggc
+      961 cgggccgcgc aaggcgccgc cggcatgggg ggccgtggcg gccagagggg caacgtcaag
+     1021 cggctcgggc gtccacacgc gatagcccac agccaccgcc acgaaagcga ctgccaacac
+     1081 cagaaatacg ggaaggggct tgaagcgcgg catggggctt ggctgcacgg tcatccaaaa
+     1141 caggccagca gcataaccac ccgacaggcc cggtcaaagc ccgggattcc ccaccggaca
+     1201 tggccttccc aggggcacca cgccccgacg cgcgcgtacc acaaaagtga tggttctggt
+     1261 agctcgcatg ttcggatgaa aaaaggcagt cgtgcaccca agatgcgaca gcccccaagg
+     1321 ctcgtgacac ctacaccaac aggagacaac atgaactttc cccgcgcttc ccgcctgatg
+     1381 caggccgccg ttctcggcgg gctgatggcc gtgtcggccg ccgccaccgc ccagaccaac
+     1441 ccctacgccc gcggcccgaa cccgacagcc gcctcactcg aagccagcgc cggcccgttc
+     1501 accgtgcgct cgttcaccgt gagccgcccg agcggctacg gcgccggcac cgtgtactac
+     1561 cccaccaacg ccggcggcac cgtgggcgcc atcgccatcg tgccgggcta caccgcgcgc
+     1621 cagtcgagca tcaaatggtg gggcccgcgc ctggcctcgc acggcttcgt ggtcatcacc
+     1681 atcgacacca actccacgct cgaccagccg tccagccgct cgtcgcagca gatggccgcg
+     1741 ctgcgccagg tggcctcgct caacggcacc agcagcagcc cgatctacgg caaggtcgac
+     1801 accgcccgca tgggcgtgat gggctggtcg atgggcggtg gcggctcgct gatctcggcg
+     1861 gccaacaacc cgtcgctgaa agccgcggcg ccgcaggccc cgtgggacag ctcgaccaac
+     1921 ttctcgtcgg tcaccgtgcc cacgctgatc ttcgcctgcg agaacgacag catcgccccg
+     1981 gtcaactcgt ccgccctgcc gatctacgac agcatgtcgc gcaatgcgaa gcagttcctc
+     2041 gagatcaacg gtggctcgca ctcctgcgcc aacagcggca acagcaacca ggcgctgatc
+     2101 ggcaagaagg gcgtggcctg gatgaagcgc ttcatggaca acgacacgcg ctactccacc
+     2161 ttcgcctgcg agaacccgaa cagcacccgc gtgtcggact tccgcaccgc gaactgcagc
+     2221 tgagtctcac cgtttccaat caggcgtgat gcctttggtg gccgcggctc gcaagagccg
+     2281 cggtcttttt gccattcagc cggggcactc cgggtggccc cctccgcggc ggtcaggcga
+     2341 gcttccaggc gaggctctcc ccgccgcgca ggggcttgag ttcggcgtcg ccgaagggca
+     2401 gcgcttcggg cagcgtccag ccctccttct tgagcgtgac cgtgccgcgg ttgcgcggca
+     2461 ggccatagaa cgccgggccg tggaagctgg cgaaggcttc gagcttgtcg agcgcaccca
+     2521 ccgactcgaa ggcctcggcg tacagctcga gcgccgagag cgcggtgtag cagcctgcgc
+     2581 agccggtcgc gtgctccttc aggtgcgccg ggtgcggcgc gctgtcggtg ccgaggaaga
+     2641 aacggtcgct gcccgacgtg gcggcagcca ccagcgcgcg gcggtgctcc tcgcgcttca
+     2701 acaccgggag acagtagtag tgcggacgca cgccccccag gaagatcgca ttgcggttgt
+     2761 agagcaggtg atgcgcggtg atcgtggccg cggtgtacgg gccggcttcg ggcacgtatt
+     2821 gcgcggcttc gcgggtggtg atgtgctcga acacgatctt gagttcgggg aagtcgcggc
+     2881 gcagcgggat gagctgcgtg tcgatgaagg ccttctcgcg gtcgaagagg tcgatgtcgg
+     2941 ggctggtcac ttcgccgtgc acgagcagct tcaagccttc gcgctgcatc gcttcgagcg
+     3001 tggcgtaggt cttgcggagg tcggtcacgc ccgcatcgct gttggtggtg gcaccggccg
+     3061 ggtagagctt caaggcgacg acgccggcct ctttcgcgcg gcggatctcc tcgggcggca
+     3121 ggttgtcggt gaggtagagc gtcatcaggg gctcgaagct gagaccctgc tccttcagcg
+     3181 atgcgggcac ggcagcgagg atgcgctcgc ggtaggccac cgcctgcgcc gcggtggtca
+     3241 ccggcggctt gaggttgggc atgatgatcg cgcggccgaa ctgacgcgcg gtgtcgggca
+     3301 ccacggcatg gagcgccgcg ccgtcgcgaa cgtgcaggtg ccagtcgtcg gggcgggtga
+     3361 aggtgagagt ggtcggggtg gaagtcatgc gcccgatttt cgcaggcggc catgcccatg
+     3421 agcgcaacgc caaggaacac gaccgcgccg ccccccgcgc tgagctacct gctcggccac
+     3481 gatggcttca tctacgccac ccgccacttc gcgagcggca tgacggtgcg cccaccggcc
+     3541 gtgctgctgc tgagcgccga ctacaagccc ttcacgctca cgctgaagaa cggccacagc
+     3601 gtgaccacca gcgccgccat cgtggccccg cgcgtggagc gccgcctcga tgcgcaagag
+     3661 gcggcgctct tgagcttcaa cgtgatgccc tcgcacgagt ccttccacgt cttcggcacc
+     3721 ttgcagcgcg cgcaggtgct gccgctcgac cggcatgcct tcgcgccgct cgacgcgagc
+     3781 ctgtgcgcgc tgatcgacgg gagcgccggc ctctcggtgg ccgaggcggt gttcgacgcc
+     3841 gccacgcagg aggcgatgcg ccagctgccg cccaccgcgc cgcccgacac gatggcgctc
+     3901 acctgcatcc gcgaactcga ggccgacccc ggcatcagcc tggaaacgct ggccaagcgc
+     3961 tgcgggcgct cgcagcagat gatgtcgcgg cagttctcgg ccgcggtcgg catctcgctg
+     4021 cgc
+//
