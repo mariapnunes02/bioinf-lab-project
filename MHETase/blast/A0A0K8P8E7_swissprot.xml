@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_4508149</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>603</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_4508149</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>603</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|A0A0K8P8E7.1|</Hit_id>
+  <Hit_def>RecName: Full=Mono(2-hydroxyethyl) terephthalate hydrolase; Short=MHET hydrolase; Short=MHETase; Flags: Precursor [Pseudideonella sakaiensis]</Hit_def>
+  <Hit_accession>A0A0K8P8E7</Hit_accession>
+  <Hit_len>603</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>1229.16</Hsp_bit-score>
+      <Hsp_score>3179</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>603</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>603</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>603</Hsp_identity>
+      <Hsp_positive>603</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>603</Hsp_align-len>
+      <Hsp_qseq>MQTTVTTMLLASVALAACAGGGSTPLPLPQQQPPQQEPPPPPVPLASRAACEALKDGNGDMVWPNAATVVEVAAWRDAAPATASAAALPEHCEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAAGFARLFLVPGMNHCSGGPGTDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACAAPP</Hsp_qseq>
+      <Hsp_hseq>MQTTVTTMLLASVALAACAGGGSTPLPLPQQQPPQQEPPPPPVPLASRAACEALKDGNGDMVWPNAATVVEVAAWRDAAPATASAAALPEHCEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAAGFARLFLVPGMNHCSGGPGTDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACAAPP</Hsp_hseq>
+      <Hsp_midline>MQTTVTTMLLASVALAACAGGGSTPLPLPQQQPPQQEPPPPPVPLASRAACEALKDGNGDMVWPNAATVVEVAAWRDAAPATASAAALPEHCEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAAGFARLFLVPGMNHCSGGPGTDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACAAPP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q8P8Y5.1|</Hit_id>
+  <Hit_def>RecName: Full=Uncharacterized esterase XCC2094; Flags: Precursor [Xanthomonas campestris pv. campestris str. ATCC 33913]</Hit_def>
+  <Hit_accession>Q8P8Y5</Hit_accession>
+  <Hit_len>576</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>203.756</Hsp_bit-score>
+      <Hsp_score>517</Hsp_score>
+      <Hsp_evalue>1.32943e-56</Hsp_evalue>
+      <Hsp_query-from>87</Hsp_query-from>
+      <Hsp_query-to>603</Hsp_query-to>
+      <Hsp_hit-from>64</Hsp_hit-from>
+      <Hsp_hit-to>555</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>185</Hsp_identity>
+      <Hsp_positive>241</Hsp_positive>
+      <Hsp_gaps>95</Hsp_gaps>
+      <Hsp_align-len>552</Hsp_align-len>
+      <Hsp_qseq>ALPEHCEVSGAIAKRTGIDGYPYEIKFRLRMP-AEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQ-GVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVN-SAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNS-SANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGA--------------AMPGAAGFARLFLVPGMNHCSGGPGTDRF---------------DMLTPLVAWVERGEAPDQISA--WSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACAAPP</Hsp_qseq>
+      <Hsp_hseq>ALPAFCRVVGV--SRPASDS---EIGFEVWIPSAGWNQNYLQVG-------TVVFAGNIQYRSLGFALRRGYATATTDGGHRASIGDASFARG------HPQKILDWGYQALATTISNGKALVSAYTHRAPHYSYFFGASNGGRDALIAAQRFPGAFDGIIADAPSSAWVHNAFSWLWSQ----------DAQFGSP--AATISAAKLPAIQAAALAQCDAKDHTADGVVNDPRRCR--FDP---------RVLLCSGAESDACLTAPQLQTLAAILAGPVNPRTGERIY--YGFEPFAVATPGT-----WNQWITGNAAVPGGGHAVLANQFFAN---MVFDTGSAGFDHTQV-----NFDTDVARAERKPVAGQPLASVID---ATSADLSGFRARNGKMILYIGWEDPVVPPRGAITYYESVVARQWLDNPQISRAEDALAQTQQFFRLFMVPGMGHFTGGPGTSAFGALYGPPALAIDRQHDVLAAMEAWVEQGIAPERIVAAKYANDDPAKGV-VRTRPLCHYPQSAVWIGQGSAEDAQNFICVDSP</Hsp_hseq>
+      <Hsp_midline>ALP  C V G    R   D    EI F + +P A WN  +   G            G+I    +  AL R +AT  TDGGH  ++ D   A G       PQ  LD GY +       GKA V+ +  RA   SYF G S GGR+ ++ +QRFP  +DGI+A AP         S  W+           DAQ G P    + S A L  +  A L  CDA D  ADG+V++ R C+  FDP         + L C GA++  CL+  Q+  +   +AGPVN   G  +Y  + ++       GT     W  W  G+       +A   + F A    + F T       TQV      FD D+   +    +GQ   S +D   ATS DL+ FR R GKMILY G  D          YYE + A              A+     F RLF+VPGM H +GGPGT  F               D+L  + AWVE+G AP++I A  ++      GV  RTRPLC YPQ A + G G      NF C   P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|Q8UK62.1|</Hit_id>
+  <Hit_def>RecName: Full=Uncharacterized esterase Atu5261; Flags: Precursor [Agrobacterium fabrum str. C58]</Hit_def>
+  <Hit_accession>Q8UK62</Hit_accession>
+  <Hit_len>553</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>177.178</Hsp_bit-score>
+      <Hsp_score>448</Hsp_score>
+      <Hsp_evalue>4.14422e-47</Hsp_evalue>
+      <Hsp_query-from>90</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>79</Hsp_hit-from>
+      <Hsp_hit-to>551</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>151</Hsp_identity>
+      <Hsp_positive>221</Hsp_positive>
+      <Hsp_gaps>72</Hsp_gaps>
+      <Hsp_align-len>528</Hsp_align-len>
+      <Hsp_qseq>EHCEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATG--SIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDAD--------LHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQC---VGAKTADCLSPVQVTAIKRAMAGPVNSAGTP--LYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM--PGAAGFARLFLVPGMNHCSGGPGTDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>EYCKVIGQIKP---VDPKAPDIIWQVNLPSVWNGKMLQYGGGGYNGSIPPTTDKTTLGLDVVPTPLTQGYVTFGSDSGHQAPNADD------ASFAKNDEAMLNYGYMHIKKVLDVAKVLVTERYEKPVTRVYFQGGSTGGREGLTAASRWPESYDGILTNYPTANF------------------VGLRLWGAGLARAVYDDKSAGWIPPKLVERISKEALKSCDGLDGVEDGLVGNMQQCR-------AQSAVLVQSLACKSDVTGNPDDCLTQAQ---IERTLKIYHEGYSLPYQLANGINTYPGYNSLEGIMMQLGSEPQMRTPPVSGPNAHHSSRSF---EFLQNFVQRDQPL-------NLLSFDIR-EPGKLKDRIVELS----DVIGATRTDWSTFSDRGGKIIWLQGNDDPSVSPLGNAKLFESIVAKMGADKVKGFMRFFLVPGLAH-GGGRFSPTWDNLAALDNWVEHDVPPSNPVVVDATKS--STKGRSRPLCEYPSWPKYKGDGDVAIASSFSCA</Hsp_hseq>
+      <Hsp_midline>E+C+V G I     +D    +I +++ +P+ WNG+    GG G NGS+   T   ++G   + + L++ + T  +D GH     D+       +F  + +A L+ GY    +V    K  V   Y +   + YF G S GGREG+  + R+P  YDGI+   P                      VGL   G  L    + D          +  +S+  L +CD LDG+ DG+V N + C+       A +    Q+L C   V     DCL+  Q   I+R +         P  L N      G + L G     G          S  N       F    +L +F    +P+        ++ FD   +P K+     + +    D  GAT TD + F DRGGK+I   G  D + S L  A  +E + A M      GF R FLVPG+ H  GG  +  +D L  L  WVE    P        T        R+RPLC YP   +YKG GD+   ++F+CA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|D4AS70.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase ARB_07085; Flags: Precursor [Trichophyton benhamiae CBS 112371]</Hit_def>
+  <Hit_accession>D4AS70</Hit_accession>
+  <Hit_len>537</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>163.31</Hsp_bit-score>
+      <Hsp_score>412</Hsp_score>
+      <Hsp_evalue>2.79961e-42</Hsp_evalue>
+      <Hsp_query-from>115</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>94</Hsp_hit-from>
+      <Hsp_hit-to>530</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>145</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>87</Hsp_gaps>
+      <Hsp_align-len>505</Hsp_align-len>
+      <Hsp_qseq>LRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYN----SYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFS-ARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKI-WATSGQFTQSSMDWH----GATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAA---GFARLFLVPGMNHCSGG--PGTDRFDMLTPLVAWVERGEAPDQISAW----SGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>LPLPDKWNGRF-------QATGGGGWAAGTFDLLMGPAALEGYSTAGTDAG----VTVDPGSADKWALKEDGTVNYDLLENFASRSIHDMAIVGKAVTESYYKKPANYSYFYGCSNGGRQGMVEAQKYPDDFDGILAGAPAIYWPQFLTSTEW------PQVVMQSEKVFP------SQCVFEAFRKAGIAACDKLDGVEDGVVSNLDGCE--FNPFALV----GKKVKCGEESTTITLA--QAWVAKKIYDGPKSTAKHALWDVLPVGASYVGLANSTIENG---------------VPKIAPFVIGSSWIRSF----------------LKKDVNFDLSTITYADMPKLFQQSIDEFDKIAGGSNPDLSALKKSGTKLLSWHGLADELIHPQGSIKYRQAVEHRMGGGSEVDNYYRLFLAPGVTHCGIGVNDGAAPIDTLKVLVRWVEKGEAPETMPATATDASGTTTLF-----TRNLCRYPLVPRYKG-GDKNSADSFECA</Hsp_hseq>
+      <Hsp_midline>L +P +WNGRF                       +  A    ++T  TD G    V  +P +    A   D     D+  N    S   +   GKA    +Y + A+ SYF GCS GGR+GM+ +Q++P  +DGI+AGAP    P+   S  W      P  V    +  P      S        +A +  CD LDG+ DG+V N   C+  F+P        G+ ++C    T   L+  Q    K+   GP ++A   L++     A   GL+ +T   G                 +++ F    SW+  F                +K D + D   I +A   +  Q S+D      G ++ DL+A +  G K++ +HG++D       +  Y + +   M G +    + RLFL PG+ HC  G   G    D L  LV WVE+GEAP+ + A     SGT   F     TR LC YP + RYKG GD N+  +F CA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|B8NPA4.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-1; AltName: Full=Ferulic acid esterase B-1; Short=FAEB-1; Flags: Precursor [Aspergillus flavus NRRL3357]</Hit_def>
+  <Hit_accession>B8NPA4</Hit_accession>
+  <Hit_len>526</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>153.295</Hsp_bit-score>
+      <Hsp_score>386</Hsp_score>
+      <Hsp_evalue>7.44758e-39</Hsp_evalue>
+      <Hsp_query-from>82</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>65</Hsp_hit-from>
+      <Hsp_hit-to>526</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>141</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>103</Hsp_gaps>
+      <Hsp_align-len>542</Hsp_align-len>
+      <Hsp_qseq>TASAAALPEHCEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADL-HLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYN----QGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPG--------------TDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>TTSQVVSEDVCRIAMAVATSNSS-----EITLEAWLPQNYTGRFLSTG----NGGLS---GCIQYYDLAYTSGLGFATVGANSGH-NGTSGEP-------FYHHPEVLEDFVHRSVHTGVVVGKQLTKLFYEEGFKKSYYLGCSTGGRQGFKSVQKYPNDFDGVVAGAPAFNMINL---MSWSAHFYSITG--------PVGSDTYLSPDLWNITHKEILRQCDGIDGAEDGIIEDPSLCSPVLE-AIICKP---------GQNTTECLTGKQAHTVREIFSPLYGVNGTLLYPRMQPGSEVMA-SSIMYNGQPFQYSADWY--RYVVYENPNWDATKFSVRD--------------AAVALKQNPFN-----LQTW-----------------DADISSFRKAGGKVLTYHGLMDQLISSENSKLYYARVAETMNVPPEELDEFYRFFQISGMAHCSGGDGAYGIGNQLVTYNDANPENNVLMAMVQWVEKGIAPETIRGAKFTNGTGSAVEYTRKHCRYPRRNVYKGPGNYTDENAWQCV</Hsp_hseq>
+      <Hsp_midline>T S     + C ++ A+A          EI     +P  + GRF   G    NG LS   G I    +A      FAT+  + GH N  +  P       F   P+   D  + S       GK     FY     KSY++GCS GGR+G    Q++P+ +DG+VAGAP + +       +W+    +           P+ + ++   DL ++  + IL  CD +DG  DGI+++   C    + A    P         G  T +CL+  Q   ++   +      GT LY R    + +   S   YN    Q    W+   +    N     + FS R                 VA +   F+     L+ W                   D+++FR  GGK++ YHG+ D   S+ ++  YY R+   M         F R F + GM HCSGG G                  ++L  +V WVE+G AP+ I     T G       TR  C YP+   YKG G+   E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>sp|Q2UMX6.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-2; AltName: Full=Ferulic acid esterase B-2; Short=FAEB-2; Flags: Precursor [Aspergillus oryzae RIB40]</Hit_def>
+  <Hit_accession>Q2UMX6</Hit_accession>
+  <Hit_len>526</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>153.295</Hsp_bit-score>
+      <Hsp_score>386</Hsp_score>
+      <Hsp_evalue>7.59376e-39</Hsp_evalue>
+      <Hsp_query-from>82</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>65</Hsp_hit-from>
+      <Hsp_hit-to>526</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>141</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>103</Hsp_gaps>
+      <Hsp_align-len>542</Hsp_align-len>
+      <Hsp_qseq>TASAAALPEHCEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADL-HLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYN----QGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPG--------------TDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>TTSQVVSEDVCRIAMAVATSNSS-----EITLEAWLPQNYTGRFLSTG----NGGLS---GCIQYYDLAYTSGLGFATVGANSGH-NGTSGEP-------FYHHPEVLEDFVHRSVHTGVVVGKQLTKLFYEEGFKKSYYLGCSTGGRQGFKSVQKYPNDFDGVVAGAPAFNMINL---MSWSAHFYSITG--------PVGSDTYLSPDLWNITHKEILRQCDGIDGAEDGIIEDPSLCSPVLE-AIICKP---------GQNTTECLTGKQAHTVREIFSPLYGVNGTLLYPRMQPGSEVMA-SSIMYNGQPFQYSADWY--RYVVYENPNWDATKFSVRD--------------AAVALKQNPFN-----LQTW-----------------DADISSFRKAGGKVLTYHGLMDQLISSENSKLYYARVAETMNVPPEELDEFYRFFQISGMAHCSGGDGAYGIGNQLVTYNDANPENNVLMAMVQWVEKGIAPETIRGAKFTNGTGSAVEYTRKHCRYPRRNVYKGPGNYTDENAWQCV</Hsp_hseq>
+      <Hsp_midline>T S     + C ++ A+A          EI     +P  + GRF   G    NG LS   G I    +A      FAT+  + GH N  +  P       F   P+   D  + S       GK     FY     KSY++GCS GGR+G    Q++P+ +DG+VAGAP + +       +W+    +           P+ + ++   DL ++  + IL  CD +DG  DGI+++   C    + A    P         G  T +CL+  Q   ++   +      GT LY R    + +   S   YN    Q    W+   +    N     + FS R                 VA +   F+     L+ W                   D+++FR  GGK++ YHG+ D   S+ ++  YY R+   M         F R F + GM HCSGG G                  ++L  +V WVE+G AP+ I     T G       TR  C YP+   YKG G+   E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>sp|Q5BCF8.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B; AltName: Full=Ferulic acid esterase B; Short=FAEB; Flags: Precursor [Aspergillus nidulans FGSC A4]</Hit_def>
+  <Hit_accession>Q5BCF8</Hit_accession>
+  <Hit_len>527</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>151.369</Hsp_bit-score>
+      <Hsp_score>381</Hsp_score>
+      <Hsp_evalue>3.67231e-38</Hsp_evalue>
+      <Hsp_query-from>110</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>89</Hsp_hit-from>
+      <Hsp_hit-to>527</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>140</Hsp_identity>
+      <Hsp_positive>193</Hsp_positive>
+      <Hsp_gaps>120</Hsp_gaps>
+      <Hsp_align-len>525</Hsp_align-len>
+      <Hsp_qseq>EIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQL-----------PKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCV-GAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYN----QGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAAG----FARLFLVPGMNHCSGGPG--------TDRF------DMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>EITLEAWFPRDYTGRFLSTGNGGLGGCIQYS-------DLDYASRLGFATVGANNGH-NGTSGEP-------FYKAPEVLEDFVYRSVHTGIVVGKQLTKLFYDEGFDTSYYLGCSTGGRQGFKLAQDFPGEVDGIIAGAPAINFVGLLSWSAHFYPITGPVGSATYLSL---------------------DDWDLVHEEILRQCDGLDGAEDGIIEDPDLCH-----------PNATTLLCSPGATSGSCLTATQVNTVHEVYAPLLSSNSTLIYPRMQ-PGGEQFAAPAMYNGQPFQYSKDWWRYVVYSDPT-------WNATKWTIRDA---------EAALRQNPYN-----IQTW-----------------NADLSPLRDSGSKLLTYHGLQDQLISSDDSKLYYHRLMKTMGVTSNQLDEFYRFFQISGMAHCQDGDGAYGIGNRAETEFSTEPEDNVLMAMVRWVEEGIAPETVRGAKFSDGVGSEVEYYRKHCRYPRRNVYKGPGDYTDETAWECV</Hsp_hseq>
+      <Hsp_midline>EI      P ++ GRF   G  G  G +  +        +  A    FAT+  + GH N  +  P       F   P+   D  Y S       GK     FY    D SY++GCS GGR+G  L+Q FP   DGI+AGAP               P  G  G+ T  SL                      D  L+ + IL  CD LDG  DGI+++   C             N   L C  GA +  CL+  QV  +    A  ++S  T +Y R     G    +   YN    Q  + WW     S          ++A  W +  A         + A R   ++     ++ W                 + DL+  RD G K++ YHG+ D   S+ D+  YY RL   M   +     F R F + GM HC  G G           F      ++L  +V WVE G AP+ +     + G        R  C YP+   YKG GD   E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>sp|A2R0Z6.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B; AltName: Full=Ferulic acid esterase B; Short=FAEB; Flags: Precursor [Aspergillus niger CBS 513.88]</Hit_def>
+  <Hit_accession>A2R0Z6</Hit_accession>
+  <Hit_len>521</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>147.132</Hsp_bit-score>
+      <Hsp_score>370</Hsp_score>
+      <Hsp_evalue>1.06884e-36</Hsp_evalue>
+      <Hsp_query-from>117</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>92</Hsp_hit-from>
+      <Hsp_hit-to>521</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>131</Hsp_identity>
+      <Hsp_positive>200</Hsp_positive>
+      <Hsp_gaps>106</Hsp_gaps>
+      <Hsp_align-len>510</Hsp_align-len>
+      <Hsp_qseq>MPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARL-DMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGA--WTTQSLAPAAVGLDAQGVPLINKSFSDADL-HLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAW----DAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAAG----FARLFLVPGMNHCSGGPGTD--------------RFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>LPRNYTGRFVSTG----NGGLA---GCVQETDLNFAANFGFATVGTNGGHDG---------DTAKYFLNNSEVLADFAYRSVHEGTVVGKQLTQLFYDEGYNYSYYLGCSTGGRQGYQQVQRFPDDYDGVIAGSAAMNFINLISWGAFLWKATGLAD-------------DPDFISADLWSVIHQEIVRQCDLVDGALDGIIEDPDFCAPVIERLICDGTTNGTS----------CITGAQAAKVNRALSDFYGPDGTVYYPRLNYGGEADSAYLYFTGSMYSRT-EEWYKYVVYNDTN-------WNSSQWTLESA----------------KLALEQNPFNI---------------QAFDPNITAFRDRGGKLLSYHGTQDPIISSTDSKLYYRRVANALNAAPSELDEFYRFFQISGMGHCGDGTGASYIGQGYGTYTSKAPQVNLLRTMVDWVENGKAPEYMPGNKLNAN--GSIEYMRKHCRYPKHNVHTGPGNYTDPNSWTCV</Hsp_hseq>
+      <Hsp_midline>+P  + GRF   G    NG L+   G +    +  A +  FAT+ T+GGHD           T  + L+    L D  Y S  + T  GK     FY    + SY++GCS GGR+G    QRFP  YDG++AG+           GA  W    LA              +  F  ADL  ++ Q I+  CD +DG  DGI+++   C    +        NG +          C++  Q   + RA++      GT  Y R  +    D+     +G+ Y++    W+     +  N       +++  W ++ A                K   + +P  I                A   ++ AFRDRGGK++ YHG  D   S+ D+  YY R+  A+  A      F R F + GM HC  G G                + ++L  +V WVE G+AP+ +          G     R  C YP+   + G G+     ++ C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>sp|A1DMV3.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-2; AltName: Full=Ferulic acid esterase B-2; Short=FAEB-2; Flags: Precursor [Aspergillus fischeri NRRL 181]</Hit_def>
+  <Hit_accession>A1DMV3</Hit_accession>
+  <Hit_len>526</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>145.976</Hsp_bit-score>
+      <Hsp_score>367</Hsp_score>
+      <Hsp_evalue>2.68506e-36</Hsp_evalue>
+      <Hsp_query-from>110</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>87</Hsp_hit-from>
+      <Hsp_hit-to>526</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>132</Hsp_identity>
+      <Hsp_positive>198</Hsp_positive>
+      <Hsp_gaps>87</Hsp_gaps>
+      <Hsp_align-len>509</Hsp_align-len>
+      <Hsp_qseq>EIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPG--------------TDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>QITLEAWFPRNYTGRFLSTG----NGGLS---GCIQYYDLAYTAGLGFATVGANNGH-NGTSGKP-------FYQHPEVIEDFAYRSIHTGVVVGKQLIKMFYSEGFDKSYYLGCSTGGRQGFKSIQKYPNDFDGVVAGAPAFNFVNL-IS--WSIHFYS-------ITGSNTSDTYLSPASWKVVHDEIVRQCDGIDGAKDGIIEDTDLCHPILETIICKPGA---------SSTTNCITGTQAKTVRNVLSPFYGVNGTLLYPRMQPGSELFA-SSIMYNGQPFSYSTDWYRYVVYNNPN---WDATKWTVEDAA----VALAQNPYNIQTWDADI---------------------------SSFQKAGGKVLTYHGIQDQLISSDNSKLYYARVAETMGLGPEELDDFYRFFPVSGMAHCSGGDGAYGIGNGLRTYNGAEPENNVLMAMVQWVEKGVAPEFIRGAKFSNGVGSPVEYTRKHCKYPRRNVYKGPGNYSDENAWECV</Hsp_hseq>
+      <Hsp_midline>+I      P  + GRF   G    NG LS   G I    +A      FAT+  + GH N  +  P       F   P+   D  Y S       GK  +  FY    DKSY++GCS GGR+G    Q++P+ +DG+VAGAP +      IS  W+    +         G    +   S A   ++   I+  CD +DG  DGI+++   C    +       A         + T +C++  Q   ++  ++      GT LY R    + +   S   YN    S+    +     N      + A  W V+ A     + + Q    +  +D DI                           ++F+  GGK++ YHG+ D   S+ ++  YY R+   M         F R F V GM HCSGG G                  ++L  +V WVE+G AP+ I     + G       TR  C YP+   YKG G+ + E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>sp|Q8WZI8.1|</Hit_id>
+  <Hit_def>RecName: Full=Feruloyl esterase B; AltName: Full=Cinnamoyl esterase; Short=CinnAE; AltName: Full=FAE-I; AltName: Full=Ferulic acid esterase B; Short=FAEB; Flags: Precursor [Aspergillus niger]</Hit_def>
+  <Hit_accession>Q8WZI8</Hit_accession>
+  <Hit_len>521</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>145.591</Hsp_bit-score>
+      <Hsp_score>366</Hsp_score>
+      <Hsp_evalue>3.66614e-36</Hsp_evalue>
+      <Hsp_query-from>117</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>92</Hsp_hit-from>
+      <Hsp_hit-to>521</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>131</Hsp_identity>
+      <Hsp_positive>196</Hsp_positive>
+      <Hsp_gaps>98</Hsp_gaps>
+      <Hsp_align-len>506</Hsp_align-len>
+      <Hsp_qseq>MPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARL-DMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGA--WTTQSLAPAAVGLDAQGVPLINKSFSDADL-HLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAAG----FARLFLVPGMNHCSGGPGTD--------------RFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>LPRNYTGRFVSTG----NGGLA---GCVQETDLNFAANFGFATVGTNGGHDG---------DTAKYFLNNSEVLADFAYRSVHEGTVVGKQLTQLFYDEGYNYSYYLGCSTGGRQGYQQVQRFPDDYDGVIAGSAAMNFINLISWGAFLWKATGLAD-------------DPDFISANLWSVIHQEIVRQCDLVDGALDGIIEDPDFCAPVIERLICDGTTNGTS----------CITGAQAAKVNRALSDFYGPDGTVYYPRLNY--GGEADSASLY-------FTGSMYSRTEEWYKYVVYNDTNW-----------NSSQWTLESAKLALEQNPFNI---------------QAFDPNITAFRDRGGKLLSYHGTQDPIISSTDSKLYYRRVANALNAAPSELDEFYRFFQISGMGHCGDGTGASYIGQGYGTYTSKAPQVNLLRTMVDWVENGKAPEYMPGNKLNAN--GSIEYMRKHCRYPKHNIHTGPGNYTDPNSWTCV</Hsp_hseq>
+      <Hsp_midline>+P  + GRF   G    NG L+   G +    +  A +  FAT+ T+GGHD           T  + L+    L D  Y S  + T  GK     FY    + SY++GCS GGR+G    QRFP  YDG++AG+           GA  W    LA              +  F  A+L  ++ Q I+  CD +DG  DGI+++   C    +        NG +          C++  Q   + RA++      GT  Y R  +  G    S + Y       + GS  S      +   ++  +W             +Q      K   + +P  I                A   ++ AFRDRGGK++ YHG  D   S+ D+  YY R+  A+  A      F R F + GM HC  G G                + ++L  +V WVE G+AP+ +          G     R  C YP+   + G G+     ++ C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>sp|B0Y7U1.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-2; AltName: Full=Ferulic acid esterase B-2; Short=FAEB-2; Flags: Precursor [Aspergillus fumigatus A1163]</Hit_def>
+  <Hit_accession>B0Y7U1</Hit_accession>
+  <Hit_len>526</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>145.591</Hsp_bit-score>
+      <Hsp_score>366</Hsp_score>
+      <Hsp_evalue>3.75885e-36</Hsp_evalue>
+      <Hsp_query-from>110</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>87</Hsp_hit-from>
+      <Hsp_hit-to>526</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>131</Hsp_identity>
+      <Hsp_positive>200</Hsp_positive>
+      <Hsp_gaps>93</Hsp_gaps>
+      <Hsp_align-len>512</Hsp_align-len>
+      <Hsp_qseq>EIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWR---SWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPG--------------TDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>QITLEAWFPREYTGRFLSTG----NGGLS---GCIQYYDLAYTAGLGFATVGANNGH-NGTSGKP-------FYQHPEVIEDFAYRSIHTGVVVGKQLTKMFYKEGFDKSYYLGCSTGGRQGFKSIQKYPNDFDGVVAGAPAFNFVNL-IS--WSIHFYS-------ITGSNTSDTYLSPESWKVVHDEIVRQCDEIDGAKDGIIEDTDLCQPVIETIICKPGASDK---------TNCITGAQAKTVRNVLSPFYGVNGTLLYPRMQPGSELFASSVVYNGQPFRYSTDWYRYVVYNNPD-------WDATKWTVEDAA----VALAQNPYNIQTWDADI---------------------------SSFQKAGGKVLTYHGMQDQLISSDNSKLYYARVAEEMGLGPEELDDFYRFFPVSGMAHCTGGDGAYGIGNGLRTYNGAEPENNVLMAMVQWVEKGIAPEFIRGAKFSNGVGSSVEYTRKHCRYPRRNVYKGPGNYSDENAWECV</Hsp_hseq>
+      <Hsp_midline>+I      P E+ GRF   G    NG LS   G I    +A      FAT+  + GH N  +  P       F   P+   D  Y S       GK     FY    DKSY++GCS GGR+G    Q++P+ +DG+VAGAP +      IS  W+    +         G    +   S     ++   I+  CD +DG  DGI+++   CQ   +       A+ +          +C++  Q   ++  ++      GT LY R    + +   S     Q +R    W+     ++ +       + A  W V+ A     + + Q    +  +D DI                           ++F+  GGK++ YHGM D   S+ ++  YY R+   M         F R F V GM HC+GG G                  ++L  +V WVE+G AP+ I     + G       TR  C YP+   YKG G+ + E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>sp|A1CTK4.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B; AltName: Full=Ferulic acid esterase B; Short=FAEB; Flags: Precursor [Aspergillus clavatus NRRL 1]</Hit_def>
+  <Hit_accession>A1CTK4</Hit_accession>
+  <Hit_len>526</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>145.206</Hsp_bit-score>
+      <Hsp_score>365</Hsp_score>
+      <Hsp_evalue>4.77921e-36</Hsp_evalue>
+      <Hsp_query-from>110</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>87</Hsp_hit-from>
+      <Hsp_hit-to>526</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>134</Hsp_identity>
+      <Hsp_positive>197</Hsp_positive>
+      <Hsp_gaps>91</Hsp_gaps>
+      <Hsp_align-len>511</Hsp_align-len>
+      <Hsp_qseq>EIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCV-GAK-TADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMP----GAAGFARLFLVPGMNHCSGGPGT--------------DRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>QITLEAWFPRDYTGRFLSTG----NGGLS---GCIQYYDLAYAAGLGFATVGANNGH-NGTSGEP-------FYQHPEVVEDFAHRSVHTGVVVGKQLTKLFYDKGFKKSYYLGCSTGGRQGFKSVQKYPKDFDGIVAGAPAFNF----------VNLISWSAYFYSLTGSNTSESYLSPAMWKIAHDEIVRQCDELDGAKDGIIEDTDLCHPRL-----------ETIICKPGAKDTANCLTGAQAKTVRDVLSPMYGVNGTLLYPRMQPGSEVYA-AGIMYN--------GEPFQYSTDWYRYVVYNNPDW------DDTKWSVEDAAAALAQNPYDIQTF--------------------DADISSFRGAGGKVLTYHGLQDQMISSDNSKLYYARVAETMKLPPSELDEFYRFFPVSGMTHCAGGDGAYGIGNGLGSYNGVDPENNVLMAMVQWVEKGIAPEFIRGAKFAEGPGSAVEYTRKHCRYPRRNVYKGPGNYTDENAWECV</Hsp_hseq>
+      <Hsp_midline>+I      P ++ GRF   G    NG LS   G I    +A A    FAT+  + GH N  +  P       F   P+   D  + S       GK     FY +   KSY++GCS GGR+G    Q++P  +DGIVAGAP +               ++ +A      G        S A   +    I+  CD LDG  DGI+++   C               + + C  GAK TA+CL+  Q   ++  ++      GT LY R    + +   +G  YN        G     + +  R   ++   W            +   AA + +  +DI                         D+++FR  GGK++ YHG+ D   S+ ++  YY R+   M         F R F V GM HC+GG G                  ++L  +V WVE+G AP+ I       G       TR  C YP+   YKG G+   E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>sp|A1DKV3.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-1; AltName: Full=Ferulic acid esterase B-1; Short=FAEB-1; Flags: Precursor [Aspergillus fischeri NRRL 181]</Hit_def>
+  <Hit_accession>A1DKV3</Hit_accession>
+  <Hit_len>525</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>144.821</Hsp_bit-score>
+      <Hsp_score>364</Hsp_score>
+      <Hsp_evalue>7.4115e-36</Hsp_evalue>
+      <Hsp_query-from>117</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>95</Hsp_hit-from>
+      <Hsp_hit-to>525</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>127</Hsp_identity>
+      <Hsp_positive>192</Hsp_positive>
+      <Hsp_gaps>101</Hsp_gaps>
+      <Hsp_align-len>508</Hsp_align-len>
+      <Hsp_qseq>MPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGL------SGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPGTDRF--------------DMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>LPSNYTGRFLSTGNGGLNGC-------VGYGDMIYASQYGFATIGTNNGHFGDTGQ--------YFLNNPEVIEDFAYRALHTGTVVGKALTKLFYPQGYKNSYYLGCSTGGRQGWKSIQRFPDDFDGVVAGAPAFNFVNL---CNWGSRFLK-------ITGPPDSDTFVTSAQWSIIHNEIIRQCDALDGAVDGTIEDTDLCQPIFETLICNSTA---------VNKTSCLTGVQANTVNEVFSAMYGLDGKWLYPRMQPGSELAASFIYYSGNGFKYSDDWFKYVV--YND--------SNWDHSTWTLADAAAADAQ----------------DPFQISTFDG---------------DISGFQKAGGKVLHYHGLEDAIITSDSSKAYYKHVADTMGLSPSDLDQFYRFFPISGMGHCSPGTGAASIGQGSSTYAGDDPQDNVLMAMVQWVEKGIAPEYVRGSKKSID--GQTEYRRKHCKYPKRNRYVGPGKYTDENAWKCV</Hsp_hseq>
+      <Hsp_midline>+P+ + GRF   G  G NG        +G G +  A    FATI T+ GH               F  +P+   D  Y +    T  GKA    FY +    SY++GCS GGR+G    QRFP  +DG+VAGAP +          W ++ L          G P  +   + A   ++   I+  CDALDG  DG +++   CQ  F+     + A              CL+ VQ   +    +      G  LY R    + ++        +G  Y+  W  + +  +N         S +   +W +  A   +                  DP +I    G               D++ F+  GGK++ YHG+ DA  ++  +  YY+ +   M         F R F + GM HCS G G                  ++L  +V WVE+G AP+ +     +    G     R  C YP+  RY G G    E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>sp|Q4W8Z9.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-1; AltName: Full=Ferulic acid esterase B-1; Short=FAEB-1; Flags: Precursor [Aspergillus fumigatus Af293]</Hit_def>
+  <Hit_accession>Q4W8Z9</Hit_accession>
+  <Hit_len>528</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>144.05</Hsp_bit-score>
+      <Hsp_score>362</Hsp_score>
+      <Hsp_evalue>1.17291e-35</Hsp_evalue>
+      <Hsp_query-from>117</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>98</Hsp_hit-from>
+      <Hsp_hit-to>528</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>131</Hsp_identity>
+      <Hsp_positive>193</Hsp_positive>
+      <Hsp_gaps>101</Hsp_gaps>
+      <Hsp_align-len>508</Hsp_align-len>
+      <Hsp_qseq>MPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGL------SGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPGTDRF--------------DMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>LPSNYTGRFLSTGNGGLNGCVSYA-------DMVYATQYGFATIGTNNGHFGDTGQ--------YFLNNPEVIEDFAYRALHTGTVVGKALTKLFYPQGYKNSYYLGCSTGGRQGWKSIQRFPDDFDGVVAGAPAINFVNL---CSWGSRFLK-------ITGPPGSETFVTSAQWSAVHNEILRQCDALDGAVDGIIEDTDLCQPVFETLLCNSTA---------VDKTSCLTGVQANTVNEVFSAMYGLDGKWLYPRMQPGSELAASFIYYSGNGFKYSDDWYKYVV--YND--------SNWGHSTWTLADAAAAAAQ----------------DPFQI---------SSFD------GNISGFQKAGGKVLHYHGLEDAIITSDSSKAYYKHVADTMGLSPSELDHFYRLFPISGMGHCSPGTGAASIGQGSSTYAGDDPQDNVLMAIVQWVEKGIAPEYVRGSKMSRD--GTIDYRRKHCKYPKRNRYVGPGKYTDENAWKCV</Hsp_hseq>
+      <Hsp_midline>+P+ + GRF   G  G NG +S A        +  A    FATI T+ GH               F  +P+   D  Y +    T  GKA    FY +    SY++GCS GGR+G    QRFP  +DG+VAGAP           +W ++ L          G P      + A    +   IL  CDALDG  DGI+++   CQ  F+     + A              CL+ VQ   +    +      G  LY R    + ++        +G  Y+  W  + +  +N         S +   +W +  A                      DP +I         SS D       +++ F+  GGK++ YHG+ DA  ++  +  YY+ +   M         F RLF + GM HCS G G                  ++L  +V WVE+G AP+ +     +    G     R  C YP+  RY G G    E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>sp|B0YDW9.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-1; AltName: Full=Ferulic acid esterase B-1; Short=FAEB-1; Flags: Precursor [Aspergillus fumigatus A1163]</Hit_def>
+  <Hit_accession>B0YDW9</Hit_accession>
+  <Hit_len>528</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>144.05</Hsp_bit-score>
+      <Hsp_score>362</Hsp_score>
+      <Hsp_evalue>1.18421e-35</Hsp_evalue>
+      <Hsp_query-from>117</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>98</Hsp_hit-from>
+      <Hsp_hit-to>528</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>131</Hsp_identity>
+      <Hsp_positive>193</Hsp_positive>
+      <Hsp_gaps>101</Hsp_gaps>
+      <Hsp_align-len>508</Hsp_align-len>
+      <Hsp_qseq>MPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGL------SGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPGTDRF--------------DMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>LPSNYTGRFLSTGNGGLNGCVSYA-------DMVYATQYGFATIGTNNGHFGDTGQ--------YFLNNPEVIEDFAYRALHTGTVVGKALTKLFYPQGYKNSYYLGCSTGGRQGWKSIQRFPDDFDGVVAGAPAINFVNL---CSWGSRFLK-------ITGPPGSETFVTSAQWSAVHNEILRQCDALDGAVDGIIEDTDLCQPVFETLLCNSTA---------VDKTSCLTGVQANTVNEVFSAMYGLDGKWLYPRMQPGSELAASFIYYSGNGFKYSDDWYKYVV--YND--------SNWDHSTWTLADAAAAAAQ----------------DPFQI---------SSFD------GNISGFQKAGGKVLHYHGLEDAIITSDSSKAYYKHVADTMGLSPSELDHFYRLFPISGMGHCSPGTGAASIGQGSSTYAGDDPQDNVLMAIVQWVEKGIAPEYVRGSKMSRD--GTIDYRRKHCKYPKRNRYVGPGKYTDENAWKCV</Hsp_hseq>
+      <Hsp_midline>+P+ + GRF   G  G NG +S A        +  A    FATI T+ GH               F  +P+   D  Y +    T  GKA    FY +    SY++GCS GGR+G    QRFP  +DG+VAGAP           +W ++ L          G P      + A    +   IL  CDALDG  DGI+++   CQ  F+     + A              CL+ VQ   +    +      G  LY R    + ++        +G  Y+  W  + +  +N         S +   +W +  A                      DP +I         SS D       +++ F+  GGK++ YHG+ DA  ++  +  YY+ +   M         F RLF + GM HCS G G                  ++L  +V WVE+G AP+ +     +    G     R  C YP+  RY G G    E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>sp|Q4WMR0.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-2; AltName: Full=Ferulic acid esterase B-2; Short=FAEB-2; Flags: Precursor [Aspergillus fumigatus Af293]</Hit_def>
+  <Hit_accession>Q4WMR0</Hit_accession>
+  <Hit_len>526</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>144.05</Hsp_bit-score>
+      <Hsp_score>362</Hsp_score>
+      <Hsp_evalue>1.41315e-35</Hsp_evalue>
+      <Hsp_query-from>110</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>87</Hsp_hit-from>
+      <Hsp_hit-to>526</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>130</Hsp_identity>
+      <Hsp_positive>199</Hsp_positive>
+      <Hsp_gaps>93</Hsp_gaps>
+      <Hsp_align-len>512</Hsp_align-len>
+      <Hsp_qseq>EIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWR---SWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSGGPG--------------TDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>QITLEAWFPREYTGRFLSTG----NGGLS---GCIQYYDLAYTAGLGFATVGANNGH-NGTSGKP-------FYQHPEVIEDFAYRSIHTGVVVGKQLTKMFYKEGFDKSYYLGCSTGGRQGFKSIQKYPNDFDGVVAGAPAFNFVNL-IS--WSIHFYS-------ITGSNTSDTYLSPESWKVVHDEIVRQCDEIDGAKDGIIEDTDLCQPVIETIICKPGASDK---------TNCITGAQAKTVRNVLSPFYGVNGNLLYPRMQPGSELFASSVVYNGQPFRYSTDWYRYVVYNNPD-------WDATKWTVEDAA----VALAQNPYNIQTWDADI---------------------------SSFQKAGGKVLTYHGMQDQLISSDNSKLYYARVAEEMGLGPEELDDFYRFFPVSGMAHCTGGDGAYGIGNGLRTYNGAEPENNVLMAMVQWVEKGIAPEFIRGAKFSNGVGSSVEYTRKHCRYPRRNVYKGPGNYSDENAWECV</Hsp_hseq>
+      <Hsp_midline>+I      P E+ GRF   G    NG LS   G I    +A      FAT+  + GH N  +  P       F   P+   D  Y S       GK     FY    DKSY++GCS GGR+G    Q++P+ +DG+VAGAP +      IS  W+    +         G    +   S     ++   I+  CD +DG  DGI+++   CQ   +       A+ +          +C++  Q   ++  ++      G  LY R    + +   S     Q +R    W+     ++ +       + A  W V+ A     + + Q    +  +D DI                           ++F+  GGK++ YHGM D   S+ ++  YY R+   M         F R F V GM HC+GG G                  ++L  +V WVE+G AP+ I     + G       TR  C YP+   YKG G+ + E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>sp|Q2UP89.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-1; AltName: Full=Ferulic acid esterase B-1; Short=FAEB-1; Flags: Precursor [Aspergillus oryzae RIB40]</Hit_def>
+  <Hit_accession>Q2UP89</Hit_accession>
+  <Hit_len>540</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>142.124</Hsp_bit-score>
+      <Hsp_score>357</Hsp_score>
+      <Hsp_evalue>6.35268e-35</Hsp_evalue>
+      <Hsp_query-from>110</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>103</Hsp_hit-from>
+      <Hsp_hit-to>540</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>135</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>95</Hsp_gaps>
+      <Hsp_align-len>512</Hsp_align-len>
+      <Hsp_qseq>EIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTA---DCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVPGMNHCSG-------GPGTDRF-------DMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>QIFMEAWLPSNYSGRFLSTG----NGGLG---GCVKYDDMAYAAGYGFATVGTNNGH---FGNNG-----VSFYQNTEVVEDFAYRALHTGVVVGKELTKNFYPQGYNKSYYLGCSTGGRQGWKSVQTFPDDFDGVVAGAPAFNFINL---TSWGARFLTLTG---DSSAETFV----TETQWTAVHNEIIRQCDSLDGAKDGIIEDPDLCQPII-----------EALLCNATQSSTSGTCLTGAQVKTVNGVFSATYGLNGSFLYPRMQPGSELAAYS---------SYYSGTPFAYAEDWYRYVVFNNTNW--DVAT----WTVQDAAIANAQ-----DPYQI-----------STWNG----DLSPFQKKGGKVLHYHGMEDAIISSESSKVYYKHVADTMNLSPSELDSFYRFFPISGMAHCANADGPSAIGQGTGTFAGNNPQDNVLLAMVQWVEEGVAPDFV---RGAKLNGSTVEYRRKHCKYPKRNRYVGPGSYTDENAWECV</Hsp_hseq>
+      <Hsp_midline>+I     +P+ ++GRF   G    NG L    G +    +A A    FAT+ T+ GH     +N      V+F  + +   D  Y +       GK     FY +  +KSY++GCS GGR+G    Q FP  +DG+VAGAP +         +W  + L       D+     +    ++     +   I+  CD+LDG  DGI+++   CQ              +AL C   +++    CL+  QV  +    +      G+ LY R    + ++  S         S++ G+  + A +  R   F+  +W  D AT      +   A    +     DP +I             W+G    DL+ F+ +GGK++ YHGM DA  S+  +  YY+ +   M         F R F + GM HC+        G GT  F       ++L  +V WVE G APD +    G           R  C YP+  RY G G    E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>sp|B8NPT0.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-2; AltName: Full=Ferulic acid esterase B-2; Short=FAEB-2; Flags: Precursor [Aspergillus flavus NRRL3357]</Hit_def>
+  <Hit_accession>B8NPT0</Hit_accession>
+  <Hit_len>521</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>138.658</Hsp_bit-score>
+      <Hsp_score>348</Hsp_score>
+      <Hsp_evalue>9.06228e-34</Hsp_evalue>
+      <Hsp_query-from>117</Hsp_query-from>
+      <Hsp_query-to>558</Hsp_query-to>
+      <Hsp_hit-from>95</Hsp_hit-from>
+      <Hsp_hit-to>486</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>189</Hsp_positive>
+      <Hsp_gaps>98</Hsp_gaps>
+      <Hsp_align-len>466</Hsp_align-len>
+      <Hsp_qseq>MPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVA--FGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFS-ARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGAA----GFARLFLVPGMNHCSGGPGTDRF-----------------DMLTPLVAWVERGEAPDQIS</Hsp_qseq>
+      <Hsp_hseq>LPRNWTGRFLGTGNGGIDGCIKYE-------DLAYGAANGFAVVGSNNGHN----------GTTAASFYQNSDVLADFAWRALHLSTVIGKEITQAFYGEPHRKSYYLGCSLGGRQGINSAVEFPDDFDGIIAGSPAVDF-NSLVSWRASFFPITGSANSTDFISV----STWKD----LIHAEVLTQCDTLDCVNDGIIEDPSLCN--FCP---------EALKCTDDRINNCLSPAQVEIVRKVF--------SPMY----------GEDGQLIFPAMQP---GSELEAADQLYTGKPFRYSKEWFQYVVYNPSWDPA----------EFDIHDAKV--ADDLNPQNIRTW----PNDLSNYEKRGGKIITFHGQQDGKITSFNTERFYNHLATAMNMSSSELDNFFRFFRISGMSHCSSGPGAWAFGQGGSPAPAMTPFNGNENILAALVAWVEHGVAPETIT</Hsp_hseq>
+      <Hsp_midline>+P  W GRF   G  G +G +           +A   +  FA + ++ GH+          GT A  F  +     D  + +    T  GK     FYG    KSY++GCS GGR+G+  +  FP  +DGI+AG+P      + +S   +   +  +A   D   V     ++ D    L+   +L  CD LD + DGI+++   C   F P         +AL+C   +  +CLSP QV  +++          +P+Y          G  G       +    GS   +A+       F  ++ W       P   P           +FDI   K+        Q+   W      DL+ +  RGGK+I +HG  D   ++ +T  +Y  L  AM  ++     F R F + GM+HCS GPG   F                 ++L  LVAWVE G AP+ I+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>sp|Q0CVS2.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-1; AltName: Full=Ferulic acid esterase B-1; Short=FAEB-1; Flags: Precursor [Aspergillus terreus NIH2624]</Hit_def>
+  <Hit_accession>Q0CVS2</Hit_accession>
+  <Hit_len>529</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>135.576</Hsp_bit-score>
+      <Hsp_score>340</Hsp_score>
+      <Hsp_evalue>1.12211e-32</Hsp_evalue>
+      <Hsp_query-from>117</Hsp_query-from>
+      <Hsp_query-to>600</Hsp_query-to>
+      <Hsp_hit-from>95</Hsp_hit-from>
+      <Hsp_hit-to>528</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>128</Hsp_identity>
+      <Hsp_positive>199</Hsp_positive>
+      <Hsp_gaps>114</Hsp_gaps>
+      <Hsp_align-len>516</Hsp_align-len>
+      <Hsp_qseq>MPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQ----LPKAG----ISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPAT--AANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYY----ERLGAAMPGAAGFARLFLVPGMNHCSGGPGTDRF--------------DMLTPLVAWVERGEAPDQISA----WSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACA</Hsp_qseq>
+      <Hsp_hseq>FPRNYTGRFLATGNGGFGGCIRYP-------ELDYTTRLGFAAVATNNGHNGTSAE--------AFLNSPEVLRDFADRSIHTAAKVGKELTKRFYAEGFRKSYYLGCSTGGRQGFKSVQQYPHDFDGVVAGAPAVHEVNLISWAGHIYEITGNKSEETYLPPAL------------------WNIVHSEVMRQCDGLDGAQDNLIEDPDLCHPTFENIMCPSDNKSNNGSLSCI--------TEAQANTVIQLMSPYYNTDGSMLF------PGMQPGSETVSSA---LLYTGVPTPYAKEWFRYVVYNDTNW------DPTTFNIKDAQAALKQNPFNIQT----------------WEG----DLSRFQNAGGKIITYHGMQDFLVSSFNSREYYKHVHETMGLAPDQLDEFYRYFRISGMAHCYYGDGASYIGGSAPSAYSDDPEDNVLMAMVEWVEKGIAPEFIRGTKLDQDGHPQY------TRKHCRYPRRNVYRGPGSYLDENAWECV</Hsp_hseq>
+      <Hsp_midline> P  + GRF   G  G  G +          ++       FA +AT+ GH+    +        AF   P+   D    S     + GK    RFY     KSY++GCS GGR+G    Q++P  +DG+VAGAP       +  AG    I+G  + ++  P A+                   +++   ++  CD LDG  D ++++   C   F+     + N +N  +L C+        +  Q   + + M+   N+ G+ L+       GM   S T  +      + G     A    R   ++  +W       P    +    A + +  F+I                  W G    DL+ F++ GGK+I YHGM D   S+ ++ +YY    E +G A      F R F + GM HC  G G                  ++L  +V WVE+G AP+ I        G P Y      TR  C YP+   Y+G G    E  + C </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>sp|B8LV47.1|</Hit_id>
+  <Hit_def>RecName: Full=Feruloyl esterase C; AltName: Full=Ferulic acid esterase C; Short=FAE; Flags: Precursor [Talaromyces stipitatus ATCC 10500]</Hit_def>
+  <Hit_accession>B8LV47</Hit_accession>
+  <Hit_len>530</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>135.191</Hsp_bit-score>
+      <Hsp_score>339</Hsp_score>
+      <Hsp_evalue>1.43614e-32</Hsp_evalue>
+      <Hsp_query-from>110</Hsp_query-from>
+      <Hsp_query-to>599</Hsp_query-to>
+      <Hsp_hit-from>91</Hsp_hit-from>
+      <Hsp_hit-to>528</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>134</Hsp_identity>
+      <Hsp_positive>201</Hsp_positive>
+      <Hsp_gaps>108</Hsp_gaps>
+      <Hsp_align-len>518</Hsp_align-len>
+      <Hsp_qseq>EIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADL-----HLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSG-TTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATPPEPMPMTQVAARMMKFDFDI----DPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPGA----AGFARLFLVPGMNHCSGGPGTDRF--------------DMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFAC</Hsp_qseq>
+      <Hsp_hseq>QITLEAWFPENYTGRFLSTG----NGGLA---GCIQYVDMAYASSMGFATVGANGGHNGTSGE--------SFYHNPDIVEDLSWRSVHTGVVVGKELTKKFYHEGFHKSYYLGCSTGGRQGFKAVQEFVHDFDGVVAGCPAFNFVNL---NSWS------------GHFYPITGNSSADTFLTTAQWTLVQQSVMEQCDSLDGAVDGVIEAIDQCHPVFE----------QLICRPGQNASECLTGKQVNTAQLVLSPIYGTKGEFLYPR--MQPGVENVDMYITYN--------GDPFAYSTDWYKYVVFSDPNW--------DP-------ATLNAQDYEIALAQNPSNIQTFEG---------------DLSAFRDAGAKVLTYHGTADPIITGETSKVYYRHVAETMNAAPEELDEFYRYFRIGGMSHCGGGTGATAIGNVLSAQWSNDPDANVLMAMVRWVEEGVAPEYIRGASLGSGPGAKVEYTRRHCKYPTRNVYVGPGNWTDENAWKC</Hsp_hseq>
+      <Hsp_midline>+I      P  + GRF   G    NG L+   G I    +A A S  FAT+  +GGH+    +        +F  +P    D+ + S       GK    +FY     KSY++GCS GGR+G    Q F   +DG+VAG P +         +W+                P+   S +D  L      L+ Q+++  CD+LDG  DG+++    C   F+          Q +   G   ++CL+  QV   +  ++    + G  LY R     G+  +    TYN        G   + + +  +   FS  +W        +P       A +   D++I    +P  I    G               DL+AFRD G K++ YHG +D   +   +  YY  +   M  A      F R F + GM+HC GG G                  ++L  +V WVE G AP+ I   S   G       TR  C YP    Y G G+   E  + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>sp|P78581.1|</Hit_id>
+  <Hit_def>RecName: Full=Tannase; Contains: RecName: Full=Tannase 33 kDa subunit; Contains: RecName: Full=Tannase 30 kDa subunit; Flags: Precursor [Aspergillus oryzae RIB40]</Hit_def>
+  <Hit_accession>P78581</Hit_accession>
+  <Hit_len>588</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.257</Hsp_bit-score>
+      <Hsp_score>321</Hsp_score>
+      <Hsp_evalue>5.05148e-30</Hsp_evalue>
+      <Hsp_query-from>90</Hsp_query-from>
+      <Hsp_query-to>592</Hsp_query-to>
+      <Hsp_hit-from>69</Hsp_hit-from>
+      <Hsp_hit-to>565</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>131</Hsp_identity>
+      <Hsp_positive>229</Hsp_positive>
+      <Hsp_gaps>74</Hsp_gaps>
+      <Hsp_align-len>537</Hsp_align-len>
+      <Hsp_qseq>EHCEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFG---LDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADK---SYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADC---LSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMS-------GLSGTTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWLVDFATP-----PEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAMPG----------AAGFARLFLVPGMNHC---SGGPGTDRFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDIN</Hsp_qseq>
+      <Hsp_hseq>DYCNVTVAYT-HTG-KGDKVVIKYAFPKPSDYENRFYVAGGGGFSLS-SDATGGLAYGAVGGA---------TDAGYD-AFDNSYDEV--VLYGNGTINWDATYMFAYQALGEMTRIGKYITKGFYGQSSDSKVYTYYEGCSDGGREGMSQVQRWGEEYDGAITGAPAFRFAQQQVHHVFSSE----VEQTLDYYPPP--------CELKKIVNATIAACDPLDGRTDGVVSRTDLCKLNFNLTSII----GEPYYCAAGTSTSLGFGFSNGKRSNVKRQAEGSTTSY-QPAQNGTVTARGVAVAQAIYDGLHNSKGERAYLSWQIA---SELSDAETEYNSDTGKWELNIPSTGGEYVTKFIQLLNLDNLSDLNNVTYDTLVDWMNTGMVRY--MDSLQTTLPDLTPFQSSGGKLLHYHGESDPSIPAASSVHYWQAVRSVMYGDKTEEEALEALEDWYQFYLIPGAAHCGTNSLQPGPYPENNMEIMIDWVENGNKPSRLNATVSSGTY---AGETQMLCQWPKRPLWRGNSSFD</Hsp_hseq>
+      <Hsp_midline>++C V+ A    TG  G    IK+    P+++  RF++ GG G + S S ATG +  G +  A         TD G+D A +++ D +  V +G   ++  A     Y +  ++T+ GK     FYG+++D    +Y+ GCS+GGREGM   QR+   YDG + GAP ++  +  +   ++++        LD    P         +L  +  A +  CD LDG  DG+V     C+  F+  +      G+   C    +       S  + + +KR   G   S   P  N      G++       GL  +   + + SW +    S  ++A+         W ++  +       + + +  +       +   D L  W  +G      MD    T  DL  F+  GGK++ YHG SD +  A  +  Y++ + + M G             + + +L+PG  HC   S  PG    + +  ++ WVE G  P +++A   +  Y   A  T+ LC +P+   ++G+   +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>sp|Q0CI21.2|</Hit_id>
+  <Hit_def>RecName: Full=Probable feruloyl esterase B-2; AltName: Full=Ferulic acid esterase B-2; Short=FAEB-2; Flags: Precursor [Aspergillus terreus NIH2624]</Hit_def>
+  <Hit_accession>Q0CI21</Hit_accession>
+  <Hit_len>527</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>124.79</Hsp_bit-score>
+      <Hsp_score>312</Hsp_score>
+      <Hsp_evalue>4.10552e-29</Hsp_evalue>
+      <Hsp_query-from>92</Hsp_query-from>
+      <Hsp_query-to>601</Hsp_query-to>
+      <Hsp_hit-from>75</Hsp_hit-from>
+      <Hsp_hit-to>527</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>130</Hsp_identity>
+      <Hsp_positive>195</Hsp_positive>
+      <Hsp_gaps>97</Hsp_gaps>
+      <Hsp_align-len>530</Hsp_align-len>
+      <Hsp_qseq>CEVSGAIAKRTGIDGYPYEIKFRLRMPAEWNGRFFMEGGSGTNGSLSAATGSIGGGQIASALSRNFATIATDGGHDNAVNDNPDALGTVAFGLDPQARLDMGYNSYDQVTQAGKAAVARFYGRAADKSYFIGCSEGGREGMMLSQRFPSHYDGIVAGAPGYQLPKAGISGAWTTQSLAPAAVGLDAQGVPLINKSFSDADLHLLSQAILGTCDALDGLADGIVDNYRACQAAFDPATAANPANGQALQCVGAKTADCLSPVQVTAIKRAMAGPVNSAGTPLYNRWAWDAGMSGLSG-TTYNQGWRSWWLGSFNSSANNAQRVSGFSARSWL-VDFATPPEPMPMTQVAARMMKFDFDIDPLKIWATSGQFTQSSMDWHGATSTDLAAFRDRGGKMILYHGMSDAAFSALDTADYYERLGAAM----PGAAGFARLFLVP-------------GMNHCSGGPGTD-RFDMLTPLVAWVERGEAPDQISAWSGTPGYFGVAARTRPLCPYPQIARYKGSGDINTEANFACAA</Hsp_qseq>
+      <Hsp_hseq>CRVAMAVATSNSS-----EITLEAWFPRNYTGRFLSTG----NGGLS---GCIQYYDMAYTTGFGFATVGANNGH-NGTSGEP-------FYHHPEVLEDFAYRSIHTGVVIGKKLTKMFYEEGFNKSYYLGCSTGGRQGFKSVQKYPNDFDGVVAGAPAFNFANL----------ISWSAHFYPITGPPGSDTYLSPAMWKVAHDEIIRQCDQIDGAKDGIIEDPSLC----------NPIMETIICKPGASSDNCLSAAQAKTVREVLYPLYGVNGTLLYPR--MQPGSEVLAAPIMYN--------GQPFAYSTDWYRYVVYNDPNWNGTTFDVQDAAAALAQNPYNIQTWDADLTP---------------------------FRKSGGKVLTYHGLQDQLISSENSKLYYARVAETMGMPPEELDEFYRFFQISGMGHCGGGDGAYGIGNGLATYSGKDPENNVLMAMVQWVEKGIAPETVRGAKFANGPGSTVEYSRKHCRYPRRNVFKGPGNYTDENAWECVV</Hsp_hseq>
+      <Hsp_midline>C V+ A+A          EI      P  + GRF   G    NG LS   G I    +A      FAT+  + GH N  +  P       F   P+   D  Y S       GK     FY    +KSY++GCS GGR+G    Q++P+ +DG+VAGAP +               ++ +A      G P  +   S A   +    I+  CD +DG  DGI+++   C          NP     +   GA + +CLS  Q   ++  +       GT LY R     G   L+    YN        G   + + +  R   ++  +W    F        + Q    +  +D D+ P                           FR  GGK++ YHG+ D   S+ ++  YY R+   M         F R F +                N  +   G D   ++L  +V WVE+G AP+ +       G       +R  C YP+   +KG G+   E  + C  </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_420931</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>154</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_420931</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>154</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|Q3C1E2.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase component subunit beta 1; Short=TPADO terminal oxygenase component; AltName: Full=TER dioxygenase system; Short=TERDOS; AltName: Full=Terephthalate 1,2-dioxygenase small subunit 1 [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1E2</Hit_accession>
+  <Hit_len>154</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.246</Hsp_bit-score>
+      <Hsp_score>565</Hsp_score>
+      <Hsp_evalue>1.58498e-74</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>154</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>154</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>103</Hsp_identity>
+      <Hsp_positive>126</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>154</Hsp_align-len>
+      <Hsp_qseq>MIDLLALCAFNAAYAETIDSDALERWPDFFTDDCHYRITHAENEREGLAAGIVYADSRAMLEDRIAALREANIYERQRYRHLLGIPLLGAQDDTGAEARTPFMVARIMATGQTELFASGIYRDRVVRQDGGLRLRSRVAVCDSTVTDTLLALPL</Hsp_qseq>
+      <Hsp_hseq>MINEIQIAAFNAAYAKTVDSDAMEQWPTFFTKDCHYRVTNVDNHAEGLAAGIVWADSQDMLTDRISALREANIYERHRYRHILGLPSIQSGDATQASASTPFMVLRIMHTGETEVFASGEYLDKFTTIDGKLRLQERIAVCDSTVTDTLMALPL</Hsp_hseq>
+      <Hsp_midline>MI+ + + AFNAAYA+T+DSDA+E+WP FFT DCHYR+T+ +N  EGLAAGIV+ADS+ ML DRI+ALREANIYER RYRH+LG+P + + D T A A TPFMV RIM TG+TE+FASG Y D+    DG LRL+ R+AVCDSTVTDTL+ALPL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q3C1D4.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, terminal oxygenase component subunit beta 2; Short=TPADO terminal oxygenase component; AltName: Full=TER dioxygenase system; Short=TERDOS; AltName: Full=Terephthalate 1,2-dioxygenase small subunit 2 [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1D4</Hit_accession>
+  <Hit_len>154</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>218.779</Hsp_bit-score>
+      <Hsp_score>556</Hsp_score>
+      <Hsp_evalue>4.29064e-73</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>154</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>154</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>103</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>154</Hsp_align-len>
+      <Hsp_qseq>MIDLLALCAFNAAYAETIDSDALERWPDFFTDDCHYRITHAENEREGLAAGIVYADSRAMLEDRIAALREANIYERQRYRHLLGIPLLGAQDDTGAEARTPFMVARIMATGQTELFASGIYRDRVVRQDGGLRLRSRVAVCDSTVTDTLLALPL</Hsp_qseq>
+      <Hsp_hseq>MINEIQIAAFNAAYAKTIDSDAMEQWPTFFTKDCHYCVTNVDNHDEGLAAGIVWADSQDMLTDRISALREANIYERHRYRHILGLPSIQSGDATQASASTPFMVLRIMHTGETEVFASGEYLDKFTTIDGKLRLQERIAVCDSTVTDTLMALPL</Hsp_hseq>
+      <Hsp_midline>MI+ + + AFNAAYA+TIDSDA+E+WP FFT DCHY +T+ +N  EGLAAGIV+ADS+ ML DRI+ALREANIYER RYRH+LG+P + + D T A A TPFMV RIM TG+TE+FASG Y D+    DG LRL+ R+AVCDSTVTDTL+ALPL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|Q84BZ2.1|</Hit_id>
+  <Hit_def>RecName: Full=Anthranilate 1,2-dioxygenase small subunit [Burkholderia cepacia]</Hit_def>
+  <Hit_accession>Q84BZ2</Hit_accession>
+  <Hit_len>161</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>115.931</Hsp_bit-score>
+      <Hsp_score>289</Hsp_score>
+      <Hsp_evalue>2.04585e-32</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>154</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>161</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>56</Hsp_identity>
+      <Hsp_positive>86</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>154</Hsp_align-len>
+      <Hsp_qseq>MIDLLALCAFNAAYAETIDSDALERWPDFFTDDCHYRITHAENEREGLAAGIVYADSRAMLEDRIAALREANIYERQRYRHLLGIPLLGAQDDTGAEARTPFMVARIMATGQTELFASGIYRDRVVRQDGGLRLRSRVAVCDSTVTDTLLALPL</Hsp_qseq>
+      <Hsp_hseq>MKTWFEIYMLQNRYIGHLDNDRLERWPEMFTEDCTYEIVPKENADLGLPVGIVHCTNQRMLRDRVVSLRHANIYEEHTYRHMTSGLAIVAQRDGEIDTESNYVVVQTRSNGESNVYQAGKYYDTVVRTPDGLRYKAKRVIYDTSRVQTLLATPI</Hsp_hseq>
+      <Hsp_midline>M     +      Y   +D+D LERWP+ FT+DC Y I   EN   GL  GIV+  ++ ML DR+ +LR ANIYE   YRH+     + AQ D   +  + ++V +  + G++ ++ +G Y D VVR   GLR +++  + D++   TLLA P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|O52380.1|</Hit_id>
+  <Hit_def>RecName: Full=Salicylate 5-hydroxylase, small oxygenase component; Short=S5H small oxygenase component; AltName: Full=Salicylate 5-hydroxylase, oxygenase component NagH; AltName: Full=Salicylate 5-monooxygenase, hydroxylase small subunit [Ralstonia sp.]</Hit_def>
+  <Hit_accession>O52380</Hit_accession>
+  <Hit_len>161</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>92.4337</Hsp_bit-score>
+      <Hsp_score>228</Hsp_score>
+      <Hsp_evalue>3.13662e-23</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>154</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>161</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>52</Hsp_identity>
+      <Hsp_positive>83</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>161</Hsp_align-len>
+      <Hsp_qseq>MIDL---LALCAFNAAYAETIDSDALERWPDFFTDDCHYRITHAENEREGLAAGIVYADSRAMLEDRIAALREANIYERQRYRHLLGIP-LLGAQDDTGAE---ARTPFMVARIMATGQTELFASGIYRDRVVRQDGGLRLRSRVAVCDSTVTDTLLALPL</Hsp_qseq>
+      <Hsp_hseq>MVDFKTYFELLNLYSDYAMVCDSANWEKWPDFFIETGTYRLQPRENFEQGLPLCLLALESKAMIRDRVYGVKETMYHDPYYQRHIVGTPRVLSVERDADGERITAEASYAVIRTKYDGDSTIFNAGYYRDVIVRTPEGLKLKSRLCVYDSEMIPNSVIYPI</Hsp_hseq>
+      <Hsp_midline>M+D      L    + YA   DS   E+WPDFF +   YR+   EN  +GL   ++  +S+AM+ DR+  ++E   ++    RH++G P +L  + D   E   A   + V R    G + +F +G YRD +VR   GL+L+SR+ V DS +    +  P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

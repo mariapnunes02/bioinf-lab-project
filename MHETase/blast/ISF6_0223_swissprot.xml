@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_7830695</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>247</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_7830695</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>247</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|Q52154.1|</Hit_id>
+  <Hit_def>RecName: Full=Pca regulon regulatory protein [Pseudomonas putida]</Hit_def>
+  <Hit_accession>Q52154</Hit_accession>
+  <Hit_len>291</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>162.155</Hsp_bit-score>
+      <Hsp_score>409</Hsp_score>
+      <Hsp_evalue>1.23743e-47</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>245</Hsp_query-to>
+      <Hsp_hit-from>45</Hsp_hit-from>
+      <Hsp_hit-to>290</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>92</Hsp_identity>
+      <Hsp_positive>145</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>246</Hsp_align-len>
+      <Hsp_qseq>MTSLDKGLQVLSCFGRQHARLTVSEAARLTGSTPASARRSLLTLQALGYLDSDGKRFWMLPKALLIAHAYLASRATPALAQPLLDALSERTGESASLGKLLDDDAIIIARS-TARRSLSIGLGIGSRLPAYCSAIGRVLLASLPPGEAERRVRAMPRQPLTPRTVYEVRPVLELIARCREQGFAGSDGELELGVRSMAVPVHDRSGSLVGAMSIAVRAERMSFAEFREAFLAALRKAGTTLGERLY</Hsp_qseq>
+      <Hsp_hseq>MTSLARGLAVIQAFQERKRHLTIAQISHRTEIPRAAVRRCLHTLIKLGYATSDGRTYSLLPKVLTLGHAYLSSTPLAISAQPYLDRISDQLHEAANMATLEGDDILYIARSATVERLISVDLSVGGRLPAYCTSMGRILLAAMDDTSLREYLGRADLKARTSRTLHDPESLFACIQQVRAQGWCVVDQELEQGLRSIAVPIYDASGQVLAALNVSTHVGRVTRSELEQRFLPILLAASRDLCHQLF</Hsp_hseq>
+      <Hsp_midline>MTSL +GL V+  F  +   LT+++ +  T    A+ RR L TL  LGY  SDG+ + +LPK L + HAYL+S      AQP LD +S++  E+A++  L  DD + IARS T  R +S+ L +G RLPAYC+++GR+LLA++        +     +  T RT+++   +   I + R QG+   D ELE G+RS+AVP++D SG ++ A++++    R++ +E  + FL  L  A   L  +L+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|O83046.1|</Hit_id>
+  <Hit_def>RecName: Full=Pca operon regulatory protein [Acinetobacter baylyi ADP1]</Hit_def>
+  <Hit_accession>O83046</Hit_accession>
+  <Hit_len>278</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>147.132</Hsp_bit-score>
+      <Hsp_score>370</Hsp_score>
+      <Hsp_evalue>6.49023e-42</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>214</Hsp_query-to>
+      <Hsp_hit-from>34</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>124</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>215</Hsp_align-len>
+      <Hsp_qseq>LDKGLQVLSCFGRQHARLTVSEAARLTGSTPASARRSLLTLQALGYLDSDGKRFWMLPKALLIAHAYLASRATPALAQPLLDALSERTGESASLGKLLDDDAIIIARSTARRSLS----IGLGIGSRLPAYCSAIGRVLLASLPPGEAERRVRAMPRQPLTPRTVYEVRPVLELIARCREQGFAGSDGELELGVRSMAVPVHDRSGSLVGAMSIA</Hsp_qseq>
+      <Hsp_hseq>ISKGMAILDSFGTDRHRLNITMAAEKTGMTRAAARRHLLTLEYLGYLESDGHYFYLTPKILKFSGSYLGGAQLPKISQPLLNLLTTQTSLIYSVMVLDGYEAITIARSAAHQQTDRVNPYGLHLGNRLPAHATSAGKILLAYLDDHAQQEWLNQYPLQRLTKYTYTNNIDFLRLLSEIKEQGWCYSSEEHELGVHALAVPIYGQQSRVVAALNIV</Hsp_hseq>
+      <Hsp_midline>+ KG+ +L  FG    RL ++ AA  TG T A+ARR LLTL+ LGYL+SDG  F++ PK L  + +YL     P ++QPLL+ L+ +T    S+  L   +AI IARS A +        GL +G+RLPA+ ++ G++LLA L     +  +   P Q LT  T       L L++  +EQG+  S  E ELGV ++AVP++ +   +V A++I </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|P77300.1|</Hit_id>
+  <Hit_def>RecName: Full=HTH-type transcriptional regulator XynR; AltName: Full=Regulator of xylonate catabolism [Escherichia coli K-12]</Hit_def>
+  <Hit_accession>P77300</Hit_accession>
+  <Hit_len>252</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>103.605</Hsp_bit-score>
+      <Hsp_score>257</Hsp_score>
+      <Hsp_evalue>1.86548e-25</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>251</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>74</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>249</Hsp_align-len>
+      <Hsp_qseq>MTSLDKGLQVLSCFGRQHARLTVSEAARLTGSTPASARRSLLTLQALGYLDSD--GKRFWMLPKALLIAHAYLASRATPALAQPLLDALSERTGESASLGKLLDDDAIIIARSTARRSLSIGLGIGSRLPAYCSAIGRVLLASLPPGEAERRVRAMPRQPLTPRTVYEVRPVLELIARCREQGFAGSDGELELGVRSMAVPVHDRSGSLVGAMSIAVRAERMSFAEFREAFLAALRKAGTTLGERL-YP</Hsp_qseq>
+      <Hsp_hseq>IQSVERALQILDLFNEQATELKITDISKLMGLSKSTLHSLLKTLQLHGYIDQNPENGKYRLGMKLVERGHFVVGSIDIRQKAKGWLTELSRRTGQTTHLGILDGREGVYIEKIEGKLAAIAYSRIGRRLPVHATAIGKVLIAWLGEAELNALLEGYQYTTFTPATLASREALMSALAQTREQGYALDSEENEQGVRCVAVPVWNHESRVIAALSLSTLTSRVDDAELAN-FREQLQQAGLALSRALGYP</Hsp_hseq>
+      <Hsp_midline>+ S+++ LQ+L  F  Q   L +++ ++L G + ++    L TLQ  GY+D +    ++ +  K +   H  + S      A+  L  LS RTG++  LG L   + + I +   + +      IG RLP + +AIG+VL+A L   E    +        TP T+     ++  +A+ REQG+A    E E GVR +AVPV +    ++ A+S++    R+  AE    F   L++AG  L   L YP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|P76268.1|</Hit_id>
+  <Hit_def>RecName: Full=HTH-type transcriptional regulator KdgR [Escherichia coli K-12]</Hit_def>
+  <Hit_accession>P76268</Hit_accession>
+  <Hit_len>263</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>88.5817</Hsp_bit-score>
+      <Hsp_score>218</Hsp_score>
+      <Hsp_evalue>8.83923e-20</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>16</Hsp_hit-from>
+      <Hsp_hit-to>262</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>247</Hsp_align-len>
+      <Hsp_qseq>VLSCFGRQHA-----RLTVSEAARLTGSTPASARRSLLTLQALGYLDSDGK--RFWMLPKALLIAHAYLASRATPALAQPLLDALSERTGESASLGKLLDDDAIIIARSTARRSLSIGLGIGSRLPAYCSAIGRVLLASLPPGEAERRVRAMPRQPLTPRTVYEVRPVLELIARCREQGFAGSDGELELGVRSMAVPVHDRSGSLVGAMSIAVRAERMS---FAEFREAFLAALRKAGTTLGERLYP</Hsp_qseq>
+      <Hsp_hseq>VLKVFGILQALGEEREIGITELSQRVMMSKSTVYRFLQTMKTLGYVAQEGESEKYSLTLKLFELGARALQNVDLIRSADIQMRELSRLTKETIHLGALDEDSIVYIHKIDSMYNLRMYSRIGRRNPLYSTAIGKVLLAWRDRDEVKQILEGVEYKRSTERTITSTEALLPVLDQVREQGYGEDNEEQEEGLRCIAVPVFDRFGVVIAGLSISFPTLRFSEERLQEYVAMLHTAARKISAQMGYHDYP</Hsp_hseq>
+      <Hsp_midline>VL  FG   A      + ++E ++    + ++  R L T++ LGY+  +G+  ++ +  K   +    L +      A   +  LS  T E+  LG L +D  + I +  +  +L +   IG R P Y +AIG+VLLA     E ++ +  +  +  T RT+     +L ++ + REQG+   + E E G+R +AVPV DR G ++  +SI+    R S     E+      A RK    +G   YP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|A1B8Z4.1|</Hit_id>
+  <Hit_def>RecName: Full=HTH-type transcriptional regulator BhcR; AltName: Full=Bhc regulatory protein [Paracoccus denitrificans PD1222]</Hit_def>
+  <Hit_accession>A1B8Z4</Hit_accession>
+  <Hit_len>279</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.8037</Hsp_bit-score>
+      <Hsp_score>203</Hsp_score>
+      <Hsp_evalue>1.45829e-17</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>223</Hsp_query-to>
+      <Hsp_hit-from>28</Hsp_hit-from>
+      <Hsp_hit-to>249</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>65</Hsp_identity>
+      <Hsp_positive>113</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>223</Hsp_align-len>
+      <Hsp_qseq>SLDKGLQVLSCFGRQHARLTVSEAARLTGSTPASARRSLLTLQALGYLDSDGK-RFWML-PKALLIAHAYLASRATPALAQPLLDALSERTGESASLGKLLDDDAIIIARSTARRSLSIGLGIGSRLPAYCSAIGRVLLASLPPGEAERRVRAMPRQPLTPRTVYEVRPVLELIARCREQGFAGSDGELELGVRSMAVPVHDRSGSLVGAMSIAVRAERMSFA</Hsp_qseq>
+      <Hsp_hseq>ALDRALDILDLIAVSSG-LTLTEIAQRLDMAPSTVHRVLVTLAARGVAESDSQTQAWHVGPTAFRHGSAFMRRSGLVERARPLLRRLMEVTGETANLGILNGDAVLFLSQAETHETIRAFFPPGTRSALHASGIGKALLAHARPLDLKRMLREMRLERFTDMTLTDPAALVEDLVQIRARGYALDNEERTPGMRCIAAPIFDLAGEAAAGISVSGPTLRMSDA</Hsp_hseq>
+      <Hsp_midline>+LD+ L +L         LT++E A+     P++  R L+TL A G  +SD + + W + P A     A++        A+PLL  L E TGE+A+LG L  D  + ++++    ++      G+R   + S IG+ LLA   P + +R +R M  +  T  T+ +   ++E + + R +G+A  + E   G+R +A P+ D +G     +S++    RMS A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
