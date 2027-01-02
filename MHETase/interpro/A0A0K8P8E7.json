@@ -1,0 +1,212 @@
+{
+ "count": 5,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "metadata": {
+    "accession": "IPR011118",
+    "name": "Tannase/feruloyl esterase",
+    "source_database": "interpro",
+    "type": "family",
+    "integrated": null,
+    "member_databases": {
+     "panther": {
+      "PTHR33938": "FERULOYL ESTERASE B-RELATED"
+     },
+     "pfam": {
+      "PF07519": "Tannase and feruloyl esterase"
+     }
+    },
+    "go_terms": null
+   },
+   "proteins": [
+    {
+     "accession": "a0a0k8p8e7",
+     "protein_length": 603,
+     "source_database": "reviewed",
+     "organism": "1547922",
+     "in_alphafold": true,
+     "entry_protein_locations": [
+      {
+       "fragments": [
+        {
+         "start": 49,
+         "end": 601,
+         "dc-status": "CONTINUOUS"
+        }
+       ],
+       "representative": false,
+       "model": null,
+       "score": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "metadata": {
+    "accession": "IPR029058",
+    "name": "Alpha/Beta hydrolase fold",
+    "source_database": "interpro",
+    "type": "homologous_superfamily",
+    "integrated": null,
+    "member_databases": {
+     "cathgene3d": {
+      "G3DSA:3.40.50.1820": "alpha/beta hydrolase"
+     },
+     "ssf": {
+      "SSF53474": "alpha/beta-Hydrolases"
+     }
+    },
+    "go_terms": null
+   },
+   "proteins": [
+    {
+     "accession": "a0a0k8p8e7",
+     "protein_length": 603,
+     "source_database": "reviewed",
+     "organism": "1547922",
+     "in_alphafold": true,
+     "entry_protein_locations": [
+      {
+       "fragments": [
+        {
+         "start": 109,
+         "end": 539,
+         "dc-status": "CONTINUOUS"
+        }
+       ],
+       "representative": false,
+       "model": null,
+       "score": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "metadata": {
+    "accession": "PF07519",
+    "name": "Tannase and feruloyl esterase",
+    "source_database": "pfam",
+    "type": "family",
+    "integrated": "IPR011118",
+    "member_databases": null,
+    "go_terms": null
+   },
+   "proteins": [
+    {
+     "accession": "a0a0k8p8e7",
+     "protein_length": 603,
+     "source_database": "reviewed",
+     "organism": "1547922",
+     "in_alphafold": true,
+     "entry_protein_locations": [
+      {
+       "fragments": [
+        {
+         "start": 105,
+         "end": 600,
+         "dc-status": "CONTINUOUS"
+        }
+       ],
+       "representative": false,
+       "model": "PF07519",
+       "score": 1.7e-103
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "metadata": {
+    "accession": "PTHR33938",
+    "name": "FERULOYL ESTERASE B-RELATED",
+    "source_database": "panther",
+    "type": "family",
+    "integrated": "IPR011118",
+    "member_databases": null,
+    "go_terms": null
+   },
+   "proteins": [
+    {
+     "accession": "a0a0k8p8e7",
+     "protein_length": 603,
+     "source_database": "reviewed",
+     "organism": "1547922",
+     "in_alphafold": true,
+     "entry_protein_locations": [
+      {
+       "fragments": [
+        {
+         "start": 49,
+         "end": 601,
+         "dc-status": "CONTINUOUS"
+        }
+       ],
+       "representative": true,
+       "model": "PTHR33938:SF15",
+       "score": 1e-108,
+       "subfamily": {
+        "accession": "PTHR33938:SF15",
+        "name": "FERULOYL ESTERASE B-RELATED"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "metadata": {
+    "accession": "SSF53474",
+    "name": "alpha/beta-Hydrolases",
+    "source_database": "ssf",
+    "type": "homologous_superfamily",
+    "integrated": "IPR029058",
+    "member_databases": null,
+    "go_terms": null
+   },
+   "proteins": [
+    {
+     "accession": "a0a0k8p8e7",
+     "protein_length": 603,
+     "source_database": "reviewed",
+     "organism": "1547922",
+     "in_alphafold": true,
+     "entry_protein_locations": [
+      {
+       "fragments": [
+        {
+         "start": 109,
+         "end": 295,
+         "dc-status": "CONTINUOUS"
+        }
+       ],
+       "representative": false,
+       "model": "0046670",
+       "score": 1.22e-09
+      },
+      {
+       "fragments": [
+        {
+         "start": 144,
+         "end": 254,
+         "dc-status": "C_TERMINAL_DISC"
+        },
+        {
+         "start": 388,
+         "end": 539,
+         "dc-status": "N_TERMINAL_DISC"
+        }
+       ],
+       "representative": true,
+       "model": "0048460",
+       "score": 8.13e-08
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

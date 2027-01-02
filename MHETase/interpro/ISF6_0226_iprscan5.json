@@ -1,0 +1,493 @@
+{
+ "interproscan-version": "5.78-109.0",
+"results": [ {
+  "sequence" : "MTTALARRLGAACLTAACLLGSAAAQTPQALKIIVPYPAGGTADILPRVVAEKLRAQFPAGVLIDNRTGAGGNIGAEAVFRAEPDGNTLLASPPGPIAINHHLYRKMAFDPSKWEPVTVLATVPNVLVVNPRLPVKNVQEFIAYAKANPGKVTYGSQGNGTTSHLTASLFMQLTGTEMVHVPYKGTAPALVDLVGGQIDVFFDNISSSLPFHQAGKLRILGVADEQRSAALPEVPTFAEQGLPSMNAVTWFAVVAPPGTPAAKVAALQKSFAGALTQPEVQQKFAEQGAEPRGWDPARTGQFIRAESAKWDRVIRSANVRLD",
+  "md5" : "682c83172b00d8911c97a061919a8de5",
+  "matches" : [ {
+    "signature" : {
+      "accession" : "PIRSF017082",
+      "name" : "YflP",
+      "description" : null,
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PIRSF",
+        "version" : "3.10"
+      },
+      "entry" : {
+        "accession" : "IPR005064",
+        "name" : "BUG",
+        "description" : "Bordetella uptake gene",
+        "type" : "FAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 7,
+      "end" : 319,
+      "representative" : true,
+      "hmmStart" : 18,
+      "hmmEnd" : 330,
+      "hmmLength" : 333,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 2.0E-83,
+      "score" : 265.8,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 321,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 7,
+        "end" : 319,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 2.0E-83,
+    "score" : 265.8,
+    "model-ac" : "PIRSF017082"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.40.190.150",
+      "name" : "Bordetella uptake gene, domain 1",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : {
+        "accession" : "IPR042100",
+        "name" : "Bug_dom1",
+        "description" : "Bordetella uptake gene, domain 1",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 30,
+      "end" : 311,
+      "representative" : false,
+      "hmmStart" : 4,
+      "hmmEnd" : 285,
+      "hmmLength" : 177,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 4.7E-107,
+      "score" : 359.4,
+      "envelopeStart" : 28,
+      "envelopeEnd" : 312,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 248,
+        "end" : 311,
+        "dc-status" : "N_TERMINAL_DISC"
+      }, {
+        "start" : 30,
+        "end" : 123,
+        "dc-status" : "C_TERMINAL_DISC"
+      } ]
+    } ],
+    "evalue" : 4.1E-107,
+    "score" : 359.6,
+    "model-ac" : "2qpqA01"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE_N_REGION",
+      "name" : "Signal peptide N-region",
+      "description" : "N-terminal region of a signal peptide.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 8,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 8,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE_N_REGION"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE_C_REGION",
+      "name" : "Signal peptide C-region",
+      "description" : "C-terminal region of a signal peptide.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 21,
+      "end" : 25,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 21,
+        "end" : 25,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE_C_REGION"
+  }, {
+    "signature" : {
+      "accession" : "cd07012",
+      "name" : "PBP2_Bug_TTT",
+      "description" : "PBP2_Bug_TTT",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "CDD",
+        "version" : "3.21"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 29,
+      "end" : 316,
+      "representative" : true,
+      "sites" : [ {
+        "description" : "chemical substrate binding site",
+        "numLocations" : 8,
+        "siteLocations" : [ {
+          "start" : 163,
+          "end" : 163,
+          "residue" : "S"
+        }, {
+          "start" : 43,
+          "end" : 43,
+          "residue" : "A"
+        }, {
+          "start" : 41,
+          "end" : 41,
+          "residue" : "G"
+        }, {
+          "start" : 249,
+          "end" : 249,
+          "residue" : "T"
+        }, {
+          "start" : 37,
+          "end" : 37,
+          "residue" : "Y"
+        }, {
+          "start" : 42,
+          "end" : 42,
+          "residue" : "T"
+        }, {
+          "start" : 162,
+          "end" : 162,
+          "residue" : "T"
+        }, {
+          "start" : 204,
+          "end" : 204,
+          "residue" : "N"
+        } ]
+      } ],
+      "evalue" : 5.12153E-132,
+      "score" : 375.654,
+      "location-fragments" : [ {
+        "start" : 29,
+        "end" : 316,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "cd07012"
+  }, {
+    "signature" : {
+      "accession" : "SignalP-TM",
+      "name" : "SignalP-TM",
+      "description" : null,
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "SIGNALP_GRAM_POSITIVE",
+        "version" : "4.1"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 25,
+      "representative" : false,
+      "score" : 0.618,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 25,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "orgType" : "GRAM_POSITIVE",
+    "model-ac" : "SignalP-TM"
+  }, {
+    "signature" : {
+      "accession" : "NON_CYTOPLASMIC_DOMAIN",
+      "name" : "Non cytoplasmic domain",
+      "description" : "Region of a membrane-bound protein predicted to be outside the membrane, in the extracellular region.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 26,
+      "end" : 322,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 26,
+        "end" : 322,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "NON_CYTOPLASMIC_DOMAIN"
+  }, {
+    "signature" : {
+      "accession" : "PTHR42928",
+      "name" : "TRICARBOXYLATE-BINDING PROTEIN",
+      "description" : null,
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PANTHER",
+        "version" : "19.0"
+      },
+      "entry" : {
+        "accession" : "IPR005064",
+        "name" : "BUG",
+        "description" : "Bordetella uptake gene",
+        "type" : "FAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 10,
+      "end" : 319,
+      "representative" : false,
+      "hmmStart" : 12,
+      "hmmEnd" : 323,
+      "hmmLength" : 0,
+      "hmmBounds" : "INCOMPLETE",
+      "envelopeStart" : 1,
+      "envelopeEnd" : 322,
+      "location-fragments" : [ {
+        "start" : 10,
+        "end" : 319,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "accession" : "PTHR42928:SF5",
+    "name" : "BLR1237 PROTEIN",
+    "evalue" : 6.5E-95,
+    "score" : 329.5,
+    "proteinClass" : null,
+    "graftPoint" : "PTN000768793",
+    "goXRefs" : [ ],
+    "model-ac" : "PTHR42928:SF5"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE_H_REGION",
+      "name" : "Signal peptide H-region",
+      "description" : "Hydrophobic region of a signal peptide.",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 9,
+      "end" : 20,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 9,
+        "end" : 20,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE_H_REGION"
+  }, {
+    "signature" : {
+      "accession" : "SIGNAL_PEPTIDE",
+      "name" : "Signal Peptide",
+      "description" : "Signal peptide region",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "PHOBIUS",
+        "version" : "1.01"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 25,
+      "representative" : false,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 25,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "SIGNAL_PEPTIDE"
+  }, {
+    "signature" : {
+      "accession" : "SignalP-noTM",
+      "name" : "SignalP-noTM",
+      "description" : null,
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "SIGNALP_EUK",
+        "version" : "4.1"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 25,
+      "representative" : false,
+      "score" : 0.816,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 25,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "orgType" : "EUK",
+    "model-ac" : "SignalP-noTM"
+  }, {
+    "signature" : {
+      "accession" : "PF03401",
+      "name" : "TctC",
+      "description" : "Tripartite tricarboxylate transporter family receptor",
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.2"
+      },
+      "entry" : {
+        "accession" : "IPR005064",
+        "name" : "BUG",
+        "description" : "Bordetella uptake gene",
+        "type" : "FAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 48,
+      "end" : 318,
+      "representative" : false,
+      "hmmStart" : 3,
+      "hmmEnd" : 273,
+      "hmmLength" : 274,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 3.9E-70,
+      "score" : 248.1,
+      "envelopeStart" : 46,
+      "envelopeEnd" : 319,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 48,
+        "end" : 318,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 3.3E-70,
+    "score" : 248.3,
+    "model-ac" : "PF03401"
+  }, {
+    "signature" : {
+      "accession" : "SignalP-noTM",
+      "name" : "SignalP-noTM",
+      "description" : null,
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "SIGNALP_GRAM_NEGATIVE",
+        "version" : "4.1"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 25,
+      "representative" : false,
+      "score" : 0.673,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 25,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "orgType" : "GRAM_NEGATIVE",
+    "model-ac" : "SignalP-noTM"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.40.190.10",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 124,
+      "end" : 247,
+      "representative" : false,
+      "hmmStart" : 4,
+      "hmmEnd" : 285,
+      "hmmLength" : 124,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 4.7E-107,
+      "score" : 359.4,
+      "envelopeStart" : 28,
+      "envelopeEnd" : 312,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 124,
+        "end" : 247,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 4.1E-107,
+    "score" : 359.6,
+    "model-ac" : "2qpqA02"
+  }, {
+    "signature" : {
+      "accession" : "SSF53850",
+      "name" : "Periplasmic binding protein-like II",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 116,
+      "end" : 283,
+      "representative" : false,
+      "hmmLength" : 238,
+      "location-fragments" : [ {
+        "start" : 116,
+        "end" : 283,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 7.61E-14,
+    "model-ac" : "0038704"
+  } ],
+  "xref" : [ {
+    "name" : "EMBOSS_001",
+    "id" : "EMBOSS_001"
+  } ]
+} ]
+}

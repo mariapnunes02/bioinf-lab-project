@@ -1,0 +1,6 @@
+entry,name,source_db,type,locations
+IPR011118,Tannase/feruloyl esterase,interpro,family,"[(49, 601)]"
+IPR029058,Alpha/Beta hydrolase fold,interpro,homologous_superfamily,"[(109, 539)]"
+PF07519,Tannase and feruloyl esterase,pfam,family,"[(105, 600)]"
+PTHR33938,FERULOYL ESTERASE B-RELATED,panther,family,"[(49, 601)]"
+SSF53474,alpha/beta-Hydrolases,ssf,homologous_superfamily,"[(109, 295), (144, 254), (388, 539)]"

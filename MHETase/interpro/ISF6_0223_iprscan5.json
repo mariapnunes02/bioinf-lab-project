@@ -1,0 +1,346 @@
+{
+ "interproscan-version": "5.78-109.0",
+"results": [ {
+  "sequence" : "MTSLDKGLQVLSCFGRQHARLTVSEAARLTGSTPASARRSLLTLQALGYLDSDGKRFWMLPKALLIAHAYLASRATPALAQPLLDALSERTGESASLGKLLDDDAIIIARSTARRSLSIGLGIGSRLPAYCSAIGRVLLASLPPGEAERRVRAMPRQPLTPRTVYEVRPVLELIARCREQGFAGSDGELELGVRSMAVPVHDRSGSLVGAMSIAVRAERMSFAEFREAFLAALRKAGTTLGERLYPE",
+  "md5" : "6b346f4cc835900c05991a924a2b59cf",
+  "matches" : [ {
+    "signature" : {
+      "accession" : "SSF46785",
+      "name" : "\"Winged helix\" DNA-binding domain",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : {
+        "accession" : "IPR036390",
+        "name" : "WH_DNA-bd_sf",
+        "description" : "Winged helix DNA-binding domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 2,
+      "end" : 70,
+      "representative" : true,
+      "hmmLength" : 75,
+      "location-fragments" : [ {
+        "start" : 2,
+        "end" : 70,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 1.18E-9,
+    "model-ac" : "0048177"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:1.10.10.10",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : {
+        "accession" : "IPR036388",
+        "name" : "WH-like_DNA-bd_sf",
+        "description" : "Winged helix-like DNA-binding domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 59,
+      "representative" : false,
+      "hmmStart" : 18,
+      "hmmEnd" : 75,
+      "hmmLength" : 76,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 6.6E-17,
+      "score" : 62.8,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 59,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 59,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 3.2E-17,
+    "score" : 63.8,
+    "model-ac" : "2ia2D01"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.30.450.40",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : {
+        "accession" : "IPR029016",
+        "name" : "GAF-like_dom_sf",
+        "description" : "GAF-like domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 68,
+      "end" : 245,
+      "representative" : false,
+      "hmmStart" : 2,
+      "hmmEnd" : 177,
+      "hmmLength" : 182,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 7.8E-48,
+      "score" : 164.4,
+      "envelopeStart" : 68,
+      "envelopeEnd" : 245,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 68,
+        "end" : 245,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 7.8E-48,
+    "score" : 164.4,
+    "model-ac" : "2ia2A02"
+  }, {
+    "signature" : {
+      "accession" : "SSF55781",
+      "name" : "GAF domain-like",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 70,
+      "end" : 244,
+      "representative" : false,
+      "hmmLength" : 179,
+      "location-fragments" : [ {
+        "start" : 70,
+        "end" : 244,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 1.08E-43,
+    "model-ac" : "0049595"
+  }, {
+    "signature" : {
+      "accession" : "PF09339",
+      "name" : "HTH_IclR",
+      "description" : "IclR helix-turn-helix domain",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.2"
+      },
+      "entry" : {
+        "accession" : "IPR005471",
+        "name" : "Tscrpt_reg_IclR_N",
+        "description" : "Transcription regulator IclR, N-terminal",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 3,
+      "end" : 53,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 51,
+      "hmmLength" : 52,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "evalue" : 5.0E-9,
+      "score" : 47.1,
+      "envelopeStart" : 3,
+      "envelopeEnd" : 54,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 3,
+        "end" : 53,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 5.0E-9,
+    "score" : 47.1,
+    "model-ac" : "PF09339"
+  }, {
+    "signature" : {
+      "accession" : "SM00346",
+      "name" : "iclrneu",
+      "description" : null,
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "SMART",
+        "version" : "9.0"
+      },
+      "entry" : {
+        "accession" : "IPR005471",
+        "name" : "Tscrpt_reg_IclR_N",
+        "description" : "Transcription regulator IclR, N-terminal",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 89,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 91,
+      "hmmLength" : 91,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 4.8E-18,
+      "score" : 75.9,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 89,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 4.8E-18,
+    "score" : 75.9,
+    "model-ac" : "SM00346"
+  }, {
+    "signature" : {
+      "accession" : "PF01614",
+      "name" : "IclR_C",
+      "description" : "Bacterial transcriptional regulator IclR C-terminal",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.2"
+      },
+      "entry" : {
+        "accession" : "IPR014757",
+        "name" : "Tscrpt_reg_IclR_C",
+        "description" : "Transcription regulator IclR, C-terminal",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 69,
+      "end" : 238,
+      "representative" : false,
+      "hmmStart" : 2,
+      "hmmEnd" : 170,
+      "hmmLength" : 174,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 7.2E-34,
+      "score" : 128.4,
+      "envelopeStart" : 68,
+      "envelopeEnd" : 241,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 69,
+        "end" : 238,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 5.4E-34,
+    "score" : 128.8,
+    "model-ac" : "PF01614"
+  }, {
+    "signature" : {
+      "accession" : "PS51078",
+      "name" : "ICLR_ED",
+      "description" : "IclR effector binding domain profile.",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PROSITE_PROFILES",
+        "version" : "2026_01"
+      },
+      "entry" : {
+        "accession" : "IPR014757",
+        "name" : "Tscrpt_reg_IclR_C",
+        "description" : "Transcription regulator IclR, C-terminal",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 62,
+      "end" : 246,
+      "representative" : true,
+      "score" : 39.497166,
+      "alignment" : "KALLIAHAYLASRATPALAQPLLDALSERTGESASLGKLLDDDAIIIARSTARRSLSIGLGIGSRLPAYCSAIGRVLLASLPPGEAERRVRAMPRQPLTPRTVYEVRPVLELIARCREQGFAGSDGELELGVRSMAVPVHDRSGSLVGAMSIAVRAERMsFAEFREAFLAALRKAGTTLGERLYP",
+      "location-fragments" : [ {
+        "start" : 62,
+        "end" : 246,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "PS51078"
+  }, {
+    "signature" : {
+      "accession" : "PTHR30136",
+      "name" : "HELIX-TURN-HELIX TRANSCRIPTIONAL REGULATOR, ICLR FAMILY",
+      "description" : null,
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PANTHER",
+        "version" : "19.0"
+      },
+      "entry" : {
+        "accession" : "IPR050707",
+        "name" : "HTH_MetabolicPath_Reg",
+        "description" : "HTH-type Transcriptional Regulators in Metabolic Pathways",
+        "type" : "FAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 242,
+      "representative" : true,
+      "hmmStart" : 16,
+      "hmmEnd" : 258,
+      "hmmLength" : 0,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "envelopeStart" : 1,
+      "envelopeEnd" : 245,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 242,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "accession" : "PTHR30136:SF34",
+    "name" : "TRANSCRIPTIONAL REGULATOR",
+    "evalue" : 4.1E-59,
+    "score" : 211.7,
+    "proteinClass" : null,
+    "graftPoint" : "PTN001248598",
+    "goXRefs" : [ ],
+    "model-ac" : "PTHR30136:SF34"
+  } ],
+  "xref" : [ {
+    "name" : "EMBOSS_001",
+    "id" : "EMBOSS_001"
+  } ]
+} ]
+}

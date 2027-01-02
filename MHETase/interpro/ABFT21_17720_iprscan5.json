@@ -1,0 +1,194 @@
+{
+ "interproscan-version": "5.78-109.0",
+"results": [ {
+  "sequence" : "MPQLAQPLLVALSERTRESASLGMLLGDDVVIVARAIARRSLSTGLAIGSRLPSYCSALGGVLLAAFEPLEARRRVDQMQRAALTPRTLWRSNDVVAEVARCREQGWSESDEELELGVRSMAIPVFDRAGDTVGAMSIAVQADRMTMADSVRPCCRRCVVRAMRWRPACRRIVRTRAGRSGAAAAGISVLRCKAS",
+  "md5" : "4d85601ec3898b8eae081a832f762e23",
+  "matches" : [ {
+    "signature" : {
+      "accession" : "PS51078",
+      "name" : "ICLR_ED",
+      "description" : "IclR effector binding domain profile.",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PROSITE_PROFILES",
+        "version" : "2026_01"
+      },
+      "entry" : {
+        "accession" : "IPR014757",
+        "name" : "Tscrpt_reg_IclR_C",
+        "description" : "Transcription regulator IclR, C-terminal",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 178,
+      "representative" : true,
+      "score" : 34.01429,
+      "alignment" : "--------------MPQLAQPLLVALSERTRESASLGMLLGDDVVIVARAIARRSLSTGLAIGSRLPSYCSALGGVLLAAFEPLEARRRVDQMQRAALTPRTLWRSNDVVAEVARCREQGWSESDEELELGVRSMAIPVFDRAGDTVGAMSIAVQADRMTMADsVRPCcrrcvvrAMRWRPACRRIVRTRAG",
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 178,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "PS51078"
+  }, {
+    "signature" : {
+      "accession" : "PTHR30136",
+      "name" : "HELIX-TURN-HELIX TRANSCRIPTIONAL REGULATOR, ICLR FAMILY",
+      "description" : null,
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PANTHER",
+        "version" : "19.0"
+      },
+      "entry" : {
+        "accession" : "IPR050707",
+        "name" : "HTH_MetabolicPath_Reg",
+        "description" : "HTH-type Transcriptional Regulators in Metabolic Pathways",
+        "type" : "FAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 2,
+      "end" : 149,
+      "representative" : true,
+      "hmmStart" : 94,
+      "hmmEnd" : 241,
+      "hmmLength" : 0,
+      "hmmBounds" : "INCOMPLETE",
+      "envelopeStart" : 1,
+      "envelopeEnd" : 159,
+      "location-fragments" : [ {
+        "start" : 2,
+        "end" : 149,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "accession" : "PTHR30136:SF34",
+    "name" : "TRANSCRIPTIONAL REGULATOR",
+    "evalue" : 1.2E-35,
+    "score" : 134.8,
+    "proteinClass" : null,
+    "graftPoint" : "PTN001248584",
+    "goXRefs" : [ ],
+    "model-ac" : "PTHR30136:SF34"
+  }, {
+    "signature" : {
+      "accession" : "PF01614",
+      "name" : "IclR_C",
+      "description" : "Bacterial transcriptional regulator IclR C-terminal",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.2"
+      },
+      "entry" : {
+        "accession" : "IPR014757",
+        "name" : "Tscrpt_reg_IclR_C",
+        "description" : "Transcription regulator IclR, C-terminal",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 3,
+      "end" : 149,
+      "representative" : false,
+      "hmmStart" : 11,
+      "hmmEnd" : 157,
+      "hmmLength" : 174,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 2.0E-29,
+      "score" : 113.9,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 161,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 3,
+        "end" : 149,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 1.7E-29,
+    "score" : 114.2,
+    "model-ac" : "PF01614"
+  }, {
+    "signature" : {
+      "accession" : "SSF55781",
+      "name" : "GAF domain-like",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 2,
+      "end" : 149,
+      "representative" : false,
+      "hmmLength" : 179,
+      "location-fragments" : [ {
+        "start" : 2,
+        "end" : 149,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 9.81E-37,
+    "model-ac" : "0049595"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.30.450.40",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : {
+        "accession" : "IPR029016",
+        "name" : "GAF-like_dom_sf",
+        "description" : "GAF-like domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 167,
+      "representative" : false,
+      "hmmStart" : 9,
+      "hmmEnd" : 156,
+      "hmmLength" : 181,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 3.9E-40,
+      "score" : 139.3,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 167,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 167,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 3.0E-40,
+    "score" : 139.7,
+    "model-ac" : "1tf1B00"
+  } ],
+  "xref" : [ {
+    "name" : "EMBOSS_001",
+    "id" : "EMBOSS_001"
+  } ]
+} ]
+}

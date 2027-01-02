@@ -1,0 +1,559 @@
+{
+ "interproscan-version": "5.78-109.0",
+"results": [ {
+  "sequence" : "MIELRHLRYFIAVAEELNFRRAAERVHVDQTPLSRTVRDLEEQLGVTLLVRAPRRLKLTPAGSKLLEHARMLFTRLERIKRVVRETDARYRAPLRVGVADGMAQLRLSECFAGWRALAPDIPLEIAEMPAAELSGALRREEVDIGFSFGLPDDDAIAQEMAWDYPLVALLPPDHELATREVVQTSELLSFPMIACRLDRLPGLRRQMDAVRQNYAARPVIAAEARTLVGYVIRVAAGLGVGVADAGHMATLRRTDVVVVPLAEDIRIKTYVLHKHRRDGLPQMLQRFLAYARTLHQP",
+  "md5" : "d7f0d82c9f7c7c10717a5782b7ae8e56",
+  "matches" : [ {
+    "signature" : {
+      "accession" : "PF00126",
+      "name" : "HTH_1",
+      "description" : "Bacterial regulatory helix-turn-helix protein, lysR family",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.2"
+      },
+      "entry" : {
+        "accession" : "IPR000847",
+        "name" : "LysR_HTH_N",
+        "description" : "LysR, HTH, N-terminal domain",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 4,
+      "end" : 62,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 59,
+      "hmmLength" : 60,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "evalue" : 6.5E-19,
+      "score" : 79.0,
+      "envelopeStart" : 4,
+      "envelopeEnd" : 63,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 4,
+        "end" : 62,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 2.7E-19,
+    "score" : 80.2,
+    "model-ac" : "PF00126"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.40.190.10",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 94,
+      "end" : 289,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 196,
+      "hmmLength" : 118,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 7.7E-28,
+      "score" : 99.1,
+      "envelopeStart" : 94,
+      "envelopeEnd" : 291,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 269,
+        "end" : 289,
+        "dc-status" : "N_TERMINAL_DISC"
+      }, {
+        "start" : 94,
+        "end" : 163,
+        "dc-status" : "C_TERMINAL_DISC"
+      } ]
+    } ],
+    "evalue" : 4.8E-28,
+    "score" : 99.8,
+    "model-ac" : "2h98A01"
+  }, {
+    "signature" : {
+      "accession" : "cd08414",
+      "name" : "PBP2_LTTR_aromatics_like",
+      "description" : "PBP2_LTTR_aromatics_like",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "CDD",
+        "version" : "3.21"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 94,
+      "end" : 291,
+      "representative" : false,
+      "sites" : [ {
+        "description" : "dimerization interface",
+        "numLocations" : 20,
+        "siteLocations" : [ {
+          "start" : 235,
+          "end" : 235,
+          "residue" : "A"
+        }, {
+          "start" : 112,
+          "end" : 112,
+          "residue" : "A"
+        }, {
+          "start" : 111,
+          "end" : 111,
+          "residue" : "F"
+        }, {
+          "start" : 206,
+          "end" : 206,
+          "residue" : "Q"
+        }, {
+          "start" : 125,
+          "end" : 125,
+          "residue" : "I"
+        }, {
+          "start" : 171,
+          "end" : 171,
+          "residue" : "P"
+        }, {
+          "start" : 225,
+          "end" : 225,
+          "residue" : "R"
+        }, {
+          "start" : 105,
+          "end" : 105,
+          "residue" : "L"
+        }, {
+          "start" : 115,
+          "end" : 115,
+          "residue" : "R"
+        }, {
+          "start" : 127,
+          "end" : 127,
+          "residue" : "E"
+        }, {
+          "start" : 108,
+          "end" : 108,
+          "residue" : "S"
+        }, {
+          "start" : 233,
+          "end" : 233,
+          "residue" : "R"
+        }, {
+          "start" : 98,
+          "end" : 98,
+          "residue" : "V"
+        }, {
+          "start" : 109,
+          "end" : 109,
+          "residue" : "E"
+        }, {
+          "start" : 123,
+          "end" : 123,
+          "residue" : "L"
+        }, {
+          "start" : 255,
+          "end" : 255,
+          "residue" : "D"
+        }, {
+          "start" : 226,
+          "end" : 226,
+          "residue" : "T"
+        }, {
+          "start" : 232,
+          "end" : 232,
+          "residue" : "I"
+        }, {
+          "start" : 236,
+          "end" : 236,
+          "residue" : "A"
+        }, {
+          "start" : 205,
+          "end" : 205,
+          "residue" : "R"
+        } ]
+      }, {
+        "description" : "substrate binding pocket",
+        "numLocations" : 5,
+        "siteLocations" : [ {
+          "start" : 99,
+          "end" : 99,
+          "residue" : "A"
+        }, {
+          "start" : 195,
+          "end" : 195,
+          "residue" : "C"
+        }, {
+          "start" : 148,
+          "end" : 148,
+          "residue" : "F"
+        }, {
+          "start" : 196,
+          "end" : 196,
+          "residue" : "R"
+        }, {
+          "start" : 203,
+          "end" : 203,
+          "residue" : "L"
+        } ]
+      } ],
+      "evalue" : 1.69914E-25,
+      "score" : 98.7335,
+      "location-fragments" : [ {
+        "start" : 94,
+        "end" : 291,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "cd08414"
+  }, {
+    "signature" : {
+      "accession" : "SSF46785",
+      "name" : "\"Winged helix\" DNA-binding domain",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : {
+        "accession" : "IPR036390",
+        "name" : "WH_DNA-bd_sf",
+        "description" : "Winged helix DNA-binding domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 3,
+      "end" : 87,
+      "representative" : false,
+      "hmmLength" : 89,
+      "location-fragments" : [ {
+        "start" : 3,
+        "end" : 87,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 5.58E-23,
+    "model-ac" : "0047461"
+  }, {
+    "signature" : {
+      "accession" : "PR00039",
+      "name" : "HTHLYSR",
+      "description" : "LysR bacterial regulatory protein HTH signature",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PRINTS",
+        "version" : "42.0"
+      },
+      "entry" : {
+        "accession" : "IPR000847",
+        "name" : "LysR_HTH_N",
+        "description" : "LysR, HTH, N-terminal domain",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 30,
+      "end" : 40,
+      "representative" : false,
+      "pvalue" : 0.00124,
+      "score" : 35.41,
+      "motifNumber" : 2,
+      "location-fragments" : [ {
+        "start" : 30,
+        "end" : 40,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 40,
+      "end" : 51,
+      "representative" : false,
+      "pvalue" : 6.5E-6,
+      "score" : 47.22,
+      "motifNumber" : 3,
+      "location-fragments" : [ {
+        "start" : 40,
+        "end" : 51,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 19,
+      "end" : 30,
+      "representative" : false,
+      "pvalue" : 1.8E-5,
+      "score" : 38.26,
+      "motifNumber" : 1,
+      "location-fragments" : [ {
+        "start" : 19,
+        "end" : 30,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 3.5E-7,
+    "graphscan" : "III",
+    "model-ac" : "PR00039"
+  }, {
+    "signature" : {
+      "accession" : "PF03466",
+      "name" : "LysR_substrate",
+      "description" : "LysR substrate binding domain",
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.2"
+      },
+      "entry" : {
+        "accession" : "IPR005119",
+        "name" : "LysR_subst-bd",
+        "description" : "LysR, substrate-binding",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 91,
+      "end" : 293,
+      "representative" : false,
+      "hmmStart" : 5,
+      "hmmEnd" : 206,
+      "hmmLength" : 209,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 1.6E-24,
+      "score" : 98.0,
+      "envelopeStart" : 87,
+      "envelopeEnd" : 296,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 91,
+        "end" : 293,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 1.6E-24,
+    "score" : 98.0,
+    "model-ac" : "PF03466"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:3.40.190.10",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 164,
+      "end" : 268,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 196,
+      "hmmLength" : 107,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 7.7E-28,
+      "score" : 99.1,
+      "envelopeStart" : 94,
+      "envelopeEnd" : 291,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 164,
+        "end" : 268,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 4.8E-28,
+    "score" : 99.8,
+    "model-ac" : "2h98A02"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:1.10.10.10",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : {
+        "accession" : "IPR036388",
+        "name" : "WH-like_DNA-bd_sf",
+        "description" : "Winged helix-like DNA-binding domain superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 90,
+      "representative" : true,
+      "hmmStart" : 2,
+      "hmmEnd" : 85,
+      "hmmLength" : 90,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 6.9E-27,
+      "score" : 95.1,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 90,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 90,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 3.4E-27,
+    "score" : 96.1,
+    "model-ac" : "3fxqB01"
+  }, {
+    "signature" : {
+      "accession" : "SSF53850",
+      "name" : "Periplasmic binding protein-like II",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 94,
+      "end" : 294,
+      "representative" : true,
+      "hmmLength" : 205,
+      "location-fragments" : [ {
+        "start" : 94,
+        "end" : 294,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 1.43E-27,
+    "model-ac" : "0047462"
+  }, {
+    "signature" : {
+      "accession" : "PS50931",
+      "name" : "HTH_LYSR",
+      "description" : "LysR-type HTH domain profile.",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PROSITE_PROFILES",
+        "version" : "2026_01"
+      },
+      "entry" : {
+        "accession" : "IPR000847",
+        "name" : "LysR_HTH_N",
+        "description" : "LysR, HTH, N-terminal domain",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 2,
+      "end" : 59,
+      "representative" : false,
+      "score" : 30.887566,
+      "alignment" : "IELRHLRYFIAVAEELNFRRAAERVHVDQTPLSRTVRDLEEQLGVTLLVRAPRRLKLT",
+      "location-fragments" : [ {
+        "start" : 2,
+        "end" : 59,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "PS50931"
+  }, {
+    "signature" : {
+      "accession" : "PTHR30346",
+      "name" : "TRANSCRIPTIONAL DUAL REGULATOR HCAR-RELATED",
+      "description" : null,
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PANTHER",
+        "version" : "19.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 293,
+      "representative" : true,
+      "hmmStart" : 1,
+      "hmmEnd" : 292,
+      "hmmLength" : 0,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "envelopeStart" : 1,
+      "envelopeEnd" : 296,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 293,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "accession" : "PTHR30346:SF0",
+    "name" : "HCA OPERON TRANSCRIPTIONAL ACTIVATOR HCAR",
+    "evalue" : 8.2E-62,
+    "score" : 221.1,
+    "proteinClass" : null,
+    "graftPoint" : "PTN002524522",
+    "goXRefs" : [ ],
+    "model-ac" : "PTHR30346:SF0"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:1.10.10.10:FF:000001",
+      "name" : null,
+      "description" : "LysR family transcriptional regulator",
+      "type" : "REGION",
+      "signatureLibraryRelease" : {
+        "library" : "FUNFAM",
+        "version" : "4.3.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 1,
+      "end" : 85,
+      "representative" : false,
+      "hmmStart" : 2,
+      "hmmEnd" : 81,
+      "hmmLength" : 84,
+      "hmmBounds" : "INCOMPLETE",
+      "evalue" : 6.8E-25,
+      "score" : 88.5,
+      "envelopeStart" : 1,
+      "envelopeEnd" : 85,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 1,
+        "end" : 85,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 3.7E-25,
+    "score" : 89.4,
+    "model-ac" : "1.10.10.10-FF-000001"
+  } ],
+  "xref" : [ {
+    "name" : "EMBOSS_001",
+    "id" : "EMBOSS_001"
+  } ]
+} ]
+}

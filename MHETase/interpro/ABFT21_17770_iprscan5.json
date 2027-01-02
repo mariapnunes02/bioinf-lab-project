@@ -1,0 +1,313 @@
+{
+ "interproscan-version": "5.78-109.0",
+"results": [ {
+  "sequence" : "MSATPRNTTAPPPALSYLLGHDGFIYATRHFASGMTVRPPAVLLLSADYKPFTLTLKNGHSVTTSAAIVAPRVERRLDAQEAALLSFNVMPSHESFHVFGTLQRAQVLPLDRHAFAPLDASLCALIDGSAGLSVAEAVFDAATQEAMRQLPPTAPPDTMALTCIRELEADPGISLETLAKRCGRSQQMMSRQFSAAVGISLRDYQTWLKQRSVLDLLPTGRSLTEVAHAAGFGDSPQFSRTFLRWYGLSPSNSRNAKFMRVVRRSRYNAGKDADGSTGSGAT",
+  "md5" : "3b65bb05958cdaafa8567967157c8c5a",
+  "matches" : [ {
+    "signature" : {
+      "accession" : "G3DSA:1.10.10.60",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 212,
+      "end" : 263,
+      "representative" : true,
+      "hmmStart" : 8,
+      "hmmEnd" : 48,
+      "hmmLength" : 65,
+      "hmmBounds" : "C_TERMINAL_COMPLETE",
+      "evalue" : 2.6E-9,
+      "score" : 38.4,
+      "envelopeStart" : 211,
+      "envelopeEnd" : 263,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 212,
+        "end" : 263,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 2.6E-13,
+    "score" : 51.3,
+    "model-ac" : "1bl0A02"
+  }, {
+    "signature" : {
+      "accession" : "PS01124",
+      "name" : "HTH_ARAC_FAMILY_2",
+      "description" : "Bacterial regulatory proteins, araC family DNA-binding domain profile.",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PROSITE_PROFILES",
+        "version" : "2026_01"
+      },
+      "entry" : {
+        "accession" : "IPR018060",
+        "name" : "HTH_AraC",
+        "description" : "AraC-like, DNA binding HTH domain",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 158,
+      "end" : 256,
+      "representative" : false,
+      "score" : 19.828199,
+      "alignment" : "TMALTCIRELEADPgISLETLAKRCGRSQQMMSRQFSAAVGISLRDYQTWLKQRSVLDLLPTGR-SLTEVAHAAGFGDSPQFSRTFLRWYGLSPSNSRNA",
+      "location-fragments" : [ {
+        "start" : 158,
+        "end" : 256,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "model-ac" : "PS01124"
+  }, {
+    "signature" : {
+      "accession" : "SSF46689",
+      "name" : "Homeodomain-like",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "SUPERFAMILY",
+        "version" : "1.75"
+      },
+      "entry" : {
+        "accession" : "IPR009057",
+        "name" : "Homeodomain-like_sf",
+        "description" : "Homeodomain-like superfamily",
+        "type" : "HOMOLOGOUS_SUPERFAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 211,
+      "end" : 256,
+      "representative" : false,
+      "hmmLength" : 65,
+      "location-fragments" : [ {
+        "start" : 211,
+        "end" : 256,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 1.12E-8,
+    "model-ac" : "0046275"
+  }, {
+    "signature" : {
+      "accession" : "G3DSA:1.10.10.60",
+      "name" : "",
+      "description" : null,
+      "type" : "HOMOLOGOUS_SUPERFAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "GENE3D",
+        "version" : "4.3.0"
+      },
+      "entry" : null
+    },
+    "locations" : [ {
+      "start" : 160,
+      "end" : 211,
+      "representative" : true,
+      "hmmStart" : 14,
+      "hmmEnd" : 58,
+      "hmmLength" : 62,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "evalue" : 2.4E-7,
+      "score" : 32.7,
+      "envelopeStart" : 160,
+      "envelopeEnd" : 212,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 160,
+        "end" : 211,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 5.6E-17,
+    "score" : 63.5,
+    "model-ac" : "1u8bA02"
+  }, {
+    "signature" : {
+      "accession" : "PF12833",
+      "name" : "HTH_18",
+      "description" : "Helix-turn-helix domain",
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "PFAM",
+        "version" : "38.2"
+      },
+      "entry" : {
+        "accession" : "IPR018060",
+        "name" : "HTH_AraC",
+        "description" : "AraC-like, DNA binding HTH domain",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 178,
+      "end" : 255,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 79,
+      "hmmLength" : 80,
+      "hmmBounds" : "N_TERMINAL_COMPLETE",
+      "evalue" : 1.1E-12,
+      "score" : 59.4,
+      "envelopeStart" : 178,
+      "envelopeEnd" : 256,
+      "postProcessed" : true,
+      "location-fragments" : [ {
+        "start" : 178,
+        "end" : 255,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 2.9E-13,
+    "score" : 61.2,
+    "model-ac" : "PF12833"
+  }, {
+    "signature" : {
+      "accession" : "PTHR46796",
+      "name" : "HTH-TYPE TRANSCRIPTIONAL ACTIVATOR RHAS-RELATED",
+      "description" : null,
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PANTHER",
+        "version" : "19.0"
+      },
+      "entry" : {
+        "accession" : "IPR050204",
+        "name" : "AraC_XylS_family_regulators",
+        "description" : "AraC/XylS family transcriptional regulators",
+        "type" : "FAMILY",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 121,
+      "end" : 255,
+      "representative" : true,
+      "hmmStart" : 140,
+      "hmmEnd" : 279,
+      "hmmLength" : 0,
+      "hmmBounds" : "INCOMPLETE",
+      "envelopeStart" : 8,
+      "envelopeEnd" : 266,
+      "location-fragments" : [ {
+        "start" : 121,
+        "end" : 255,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "accession" : "PTHR46796",
+    "name" : "HTH-TYPE TRANSCRIPTIONAL ACTIVATOR RHAS-RELATED",
+    "evalue" : 3.4E-14,
+    "score" : 64.8,
+    "proteinClass" : null,
+    "graftPoint" : "PTN000111405",
+    "goXRefs" : [ ],
+    "model-ac" : "PTHR46796"
+  }, {
+    "signature" : {
+      "accession" : "PR00032",
+      "name" : "HTHARAC",
+      "description" : "AraC bacterial regulatory protein HTH signature",
+      "type" : "FAMILY",
+      "signatureLibraryRelease" : {
+        "library" : "PRINTS",
+        "version" : "42.0"
+      },
+      "entry" : {
+        "accession" : "IPR020449",
+        "name" : "Tscrpt_reg_AraC-type_HTH",
+        "description" : "Transcription regulator HTH, AraC- type, HTH domain",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 223,
+      "end" : 238,
+      "representative" : false,
+      "pvalue" : 1.7E-5,
+      "score" : 28.89,
+      "motifNumber" : 1,
+      "location-fragments" : [ {
+        "start" : 223,
+        "end" : 238,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    }, {
+      "start" : 238,
+      "end" : 254,
+      "representative" : false,
+      "pvalue" : 1.55E-6,
+      "score" : 36.48,
+      "motifNumber" : 2,
+      "location-fragments" : [ {
+        "start" : 238,
+        "end" : 254,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 6.7E-5,
+    "graphscan" : "iI",
+    "model-ac" : "PR00032"
+  }, {
+    "signature" : {
+      "accession" : "SM00342",
+      "name" : "aracneu4",
+      "description" : null,
+      "type" : "DOMAIN",
+      "signatureLibraryRelease" : {
+        "library" : "SMART",
+        "version" : "9.0"
+      },
+      "entry" : {
+        "accession" : "IPR018060",
+        "name" : "HTH_AraC",
+        "description" : "AraC-like, DNA binding HTH domain",
+        "type" : "DOMAIN",
+        "goXRefs" : [ ],
+        "pathwayXRefs" : [ ]
+      }
+    },
+    "locations" : [ {
+      "start" : 172,
+      "end" : 254,
+      "representative" : false,
+      "hmmStart" : 1,
+      "hmmEnd" : 84,
+      "hmmLength" : 84,
+      "hmmBounds" : "COMPLETE",
+      "evalue" : 9.0E-15,
+      "score" : 65.1,
+      "location-fragments" : [ {
+        "start" : 172,
+        "end" : 254,
+        "dc-status" : "CONTINUOUS"
+      } ]
+    } ],
+    "evalue" : 9.0E-15,
+    "score" : 65.1,
+    "model-ac" : "SM00342"
+  } ],
+  "xref" : [ {
+    "name" : "EMBOSS_001",
+    "id" : "EMBOSS_001"
+  } ]
+} ]
+}
