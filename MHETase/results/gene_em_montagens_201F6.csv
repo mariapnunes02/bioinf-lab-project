@@ -1,0 +1,5 @@
+Nucleotide Accession,Start,Stop,Strand,Strain,Assembly,titulo
+NZ_CP166677.1,3939813.0,3941624.0,-,201-F6,GCF_056715965.1,"Pseudideonella sakaiensis strain 201-F6 chromosome, complete genome"
+BBYR02000001.1,30093.0,31904.0,+,201-F6,GCA_001293525.2,"Pseudideonella sakaiensis strain 201-F6 DNA, contig1, whole genome sequence"
+JBFBPI010000104.1,1460.0,3271.0,-,201-F6,GCA_043357095.1,(título não obtido)
+CP166677.1,3939813.0,3941624.0,-,201-F6,GCA_056715965.1,"Pseudideonella sakaiensis strain 201-F6 chromosome, complete genome"
