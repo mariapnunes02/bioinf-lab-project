@@ -1,0 +1,38 @@
+[
+ {
+  "AssemblyAccession": "GCF_056715965.1",
+  "AssemblyName": "ASM5671596v1",
+  "AssemblyStatus": "Complete Genome",
+  "Organism": "Pseudideonella sakaiensis (b-proteobacteria)"
+ },
+ {
+  "AssemblyAccession": "GCF_048320135.1",
+  "AssemblyName": "ASM4832013v1",
+  "AssemblyStatus": "Complete Genome",
+  "Organism": "Pseudideonella sakaiensis (b-proteobacteria)"
+ },
+ {
+  "AssemblyAccession": "GCF_001293525.2",
+  "AssemblyName": "ASM1293525v2",
+  "AssemblyStatus": "Contig",
+  "Organism": "Pseudideonella sakaiensis (b-proteobacteria)"
+ },
+ {
+  "AssemblyAccession": "GCF_055361595.1",
+  "AssemblyName": "ASM5536159v1",
+  "AssemblyStatus": "Contig",
+  "Organism": "Pseudideonella sakaiensis (b-proteobacteria)"
+ },
+ {
+  "AssemblyAccession": "GCF_043357095.1",
+  "AssemblyName": "ASM4335709v1",
+  "AssemblyStatus": "Scaffold",
+  "Organism": "Pseudideonella sakaiensis (b-proteobacteria)"
+ },
+ {
+  "AssemblyAccession": "GCF_001293525.1",
+  "AssemblyName": "ASM129352v1",
+  "AssemblyStatus": "Contig",
+  "Organism": "Pseudideonella sakaiensis (b-proteobacteria)"
+ }
+]

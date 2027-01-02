@@ -1,0 +1,44 @@
+[
+ {
+  "AssemblyAccession": "GCF_056715965.1",
+  "AssemblyName": "ASM5671596v1",
+  "AssemblyStatus": "Complete Genome",
+  "WGS": "",
+  "estirpe": ""
+ },
+ {
+  "AssemblyAccession": "GCF_048320135.1",
+  "AssemblyName": "ASM4832013v1",
+  "AssemblyStatus": "Complete Genome",
+  "WGS": "",
+  "estirpe": ""
+ },
+ {
+  "AssemblyAccession": "GCF_001293525.2",
+  "AssemblyName": "ASM1293525v2",
+  "AssemblyStatus": "Contig",
+  "WGS": "BBYR02",
+  "estirpe": "NBRC:110686; 201-F6"
+ },
+ {
+  "AssemblyAccession": "GCF_055361595.1",
+  "AssemblyName": "ASM5536159v1",
+  "AssemblyStatus": "Contig",
+  "WGS": "JBSXQH01",
+  "estirpe": "DSM:112585; DSM 112585"
+ },
+ {
+  "AssemblyAccession": "GCF_043357095.1",
+  "AssemblyName": "ASM4335709v1",
+  "AssemblyStatus": "Scaffold",
+  "WGS": "JBFBPI01",
+  "estirpe": "201-F6"
+ },
+ {
+  "AssemblyAccession": "GCF_001293525.1",
+  "AssemblyName": "ASM129352v1",
+  "AssemblyStatus": "Contig",
+  "WGS": "BBYR01",
+  "estirpe": "201-F6"
+ }
+]

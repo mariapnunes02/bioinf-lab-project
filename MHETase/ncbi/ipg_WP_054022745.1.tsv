@@ -1,0 +1,10 @@
+Id	Source	Nucleotide Accession	Start	Stop	Strand	Protein	Protein Name	Organism	Strain	Assembly
+86986523	RefSeq	NZ_CP166677.1	3939813	3941624	-	WP_054022745.1	mono(2-hydroxyethyl) terephthalate hydrolase	Pseudideonella sakaiensis	201-F6	GCF_056715965.1
+86986523	RefSeq	NZ_JBSXQH010000001.1	4483260	4485071	-	WP_054022745.1	mono(2-hydroxyethyl) terephthalate hydrolase	Pseudideonella sakaiensis	DSM 112585	GCF_055361595.1
+86986523	Swiss-Prot	N/A				A0A0K8P8E7.1	Mono(2-hydroxyethyl) terephthalate hydrolase	Pseudideonella sakaiensis		
+86986523	INSDC	BBYR02000001.1	30093	31904	+	GMY39902.1	Chlorogenate esterase	Pseudideonella sakaiensis	201-F6	GCA_001293525.2
+86986523	INSDC	JBFBPI010000104.1	1460	3271	-	MFG5411239.1	mono(2-hydroxyethyl) terephthalate hydrolase	Pseudideonella sakaiensis	201-F6	GCA_043357095.1
+86986523	INSDC	JBSXQH010000001.1	4483260	4485071	-	MHF3933084.1	mono(2-hydroxyethyl) terephthalate hydrolase	Pseudideonella sakaiensis	DSM 112585	GCA_055361595.1
+86986523	INSDC	OR020854.1	7	1818	+	WLY76726.1	monohydroxyethyl terephthalate hydrolase	synthetic construct		
+86986523	INSDC	CP166677.1	3939813	3941624	-	YDX79707.1	mono(2-hydroxyethyl) terephthalate hydrolase	Pseudideonella sakaiensis	201-F6	GCA_056715965.1
+86986523	PAT	N/A				WIS30517.1	Sequence 55 from patent US 11365224	Unknown		
