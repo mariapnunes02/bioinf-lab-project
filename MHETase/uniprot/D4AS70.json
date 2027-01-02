@@ -1,0 +1,997 @@
+{
+ "entryType": "UniProtKB reviewed (Swiss-Prot)",
+ "primaryAccession": "D4AS70",
+ "uniProtkbId": "FAE1_TRIM1",
+ "entryAudit": {
+  "firstPublicDate": "2015-12-09",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "2010-05-18",
+  "entryVersion": 53,
+  "sequenceVersion": 1
+ },
+ "annotationScore": 3.0,
+ "organism": {
+  "scientificName": "Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371)",
+  "commonName": "Arthroderma benhamiae",
+  "taxonId": 663331,
+  "lineage": [
+   "Eukaryota",
+   "Fungi",
+   "Dikarya",
+   "Ascomycota",
+   "Pezizomycotina",
+   "Eurotiomycetes",
+   "Eurotiomycetidae",
+   "Onygenales",
+   "Arthrodermataceae",
+   "Trichophyton"
+  ]
+ },
+ "proteinExistence": "1: Evidence at protein level",
+ "proteinDescription": {
+  "recommendedName": {
+   "fullName": {
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000305"
+     }
+    ],
+    "value": "Probable feruloyl esterase ARB_07085"
+   },
+   "ecNumbers": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000250",
+       "source": "UniProtKB",
+       "id": "Q8WZI8"
+      }
+     ],
+     "value": "3.1.1.73"
+    }
+   ]
+  },
+  "flag": "Precursor"
+ },
+ "genes": [
+  {
+   "orfNames": [
+    {
+     "value": "ARB_07085"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000250",
+       "source": "UniProtKB",
+       "id": "Q8WZI8"
+      }
+     ],
+     "value": "Hydrolyzes the feruloyl-arabinose ester bond in arabinoxylans as well as the feruloyl-galactose and feruloyl-arabinose ester bonds"
+    }
+   ],
+   "commentType": "FUNCTION"
+  },
+  {
+   "commentType": "CATALYTIC ACTIVITY",
+   "reaction": {
+    "name": "feruloyl-polysaccharide + H2O = ferulate + polysaccharide.",
+    "ecNumber": "3.1.1.73",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000250",
+      "source": "UniProtKB",
+      "id": "Q8WZI8"
+     }
+    ]
+   }
+  },
+  {
+   "commentType": "SUBCELLULAR LOCATION",
+   "subcellularLocations": [
+    {
+     "location": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000269",
+        "source": "PubMed",
+        "id": "21247460"
+       },
+       {
+        "evidenceCode": "ECO:0000269",
+        "source": "PubMed",
+        "id": "21919205"
+       }
+      ],
+      "value": "Secreted",
+      "id": "SL-0243"
+     }
+    }
+   ]
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000305"
+      }
+     ],
+     "value": "Belongs to the tannase family"
+    }
+   ],
+   "commentType": "SIMILARITY"
+  }
+ ],
+ "features": [
+  {
+   "type": "Signal",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 22,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255"
+    }
+   ]
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 23,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 537,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Probable feruloyl esterase ARB_07085",
+   "featureId": "PRO_5001370734"
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 197,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 197,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Acyl-ester intermediate",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 419,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 419,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Charge relay system",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 458,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 458,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Charge relay system",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 264,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 264,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 267,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 267,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 269,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 269,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 271,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 271,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 273,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 273,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Glycosylation",
+   "location": {
+    "start": {
+     "value": 67,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 67,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "N-linked (GlcNAc...) asparagine",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00498"
+    }
+   ],
+   "featureId": ""
+  },
+  {
+   "type": "Glycosylation",
+   "location": {
+    "start": {
+     "value": 76,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 76,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "N-linked (GlcNAc...) asparagine",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00498"
+    }
+   ],
+   "featureId": ""
+  },
+  {
+   "type": "Glycosylation",
+   "location": {
+    "start": {
+     "value": 189,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 189,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "N-linked (GlcNAc...) asparagine",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00498"
+    }
+   ],
+   "featureId": ""
+  },
+  {
+   "type": "Glycosylation",
+   "location": {
+    "start": {
+     "value": 339,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 339,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "N-linked (GlcNAc...) asparagine",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU00498"
+    }
+   ],
+   "featureId": ""
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 196,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 459,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 263,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 280,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 508,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 529,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  {
+   "id": "KW-0106",
+   "category": "Ligand",
+   "name": "Calcium"
+  },
+  {
+   "id": "KW-0119",
+   "category": "Biological process",
+   "name": "Carbohydrate metabolism"
+  },
+  {
+   "id": "KW-1015",
+   "category": "PTM",
+   "name": "Disulfide bond"
+  },
+  {
+   "id": "KW-0325",
+   "category": "PTM",
+   "name": "Glycoprotein"
+  },
+  {
+   "id": "KW-0378",
+   "category": "Molecular function",
+   "name": "Hydrolase"
+  },
+  {
+   "id": "KW-0479",
+   "category": "Ligand",
+   "name": "Metal-binding"
+  },
+  {
+   "id": "KW-0624",
+   "category": "Biological process",
+   "name": "Polysaccharide degradation"
+  },
+  {
+   "id": "KW-1185",
+   "category": "Technical term",
+   "name": "Reference proteome"
+  },
+  {
+   "id": "KW-0964",
+   "category": "Cellular component",
+   "name": "Secreted"
+  },
+  {
+   "id": "KW-0719",
+   "category": "Molecular function",
+   "name": "Serine esterase"
+  },
+  {
+   "id": "KW-0732",
+   "category": "Domain",
+   "name": "Signal"
+  },
+  {
+   "id": "KW-0858",
+   "category": "Biological process",
+   "name": "Xylan degradation"
+  }
+ ],
+ "references": [
+  {
+   "referenceNumber": 1,
+   "citation": {
+    "id": "21247460",
+    "citationType": "journal article",
+    "authors": [
+     "Burmester A.",
+     "Shelest E.",
+     "Gloeckner G.",
+     "Heddergott C.",
+     "Schindler S.",
+     "Staib P.",
+     "Heidel A.",
+     "Felder M.",
+     "Petzold A.",
+     "Szafranski K.",
+     "Feuermann M.",
+     "Pedruzzi I.",
+     "Priebe S.",
+     "Groth M.",
+     "Winkler R.",
+     "Li W.",
+     "Kniemeyer O.",
+     "Schroeckh V.",
+     "Hertweck C.",
+     "Hube B.",
+     "White T.C.",
+     "Platzer M.",
+     "Guthke R.",
+     "Heitman J.",
+     "Woestemeyer J.",
+     "Zipfel P.F.",
+     "Monod M.",
+     "Brakhage A.A."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "21247460"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1186/gb-2011-12-1-r7"
+     }
+    ],
+    "title": "Comparative and functional genomics provide insights into the pathogenicity of dermatophytic fungi.",
+    "publicationDate": "2011",
+    "journal": "Genome Biol.",
+    "firstPage": "R7.1",
+    "lastPage": "R7.16",
+    "volume": "12"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]",
+    "IDENTIFICATION BY MASS SPECTROMETRY",
+    "SUBCELLULAR LOCATION"
+   ],
+   "referenceComments": [
+    {
+     "value": "ATCC MYA-4681 / CBS 112371",
+     "type": "STRAIN"
+    }
+   ]
+  },
+  {
+   "referenceNumber": 2,
+   "citation": {
+    "id": "21919205",
+    "citationType": "journal article",
+    "authors": [
+     "Sriranganadane D.",
+     "Waridel P.",
+     "Salamin K.",
+     "Feuermann M.",
+     "Mignon B.",
+     "Staib P.",
+     "Neuhaus J.M.",
+     "Quadroni M.",
+     "Monod M."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "21919205"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1002/pmic.201100234"
+     }
+    ],
+    "title": "Identification of novel secreted proteases during extracellular proteolysis by dermatophytes at acidic pH.",
+    "publicationDate": "2011",
+    "journal": "Proteomics",
+    "firstPage": "4422",
+    "lastPage": "4433",
+    "volume": "11"
+   },
+   "referencePositions": [
+    "IDENTIFICATION BY MASS SPECTROMETRY",
+    "SUBCELLULAR LOCATION"
+   ]
+  }
+ ],
+ "uniProtKBCrossReferences": [
+  {
+   "database": "EMBL",
+   "id": "ABSU01000007",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "EFE34134.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "RefSeq",
+   "id": "XP_003014523.1",
+   "properties": [
+    {
+     "key": "NucleotideSequenceId",
+     "value": "XM_003014477.1"
+    }
+   ]
+  },
+  {
+   "database": "AlphaFoldDB",
+   "id": "D4AS70",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SMR",
+   "id": "D4AS70",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "ESTHER",
+   "id": "artbc-fae1",
+   "properties": [
+    {
+     "key": "FamilyName",
+     "value": "Tannase"
+    }
+   ]
+  },
+  {
+   "database": "GlyCosmos",
+   "id": "D4AS70",
+   "properties": [
+    {
+     "key": "glycosylation",
+     "value": "4 sites, No reported glycans"
+    }
+   ]
+  },
+  {
+   "database": "GeneID",
+   "id": "9520575",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "KEGG",
+   "id": "abe:ARB_07085",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "eggNOG",
+   "id": "ENOG502SH94",
+   "properties": [
+    {
+     "key": "ToxonomicScope",
+     "value": "Eukaryota"
+    }
+   ]
+  },
+  {
+   "database": "HOGENOM",
+   "id": "CLU_014819_3_2_1",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OMA",
+   "id": "AAFNTRC",
+   "properties": [
+    {
+     "key": "Fingerprint",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OrthoDB",
+   "id": "3039123at2759",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Proteomes",
+   "id": "UP000008866",
+   "properties": [
+    {
+     "key": "Component",
+     "value": "Unassembled WGS sequence"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005576",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:extracellular region"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "EXP:UniProtKB"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "21247460"
+    },
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "21919205"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0030600",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:feruloyl esterase activity"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "ISS:UniProtKB"
+    }
+   ]
+  },
+  {
+   "database": "Gene3D",
+   "id": "3.40.50.1820",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "alpha/beta hydrolase"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR029058",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "AB_hydrolase_fold"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR011118",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Tannase/feruloyl_esterase"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR33938:SF8",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "CARBOXYLIC ESTER HYDROLASE"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR33938",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "FERULOYL ESTERASE B-RELATED"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Pfam",
+   "id": "PF07519",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Tannase"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "SUPFAM",
+   "id": "SSF53474",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "alpha/beta-Hydrolases"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "sequence": {
+  "value": "MVTLPLLLSILPLAAVFSSAASLQVRENHDCASIQPPQVPGAEILSVIGVQRRVEVAPFPPSPSKPNTTIDICSVNVTLSHMGVNDKVVVSVWLPLPDKWNGRFQATGGGGWAAGTFDLLMGPAALEGYSTAGTDAGVTVDPGSADKWALKEDGTVNYDLLENFASRSIHDMAIVGKAVTESYYKKPANYSYFYGCSNGGRQGMVEAQKYPDDFDGILAGAPAIYWPQFLTSTEWPQVVMQSEKVFPSQCVFEAFRKAGIAACDKLDGVEDGVVSNLDGCEFNPFALVGKKVKCGEESTTITLAQAWVAKKIYDGPKSTAKHALWDVLPVGASYVGLANSTIENGVPKIAPFVIGSSWIRSFLKKDVNFDLSTITYADMPKLFQQSIDEFDKIAGGSNPDLSALKKSGTKLLSWHGLADELIHPQGSIKYRQAVEHRMGGGSEVDNYYRLFLAPGVTHCGIGVNDGAAPIDTLKVLVRWVEKGEAPETMPATATDASGTTTLFTRNLCRYPLVPRYKGGDKNSADSFECAKDFGSHH",
+  "length": 537,
+  "molWeight": 57777,
+  "crc64": "C70406061EAE9AFC",
+  "md5": "E4C6F8158CCAC0A7FB6BDC684C2BE647"
+ },
+ "extraAttributes": {
+  "countByCommentType": {
+   "FUNCTION": 1,
+   "CATALYTIC ACTIVITY": 1,
+   "SUBCELLULAR LOCATION": 1,
+   "SIMILARITY": 1
+  },
+  "countByFeatureType": {
+   "Signal": 1,
+   "Chain": 1,
+   "Active site": 3,
+   "Binding site": 5,
+   "Glycosylation": 4,
+   "Disulfide bond": 3
+  },
+  "uniParcId": "UPI0001CB4B58"
+ }
+}

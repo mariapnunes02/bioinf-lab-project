@@ -1,0 +1,1034 @@
+{
+ "entryType": "UniProtKB reviewed (Swiss-Prot)",
+ "primaryAccession": "P78581",
+ "secondaryAccessions": [
+  "Q2TYX1"
+ ],
+ "uniProtkbId": "TAN_ASPOR",
+ "entryAudit": {
+  "firstPublicDate": "2002-06-06",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "1997-05-01",
+  "entryVersion": 110,
+  "sequenceVersion": 1
+ },
+ "annotationScore": 5.0,
+ "organism": {
+  "scientificName": "Aspergillus oryzae (strain ATCC 42149 / RIB 40)",
+  "commonName": "Yellow koji mold",
+  "taxonId": 510516,
+  "lineage": [
+   "Eukaryota",
+   "Fungi",
+   "Dikarya",
+   "Ascomycota",
+   "Pezizomycotina",
+   "Eurotiomycetes",
+   "Eurotiomycetidae",
+   "Eurotiales",
+   "Aspergillaceae",
+   "Aspergillus",
+   "Aspergillus subgen. Circumdati"
+  ]
+ },
+ "proteinExistence": "1: Evidence at protein level",
+ "proteinDescription": {
+  "recommendedName": {
+   "fullName": {
+    "value": "Tannase"
+   },
+   "ecNumbers": [
+    {
+     "value": "3.1.1.20"
+    }
+   ]
+  },
+  "contains": [
+   {
+    "recommendedName": {
+     "fullName": {
+      "value": "Tannase 33 kDa subunit"
+     }
+    }
+   },
+   {
+    "recommendedName": {
+     "fullName": {
+      "value": "Tannase 30 kDa subunit"
+     }
+    }
+   }
+  ],
+  "flag": "Precursor"
+ },
+ "genes": [
+  {
+   "orfNames": [
+    {
+     "value": "AO090103000074"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  {
+   "texts": [
+    {
+     "value": "Hydrolyzes ester bonds of tannic acid to produce gallic acid and glucose"
+    }
+   ],
+   "commentType": "FUNCTION"
+  },
+  {
+   "commentType": "CATALYTIC ACTIVITY",
+   "reaction": {
+    "name": "digallate + H2O = 2 3,4,5-trihydroxybenzoate + H(+)",
+    "reactionCrossReferences": [
+     {
+      "database": "Rhea",
+      "id": "RHEA:16365"
+     },
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:15377"
+     },
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:15378"
+     },
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:16918"
+     },
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:17866"
+     }
+    ],
+    "ecNumber": "3.1.1.20"
+   }
+  },
+  {
+   "texts": [
+    {
+     "value": "Heterooctamer of 4 33 kDa and 4 30 kDa subunits linked by disulfide bond(s)"
+    }
+   ],
+   "commentType": "SUBUNIT"
+  },
+  {
+   "texts": [
+    {
+     "value": "The protein is glycosylated to a carbohydrate content of 22.7%"
+    }
+   ],
+   "commentType": "PTM"
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "8917102"
+      }
+     ],
+     "value": "The N-terminus of the 30 kDa subunit is blocked"
+    }
+   ],
+   "commentType": "PTM"
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000305"
+      }
+     ],
+     "value": "Belongs to the tannase family"
+    }
+   ],
+   "commentType": "SIMILARITY"
+  }
+ ],
+ "features": [
+  {
+   "type": "Signal",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 18,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "8917102"
+    }
+   ]
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 19,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 316,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Tannase 33 kDa subunit",
+   "featureId": "PRO_0000033587"
+  },
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 317,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 588,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Tannase 30 kDa subunit",
+   "featureId": "PRO_0000033588"
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 195,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 195,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Acyl-ester intermediate",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 455,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 455,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Charge relay system",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Active site",
+   "location": {
+    "start": {
+     "value": 501,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 501,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Charge relay system",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 262,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 262,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 265,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 265,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 269,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 269,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 271,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 271,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29108"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ],
+   "ligand": {
+    "name": "Ca(2+)",
+    "id": "ChEBI:CHEBI:29108"
+   }
+  },
+  {
+   "type": "Site",
+   "location": {
+    "start": {
+     "value": 316,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 317,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Cleavage"
+  },
+  {
+   "type": "Modified residue",
+   "location": {
+    "start": {
+     "value": 317,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 317,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Pyrrolidone carboxylic acid",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "8917102"
+    }
+   ]
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 25,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 71,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 194,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 502,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  },
+  {
+   "type": "Disulfide bond",
+   "location": {
+    "start": {
+     "value": 261,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 278,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000250",
+     "source": "UniProtKB",
+     "id": "Q2UP89"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  {
+   "id": "KW-0106",
+   "category": "Ligand",
+   "name": "Calcium"
+  },
+  {
+   "id": "KW-0165",
+   "category": "PTM",
+   "name": "Cleavage on pair of basic residues"
+  },
+  {
+   "id": "KW-0903",
+   "category": "Technical term",
+   "name": "Direct protein sequencing"
+  },
+  {
+   "id": "KW-1015",
+   "category": "PTM",
+   "name": "Disulfide bond"
+  },
+  {
+   "id": "KW-0325",
+   "category": "PTM",
+   "name": "Glycoprotein"
+  },
+  {
+   "id": "KW-0378",
+   "category": "Molecular function",
+   "name": "Hydrolase"
+  },
+  {
+   "id": "KW-0479",
+   "category": "Ligand",
+   "name": "Metal-binding"
+  },
+  {
+   "id": "KW-0873",
+   "category": "PTM",
+   "name": "Pyrrolidone carboxylic acid"
+  },
+  {
+   "id": "KW-1185",
+   "category": "Technical term",
+   "name": "Reference proteome"
+  },
+  {
+   "id": "KW-0719",
+   "category": "Molecular function",
+   "name": "Serine esterase"
+  },
+  {
+   "id": "KW-0732",
+   "category": "Domain",
+   "name": "Signal"
+  }
+ ],
+ "references": [
+  {
+   "referenceNumber": 1,
+   "citation": {
+    "id": "8917102",
+    "citationType": "journal article",
+    "authors": [
+     "Hatamoto O.",
+     "Watarai T.",
+     "Kikuchi M.",
+     "Mizusawa K.",
+     "Sekine H."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "8917102"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1016/0378-1119(96)00153-9"
+     }
+    ],
+    "title": "Cloning and sequencing of the gene encoding tannase and a structural study of the tannase subunit from Aspergillus oryzae.",
+    "publicationDate": "1996",
+    "journal": "Gene",
+    "firstPage": "215",
+    "lastPage": "221",
+    "volume": "175"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [GENOMIC DNA]",
+    "PROTEIN SEQUENCE OF 19-43; 159-166; 317-327; 424-426 AND 456-471",
+    "PYROGLUTAMATE FORMATION AT GLN-317"
+   ],
+   "referenceComments": [
+    {
+     "value": "TH",
+     "type": "STRAIN"
+    }
+   ]
+  },
+  {
+   "referenceNumber": 2,
+   "citation": {
+    "id": "16372010",
+    "citationType": "journal article",
+    "authors": [
+     "Machida M.",
+     "Asai K.",
+     "Sano M.",
+     "Tanaka T.",
+     "Kumagai T.",
+     "Terai G.",
+     "Kusumoto K.",
+     "Arima T.",
+     "Akita O.",
+     "Kashiwagi Y.",
+     "Abe K.",
+     "Gomi K.",
+     "Horiuchi H.",
+     "Kitamoto K.",
+     "Kobayashi T.",
+     "Takeuchi M.",
+     "Denning D.W.",
+     "Galagan J.E.",
+     "Nierman W.C.",
+     "Yu J.",
+     "Archer D.B.",
+     "Bennett J.W.",
+     "Bhatnagar D.",
+     "Cleveland T.E.",
+     "Fedorova N.D.",
+     "Gotoh O.",
+     "Horikawa H.",
+     "Hosoyama A.",
+     "Ichinomiya M.",
+     "Igarashi R.",
+     "Iwashita K.",
+     "Juvvadi P.R.",
+     "Kato M.",
+     "Kato Y.",
+     "Kin T.",
+     "Kokubun A.",
+     "Maeda H.",
+     "Maeyama N.",
+     "Maruyama J.",
+     "Nagasaki H.",
+     "Nakajima T.",
+     "Oda K.",
+     "Okada K.",
+     "Paulsen I.",
+     "Sakamoto K.",
+     "Sawano T.",
+     "Takahashi M.",
+     "Takase K.",
+     "Terabayashi Y.",
+     "Wortman J.R.",
+     "Yamada O.",
+     "Yamagata Y.",
+     "Anazawa H.",
+     "Hata Y.",
+     "Koide Y.",
+     "Komori T.",
+     "Koyama Y.",
+     "Minetoki T.",
+     "Suharnan S.",
+     "Tanaka A.",
+     "Isono K.",
+     "Kuhara S.",
+     "Ogasawara N.",
+     "Kikuchi H."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "16372010"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1038/nature04300"
+     }
+    ],
+    "title": "Genome sequencing and analysis of Aspergillus oryzae.",
+    "publicationDate": "2005",
+    "journal": "Nature",
+    "firstPage": "1157",
+    "lastPage": "1161",
+    "volume": "438"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+   ],
+   "referenceComments": [
+    {
+     "value": "ATCC 42149 / RIB 40",
+     "type": "STRAIN"
+    }
+   ]
+  }
+ ],
+ "uniProtKBCrossReferences": [
+  {
+   "database": "EMBL",
+   "id": "D63338",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "BAA09656.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "EMBL",
+   "id": "BA000056",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "BAE65552.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "PIR",
+   "id": "JC5087",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "JC5087"
+    }
+   ]
+  },
+  {
+   "database": "RefSeq",
+   "id": "XP_001826685.1",
+   "properties": [
+    {
+     "key": "NucleotideSequenceId",
+     "value": "XM_001826633.1"
+    }
+   ]
+  },
+  {
+   "database": "AlphaFoldDB",
+   "id": "P78581",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SMR",
+   "id": "P78581",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "STRING",
+   "id": "510516.P78581",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "ESTHER",
+   "id": "aspor-tan",
+   "properties": [
+    {
+     "key": "FamilyName",
+     "value": "Tannase"
+    }
+   ]
+  },
+  {
+   "database": "EnsemblFungi",
+   "id": "BAE65552",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "BAE65552"
+    },
+    {
+     "key": "GeneId",
+     "value": "AO090103000074"
+    }
+   ]
+  },
+  {
+   "database": "GeneID",
+   "id": "5998807",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "KEGG",
+   "id": "aor:AO090103000074",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "VEuPathDB",
+   "id": "FungiDB:AO090103000074",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "HOGENOM",
+   "id": "CLU_014819_2_1_1",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OMA",
+   "id": "AAHCNAN",
+   "properties": [
+    {
+     "key": "Fingerprint",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OrthoDB",
+   "id": "85565at5052",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BioCyc",
+   "id": "MetaCyc:MONOMER-16449",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BRENDA",
+   "id": "3.1.1.20",
+   "properties": [
+    {
+     "key": "OrganismId",
+     "value": "522"
+    }
+   ]
+  },
+  {
+   "database": "SABIO-RK",
+   "id": "P78581",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Proteomes",
+   "id": "UP000006564",
+   "properties": [
+    {
+     "key": "Component",
+     "value": "Chromosome 8"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0030600",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:feruloyl esterase activity"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IEA:UniProtKB-ARBA"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0050318",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:tannase activity"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IEA:UniProtKB-EC"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR029058",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "AB_hydrolase_fold"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR011118",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Tannase/feruloyl_esterase"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR33938:SF7",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "CARBOXYLIC ESTER HYDROLASE"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR33938",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "FERULOYL ESTERASE B-RELATED"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Pfam",
+   "id": "PF07519",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Tannase"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "SUPFAM",
+   "id": "SSF53474",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "alpha/beta-Hydrolases"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "sequence": {
+  "value": "MRQHSRMAVAALAAGANAASFTDVCTVSNVKAALPANGTLLGISMLPSAVTANPLYNQSAGMGSTTTYDYCNVTVAYTHTGKGDKVVIKYAFPKPSDYENRFYVAGGGGFSLSSDATGGLAYGAVGGATDAGYDAFDNSYDEVVLYGNGTINWDATYMFAYQALGEMTRIGKYITKGFYGQSSDSKVYTYYEGCSDGGREGMSQVQRWGEEYDGAITGAPAFRFAQQQVHHVFSSEVEQTLDYYPPPCELKKIVNATIAACDPLDGRTDGVVSRTDLCKLNFNLTSIIGEPYYCAAGTSTSLGFGFSNGKRSNVKRQAEGSTTSYQPAQNGTVTARGVAVAQAIYDGLHNSKGERAYLSWQIASELSDAETEYNSDTGKWELNIPSTGGEYVTKFIQLLNLDNLSDLNNVTYDTLVDWMNTGMVRYMDSLQTTLPDLTPFQSSGGKLLHYHGESDPSIPAASSVHYWQAVRSVMYGDKTEEEALEALEDWYQFYLIPGAAHCGTNSLQPGPYPENNMEIMIDWVENGNKPSRLNATVSSGTYAGETQMLCQWPKRPLWRGNSSFDCVNDEKSIDSWTYEFPAFKVPVY",
+  "length": 588,
+  "molWeight": 64095,
+  "crc64": "24DB928DB02BE77D",
+  "md5": "E81BCBC834D1C827B29AB0808D4B0B98"
+ },
+ "extraAttributes": {
+  "countByCommentType": {
+   "FUNCTION": 1,
+   "CATALYTIC ACTIVITY": 1,
+   "SUBUNIT": 1,
+   "PTM": 2,
+   "SIMILARITY": 1
+  },
+  "countByFeatureType": {
+   "Signal": 1,
+   "Chain": 2,
+   "Active site": 3,
+   "Binding site": 4,
+   "Site": 1,
+   "Modified residue": 1,
+   "Disulfide bond": 3
+  },
+  "uniParcId": "UPI00001368D3"
+ }
+}
